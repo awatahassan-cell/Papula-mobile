@@ -12,7 +12,7 @@ import { GOLD } from '../../theme/tokens';
 
 export const HomeScreen: React.FC = () => {
   const {colors:c}=useAppearance();
-  const {currentProfile,setRoute,openParentGateWithCallback}=useAppStore();
+  const {currentProfile,isFirstHomeWelcome,setRoute,openParentGateWithCallback}=useAppStore();
   return <ScrollView contentContainerStyle={s.page}>
     <View style={s.header}>
       <View style={s.flex}><Text style={[s.brand,{color:c.mint}]}>پەپوولە</Text></View>
@@ -20,7 +20,7 @@ export const HomeScreen: React.FC = () => {
       <View accessible accessibilityLabel={`${currentProfile.stars} ئەستێرە`} style={s.stars}><Star size={19} color={GOLD.ink}/><Text style={s.starCount}>{currentProfile.stars}</Text></View>
       <TactileButton accessibilityRole="button" accessibilityLabel="ڕێکخستنەکانی دایک و باوک" onPress={()=>openParentGateWithCallback(()=>setRoute('parent-dashboard'))} style={[s.settings,{backgroundColor:c.paper}]}><Settings size={23} color={c.muted}/></TactileButton>
     </View>
-    <Text testID="home-greeting" style={[s.greeting,{color:c.ink}]}>سڵاو {currentProfile.name}!</Text>
+    <Text testID="home-greeting" style={[s.greeting,{color:c.ink}]}>{isFirstHomeWelcome ? `بەخێربێیت ${currentProfile.name}!` : `سڵاو ${currentProfile.name}!`}</Text>
     <HomeHero/>
     <PetHomeCard/>
   </ScrollView>;

@@ -3,7 +3,7 @@ import { ScrollView, StyleSheet, View } from 'react-native';
 import { Play, Volume2 } from 'lucide-react-native';
 import { Text } from '../../components/RTLText';
 import { HighlightedWord } from '../../components/HighlightedWord';
-import { LETTER_HIGHLIGHT_COLOR } from '../../services/letterHighlight';
+import { LETTER_HIGHLIGHT_COLOR, LETTER_HIGHLIGHT_NIGHT_COLOR } from '../../services/letterHighlight';
 import { CharacterPicture } from '../../components/CharacterPicture';
 import { TactileButton } from '../../components/TactileButton';
 import { useAppearance } from '../../theme/useAppearance';
@@ -68,7 +68,7 @@ export function LetterIntro({ letter, onDone }: { letter: Letter; onDone: () => 
       <TactileButton accessibilityRole="button" accessibilityLabel="دووبارە ببیستە" onPress={replay} style={[s.round, { backgroundColor: c.sky }]}><Volume2 size={30} color={c.mint} /></TactileButton>
     </View>
     {<>
-        <TactileButton accessibilityRole="button" accessibilityLabel={letter.name} onPress={() => { stopAll(); setCurrent(-1); void soundService.speakWord(letter.glyph, { letterName: letter.name }); }} style={[s.smallCard, { backgroundColor: c.paper, borderColor: c.mint }]}><Text style={[s.mid, { color: RED }]}>{letter.glyph}</Text></TactileButton>
+        <TactileButton accessibilityRole="button" accessibilityLabel={letter.name} onPress={() => { stopAll(); setCurrent(-1); void soundService.speakWord(letter.glyph, { letterName: letter.name }); }} style={[s.smallCard, { backgroundColor: c.paper, borderColor: c.mint }]}><Text style={[s.mid, { color: isNight ? LETTER_HIGHLIGHT_NIGHT_COLOR : RED }]}>{letter.glyph}</Text></TactileButton>
         <View style={s.grid}>{words.map((item, i) => <TactileButton key={item.id} accessibilityRole="button" accessibilityLabel={item.word} onPress={() => { stopAll(); setCurrent(i); void soundService.speakWord(item.word, { playbackRate: SLOW_WORD_RATE }); }}
           style={[s.word, { backgroundColor: c.paper, borderColor: current === i ? '#f59e0b' : c.edge }, current === i && s.on]}>
           <CharacterPicture symbol={item.picture} size={72} animate={false} /><HighlightedWord word={item.word} glyph={letter.glyph} style={[s.wordText, { color: c.ink }]}/></TactileButton>)}</View>

@@ -3,7 +3,7 @@ import { finishGardenStep, plantGardenFlower, GardenStep } from '../services/gar
 import { advanceWriting, writingMastered, skillAttempt, readingPracticeStories } from '../services/foundationalLearning';
 import { applyLetterCheck } from '../services/letterChecks';
 import { applyPracticeResult } from '../services/practiceResult';
-import { applyLessonStep, completedLetterIds, isLessonUnlocked, nextLessonLetter, reconcileLessons } from '../services/lessonPath';
+import { applyLessonStep, completedLetterIds, isAtFirstStep, isLessonUnlocked, needsFirstHomeWelcome, nextLessonLetter, reconcileLessons } from '../services/lessonPath';
 import { usePathname, useRouter } from 'expo-router';
 import React, { createContext, useCallback, useContext, useEffect, useRef, useState, ReactNode } from 'react';
 import { learningActivity, localDay, logDay, updateReview, personalStories } from '../services/learningEngine';
@@ -102,6 +102,8 @@ export interface AppContextType {
   finishQuest: (questId: string) => number;
   welcomePetBack: () => void;
   markButterfliesSeen: (ids: string[]) => void;
+  isFirstHomeWelcome: boolean;
+  markFirstWelcomeSeen: () => void;
   savePlacement: (correct: number, total: number, letterIds: string[]) => void;
   finishLearningGame: (kind: 'word' | 'sound' | 'similar' | 'syllables' | 'writing') => number;
   getLetterBestStars: (letterId: string) => number;
@@ -194,7 +196,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
 
   const [parentSettings, setParentSettings] = useState<ParentSettings>({
     appearanceTheme: 'cloud',
-    appearanceMode: 'auto',
+    appearanceMode: 'day',
     dailyLimitMinutes: 30,
     bedtimeLockEnabled: false,
     soundFxEnabled: true,
@@ -326,6 +328,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
       setCurrentProfile(checked);
       setSelectedLetterState(nextLessonLetter(checked) || mockLetters[0]);
       setSelectedStory(null);
+      setFirstWelcomeSessionId(null);
       updateParentSettings({ activeProfileId: checked.id });
       setRoute('home');
       soundService.playPop();
@@ -635,6 +638,17 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     updateCurrentProfile({ ...base, seenButterflyIds: Array.from(new Set([...(base.seenButterflyIds || []), ...ids])) });
   };
 
+  const [firstWelcomeSessionId, setFirstWelcomeSessionId] = useState<string | null>(null);
+  useEffect(() => {
+    if (route !== 'home' && firstWelcomeSessionId !== null) setFirstWelcomeSessionId(null);
+  }, [route, firstWelcomeSessionId]);
+  const isFirstHomeWelcome = route === 'home' && profiles.length > 0 && isAtFirstStep(currentProfile)
+    && (needsFirstHomeWelcome(currentProfile) || firstWelcomeSessionId === currentProfile.id);
+  const markFirstWelcomeSeen = useCallback(() => {
+    const base = profileRef.current;
+    setFirstWelcomeSessionId(base.id);
+    if (!base.firstWelcomeSeen) updateCurrentProfile({ firstWelcomeSeen: true });
+  }, []);
   const recordSkillResult = (skill: LearningSkill, correct: boolean, helped=false) => {
     const base=learningActivity(profileRef.current);
     updateCurrentProfile({...base,skillProgress:{...base.skillProgress,[skill]:skillAttempt(base.skillProgress?.[skill],correct,helped)}});
@@ -802,6 +816,8 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         finishQuest,
         welcomePetBack,
         markButterfliesSeen,
+        isFirstHomeWelcome,
+        markFirstWelcomeSeen,
         savePlacement,
         finishLearningGame,
         getLetterBestStars,

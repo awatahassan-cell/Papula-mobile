@@ -9,7 +9,7 @@ const THEME_IDS: AppearanceTheme[] = ['cloud', 'lagoon', 'blossom'];
 export const normalizeAppearanceTheme = (value: unknown): AppearanceTheme =>
   typeof value !== 'string' ? 'cloud' : (THEME_IDS as string[]).includes(value) ? value as AppearanceTheme : LEGACY_THEMES[value] ?? 'cloud';
 export const normalizeAppearanceMode = (value: unknown): AppearanceMode =>
-  value === 'day' || value === 'night' || value === 'auto' ? value : 'auto';
+  value === 'day' || value === 'night' || value === 'auto' ? value : 'day';
 /** «auto» turns to night between 19:00 and 06:00 local time. */
 export const resolveAppearanceMode = (mode: unknown, now = new Date()): ResolvedMode => {
   const normalized = normalizeAppearanceMode(mode);

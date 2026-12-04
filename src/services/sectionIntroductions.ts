@@ -1,6 +1,7 @@
 // Child-facing narration for each main destination. Lessons/readers have their own guidance.
 export const sectionIntroductions: Record<string, string> = {
-  home: 'سڵاو! دوگمەی بەردەوام بین بدە. یاری و نووسین و چیرۆک لێرەن.',
+  homeFirst: 'بەخێربێیت هاوڕێی شیرینم! من پەپوولەم، لەگەڵت هاوکار ئەبم تا فێری ئەلف و بێ و خوێندنەوەی زمانی شیرینی کوردی ببیت. ئێستا دەست لە دوگمەی بەردەوام بین بدە بۆ دەستپێکردنی گەشتی فێربوونی خوێندنەوە.',
+  home: 'سڵاو! دەست لە دوگمەی بەردەوام بین بدە. یاری و نووسین و چیرۆک لێرەن.',
   // Home after today's letter is done: there is no «continue» button then, so the welcome must not name one.
   homeDone: 'پیتی ئەمڕۆمان ناسی. ئێستا ڕاهێنانی زیاتر بکەین.',
   garden: 'ئەمە باخچەکەتە! هەر گەشتێک تەواو بکەیت، گوڵێک دەڕوێت. هاوڕێکەت لێرەیە، خۆراکی بدەرێ.',
@@ -16,6 +17,6 @@ export const sectionIntroductions: Record<string, string> = {
   'parent-dashboard': 'بەخێربێن دایک و باوک. لێرە پێشکەوتنی منداڵەکەتان دەبینن.',
 };
 
-/** What is said for a screen. The home welcome changes once today's letter is finished (no continue button is shown then). */
-export const introductionFor = (route: string, todayDone = false): string | undefined =>
-  route === 'home' && todayDone ? sectionIntroductions.homeDone : sectionIntroductions[route];
+/** What is said for a screen. On home: first-time welcome at step 1, DayDone message after today's letter, otherwise the regular prompt. */
+export const introductionFor = (route: string, todayDone = false, firstTime = false): string | undefined =>
+  route === 'home' ? (todayDone ? sectionIntroductions.homeDone : firstTime ? sectionIntroductions.homeFirst : sectionIntroductions.home) : sectionIntroductions[route];

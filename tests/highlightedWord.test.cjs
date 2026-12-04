@@ -10,6 +10,7 @@ function render(platform, word, glyph) {
     if (name === 'react-native') return { Platform: { OS: platform } };
     if (name === './RTLText') return { Text: 'Paragraph', InlineText: 'Span' };
     if (name.endsWith('/letterHighlight')) return service;
+    if (name.endsWith('/useAppearance')) return { useAppearance: () => ({ isNight: false }) };
     throw Error(name);
   });
   return module.exports.HighlightedWord({ word, glyph, style: { fontSize: 19, color: '#123456' }, onPress() {} });

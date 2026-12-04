@@ -12,7 +12,7 @@ import { Text, InlineText } from '../../components/RTLText';
 import { StoryVoiceRecorder } from './StoryVoiceRecorder';
 import { HelpHint } from '../../components/HelpButton';
 import { exerciseHelp } from '../../services/exerciseHelp';
-import { androidLetterHighlightRuns, LETTER_HIGHLIGHT_COLOR } from '../../services/letterHighlight';
+import { androidLetterHighlightRuns, LETTER_HIGHLIGHT_COLOR, LETTER_HIGHLIGHT_NIGHT_COLOR } from '../../services/letterHighlight';
 import {
   Play,
   Pause,
@@ -305,7 +305,7 @@ export const StoryReaderScreen: React.FC = () => {
         <Text testID="story-paragraph" accessibilityLabel={currentPage.textKu} style={[styles.storyParagraph, split && styles.storyParagraphSplit]}>
           {currentPage.textKu.split(/(\s+)/).map((part, index, parts) => /\s/.test(part)
             ? part
-            : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={styles.targetGlyph}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
+            : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
         </Text>
       </View>
 
@@ -327,7 +327,7 @@ export const StoryReaderScreen: React.FC = () => {
         <Text testID="story-paragraph" accessibilityLabel={currentPage.textKu} style={styles.storyParagraph}>
           {currentPage.textKu.split(/(\s+)/).map((part, index, parts) => /\s/.test(part)
             ? part
-            : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={styles.targetGlyph}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
+            : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
         </Text>
       </View>
 

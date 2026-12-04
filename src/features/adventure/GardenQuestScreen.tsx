@@ -29,9 +29,10 @@ import { PlayPilotJourney } from './PlayPilotJourney';
 const tasks=[{title:'دەنگی پیت',Icon:Headphones},{title:'وێنەکە بدۆزەوە',Icon:Search},{title:'وشەکە پێک بهێنە',Icon:Puzzle},{title:'پردەکە تەواو بکە',Icon:PencilLine},{title:'چیرۆکی پیت',Icon:BookOpen}];
 export function GardenQuestScreen() {
   const {currentProfile,selectedLetter,setSelectedLetter,setRoute}=useAppStore();
+  const {colors:c}=useAppearance();
   const letterId=selectedLetter?.id || nextLessonLetter(currentProfile)?.id || mockLetters[0].id;
   if(nextLetterWaits(currentProfile)&&letterId===nextLessonLetter(currentProfile)?.id) return <View style={{padding:24,gap:20}}><DayDone/></View>;
-  if(!isLessonUnlocked(currentProfile,letterId)) return <View style={{padding:24,gap:20}}><HelpHint text={QUEST_TEXT.locked}/><Text>{QUEST_TEXT.locked}</Text><BackButton onPress={()=>{setSelectedLetter(nextLessonLetter(currentProfile)||mockLetters[0]);setRoute('garden-quest');}}>گەشتی ئێستام بکەمەوە</BackButton></View>;
+  if(!isLessonUnlocked(currentProfile,letterId)) return <View style={{padding:24,gap:20}}><HelpHint text={QUEST_TEXT.locked}/><Text style={{color:c.ink}}>{QUEST_TEXT.locked}</Text><BackButton onPress={()=>{setSelectedLetter(nextLessonLetter(currentProfile)||mockLetters[0]);setRoute('garden-quest');}}>گەشتی ئێستام بکەمەوە</BackButton></View>;
   // A finished letter reopens from its start (the letter and its words), so the child can go through it all again.
   return <PlayPilotJourney key={`${currentProfile.id}:${letterId}`} letterId={letterId} startAtBeginning={isLessonComplete(currentProfile,letterId)}/>;
 }

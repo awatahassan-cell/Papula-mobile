@@ -40,10 +40,10 @@ export function HelpHint({ text, disabled = false }: { text: string; disabled?: 
  */
 export function HelpPill({ fallbackText, disabled = false }: { fallbackText?: string; disabled?: boolean }) {
   const { colors, isNight } = useAppearance();
-  const { route, currentProfile } = useAppStore();
+  const { route, currentProfile, isFirstHomeWelcome } = useAppStore();
   const hint = useContext(HelpContext)?.hint;
   const unavailable = disabled || !!hint?.disabled;
-  const text = hint?.text || fallbackText || (route === 'story-reader' ? exerciseHelp.story : route === 'letter-detail' ? exerciseHelp.letter : introductionFor(route, route === 'home' && nextLetterWaits(currentProfile)) || sectionIntroductions.home);
+  const text = hint?.text || fallbackText || (route === 'story-reader' ? exerciseHelp.story : route === 'letter-detail' ? exerciseHelp.letter : introductionFor(route, route === 'home' && nextLetterWaits(currentProfile), route === 'home' && !!isFirstHomeWelcome) || sectionIntroductions.home);
   return <TactileButton testID="voice-help-button" accessibilityRole="button" accessibilityLabel="ڕێنمایی دەنگی ببیستە"
     accessibilityState={{ disabled: unavailable }} disabled={unavailable}
     onPress={() => { if (!unavailable) void soundService.speakWord(text); }} style={[styles.button, { backgroundColor: accentFill(colors, isNight), borderBottomColor: colors.mintDark }, unavailable && styles.disabled]}>

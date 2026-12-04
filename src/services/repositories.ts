@@ -49,7 +49,7 @@ export const defaultParentSettings: ParentSettings = {
   bedtimeStart: '20:00',
   bedtimeEnd: '07:00',
   appearanceTheme: 'cloud',
-  appearanceMode: 'auto',
+  appearanceMode: 'day',
   dailyLimitMinutes: 30,
   bedtimeLockEnabled: false,
   soundFxEnabled: true,

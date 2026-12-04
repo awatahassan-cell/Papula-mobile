@@ -5,12 +5,13 @@ import { TactileButton as TouchableOpacity } from './TactileButton';
 import { PapulaMascot } from './PapulaMascot';
 import { Sparkles, Download, ArrowLeft, CheckCircle2 } from 'lucide-react-native';
 import { useAppearance } from '../theme/useAppearance';
+import { accentFill } from '../theme/appearance';
 import { rtlProps, rtlLayout } from '../theme/rtl';
 import { useAppStore } from '../store/useAppStore';
 import { updateService } from '../services/updateService';
 
 export const InAppUpdateModal: React.FC = () => {
-  const { colors: c } = useAppearance();
+  const { colors: c, isNight } = useAppearance();
   const { updateModalOpen, setUpdateModalOpen, updateConfig } = useAppStore();
 
   if (!updateModalOpen || !updateConfig) return null;
@@ -78,7 +79,7 @@ export const InAppUpdateModal: React.FC = () => {
               onPress={handleUpdate}
               style={[
                 styles.primaryBtn,
-                { backgroundColor: c.mint, borderBottomColor: c.mintDark },
+                { backgroundColor: accentFill(c, isNight), borderBottomColor: c.mintDark },
               ]}
             >
               <Download size={20} color="#ffffff" />

@@ -16,7 +16,7 @@ function loader(){
 }
 (async()=>{
  let load=loader();let repo=load(root+'/src/services/repositories.ts').authRepo;
- const previous=await repo.getParentSettings();assert.equal(previous.appearanceTheme,'cloud','old installs get the new default palette');assert.equal(previous.appearanceMode,'auto');
+ const previous=await repo.getParentSettings();assert.equal(previous.appearanceTheme,'cloud','old installs get the new default palette');assert.equal(previous.appearanceMode,'day');
  for(const [key,value] of Object.entries(oldSettings))assert.equal(previous[key],value,'old preference '+key+' preserved');
  await repo.saveParentSettings({...previous,appearanceTheme:'cloud'});
  load=loader();repo=load(root+'/src/services/repositories.ts').authRepo;
@@ -25,7 +25,7 @@ function loader(){
  assert.equal((await loader()(root+'/src/services/repositories.ts').authRepo.getParentSettings()).appearanceTheme,'cloud','legacy classic maps to the default palette');
  for(const [legacy,expected] of [['garden','cloud'],['lavender','cloud'],['sky','lagoon'],['rose','blossom'],['sunset','blossom']]){storage.set('papoole_parent_settings_v1',JSON.stringify({...oldSettings,appearanceTheme:legacy}));assert.equal((await loader()(root+'/src/services/repositories.ts').authRepo.getParentSettings()).appearanceTheme,expected,'legacy '+legacy+' migrates to '+expected);}
  storage.set('papoole_parent_settings_v1',JSON.stringify({...oldSettings,appearanceTheme:'unknown-future-theme',appearanceMode:'sometimes'}));
- {const safe=await loader()(root+'/src/services/repositories.ts').authRepo.getParentSettings();assert.equal(safe.appearanceTheme,'cloud','unknown theme falls back safely');assert.equal(safe.appearanceMode,'auto','unknown mode falls back safely');}
+ {const safe=await loader()(root+'/src/services/repositories.ts').authRepo.getParentSettings();assert.equal(safe.appearanceTheme,'cloud','unknown theme falls back safely');assert.equal(safe.appearanceMode,'day','unknown mode falls back safely');}
  assert.equal(storage.get('papoole_child_profiles_v1'),profileData,'migrating appearance never changes child progress');
  const {resolveAppearanceStyles,appearanceThemes,normalizeAppearanceTheme,getAppearanceColors}=load(root+'/src/theme/appearance.ts');
  assert.equal(appearanceThemes.length,3,'parents choose between three palettes');
@@ -34,7 +34,7 @@ function loader(){
  for(const theme of appearanceThemes){assert.ok(1.05/(luminance(theme.colors.mint)+.05)>=4.5,'white control labels remain readable in '+theme.id+' day');assert.ok(contrast(theme.night.mint,theme.night.lavender)>=4.5,'the night accent reads as text on night cards in '+theme.id);assert.ok(luminance(theme.night.background)<.05&&luminance(theme.night.ink)>.7,theme.id+' night is dark with light text');assert.ok(luminance(theme.colors.background)>.7&&luminance(theme.colors.ink)<.1,theme.id+' day is light with dark text');}
  assert.equal(normalizeAppearanceTheme({toString:()=> 'sky'}),'cloud','malformed saved themes fall back safely');
  const {normalizeAppearanceMode,resolveAppearanceMode}=load(root+'/src/theme/appearance.ts');
- assert.equal(normalizeAppearanceMode('night'),'night');assert.equal(normalizeAppearanceMode(7),'auto');
+ assert.equal(normalizeAppearanceMode('night'),'night');assert.equal(normalizeAppearanceMode(7),'day');
  assert.equal(resolveAppearanceMode('auto',new Date('2026-10-16T12:00:00')),'day');assert.equal(resolveAppearanceMode('auto',new Date('2026-10-16T19:00:00')),'night');assert.equal(resolveAppearanceMode('auto',new Date('2026-10-16T05:59:00')),'night');assert.equal(resolveAppearanceMode('auto',new Date('2026-10-16T06:00:00')),'day');assert.equal(resolveAppearanceMode('day',new Date('2026-10-16T23:00:00')),'day','a parent choice always wins');
  for(const theme of appearanceThemes){
   assert.equal(normalizeAppearanceTheme(theme.id),theme.id);

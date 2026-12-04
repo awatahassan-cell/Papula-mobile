@@ -8,7 +8,7 @@ import { PapulaMascot } from '../../components/PapulaMascot';
 import {ShieldCheck,TrendingUp,Palette,SlidersHorizontal,Check,Plus,Clock,Volume2,Moon,BookOpen,Star,Users,Sun,Clock3,Download} from 'lucide-react-native';
 import {useAppStore} from '../../store/useAppStore';
 import {useAppearance,useThemeStyles} from '../../theme/useAppearance';
-import {appearanceThemes,normalizeAppearanceMode,normalizeAppearanceTheme} from '../../theme/appearance';
+import {appearanceThemes,accentFill,normalizeAppearanceMode,normalizeAppearanceTheme} from '../../theme/appearance';
 import {LearningReport} from '../learning/LearningReport';
 import {progressRepo} from '../../services/repositories';
 import {WeeklyStats} from '../../services/types';
@@ -24,7 +24,7 @@ const voices=[{id:'Papula',voiceId:'tkI70vi7ETrk5NakcLUP',label:'دەنگی پە
 const PAID_PLANS_ENABLED = false;
 export const ParentDashboardScreen:React.FC=()=>{
   const s=useThemeStyles(baseStyles);
-  const {colors:c}=useAppearance();
+  const {colors:c,isNight}=useAppearance();
   const {currentProfile,profiles,switchProfile,createProfile,parentSettings,updateParentSettings,setPaywallOpen,setRoute,setUpdateConfig,setUpdateModalOpen}=useAppStore();
   const [tab,setTab]=useState<'progress'|'colors'|'settings'>('progress');
   const [weekly,setWeekly]=useState<WeeklyStats|null>(null);
@@ -48,7 +48,7 @@ export const ParentDashboardScreen:React.FC=()=>{
     <View style={s.tabs} accessibilityRole="tablist">{tabs.map(({id,label,Icon})=><TouchableOpacity key={id} accessibilityRole="tab" accessibilityState={{selected:tab===id}} onPress={()=>setTab(id)} style={[s.tab,tab===id&&s.tabSelected]}><Icon size={19} color={tab===id?c.mint:c.muted}/><Text style={[s.tabLabel,tab===id&&s.tabLabelSelected]}>{label}</Text></TouchableOpacity>)}</View>
     {tab==='colors'&&<>
       <View style={s.sheet}>{heading(Palette,'دنیای منداڵەکەت ڕەنگاوڕەنگ بکە','ڕەنگێک هەڵبژێرن؛ دەستبەجێ لە هەموو ئەپەکەدا دەگۆڕێت.')}
-        <View style={s.modeRow} accessibilityRole="radiogroup" accessibilityLabel="ڕۆژ یان شەو">{([{id:'day',label:'ڕۆژ',Icon:Sun},{id:'night',label:'شەو',Icon:Moon},{id:'auto',label:'خۆکار',Icon:Clock3}] as const).map(({id,label,Icon})=>{const active=selectedMode===id;return <TouchableOpacity key={id} testID={`mode-${id}`} accessibilityRole="radio" accessibilityLabel={id==='auto'?'خۆکار: شەو لە ٧ی ئێوارە تا ٦ی بەیانی':label} accessibilityState={{checked:active}} aria-checked={active} onPress={()=>updateParentSettings({appearanceMode:id})} style={[s.modeOption,active&&{backgroundColor:c.mint,borderColor:c.mint}]}><Icon size={20} color={active?'#fff':c.muted}/><Text style={[s.modeLabel,active&&{color:'#fff'}]}>{label}</Text></TouchableOpacity>;})}</View>
+        <View style={s.modeRow} accessibilityRole="radiogroup" accessibilityLabel="ڕۆژ یان شەو">{([{id:'day',label:'ڕۆژ',Icon:Sun},{id:'night',label:'شەو',Icon:Moon},{id:'auto',label:'خۆکار',Icon:Clock3}] as const).map(({id,label,Icon})=>{const active=selectedMode===id;const fill=accentFill(c,isNight);return <TouchableOpacity key={id} testID={`mode-${id}`} accessibilityRole="radio" accessibilityLabel={id==='auto'?'خۆکار: شەو لە ٧ی ئێوارە تا ٦ی بەیانی':label} accessibilityState={{checked:active}} aria-checked={active} onPress={()=>updateParentSettings({appearanceMode:id})} style={[s.modeOption,active&&{backgroundColor:fill,borderColor:fill}]}><Icon size={20} color={active?'#fff':c.muted}/><Text style={[s.modeLabel,active&&{color:'#fff'}]}>{label}</Text></TouchableOpacity>;})}</View>
         <Text style={s.themeDescription}>«خۆکار» لە ٧ی ئێوارە تا ٦ی بەیانی شەو دەبێت.</Text>
         <View style={s.themeGrid} accessibilityRole="radiogroup" accessibilityLabel="ڕەنگی ئەپەکە">{appearanceThemes.map(theme=>{const active=selected===theme.id,p=theme.colors;return <TouchableOpacity key={theme.id} testID={`theme-${theme.id}`} accessibilityRole="radio" accessibilityLabel={`ڕەنگی ${theme.label}`} accessibilityState={{checked:active}} aria-checked={active} onPress={()=>updateParentSettings({appearanceTheme:theme.id})} style={[s.themeOption,{borderColor:active?p.mint:c.edge,backgroundColor:active?p.background:c.paper}]}>
           <View style={[s.themePreview,{backgroundColor:p.background}]}><View style={s.previewTop}><View style={[s.previewDot,{backgroundColor:p.mint}]}/><View style={[s.previewLine,{backgroundColor:p.edge}]}/><View style={[s.previewDot,{backgroundColor:p.coral}]}/></View><View style={[s.previewCard,{backgroundColor:p.paper}]}><View style={[s.previewGlyph,{backgroundColor:p.leaf}]}><Text style={[s.previewLetter,{color:p.mint}]}>د</Text></View><View style={[s.previewButton,{backgroundColor:p.mint}]}/></View><View style={s.swatches}>{[p.mint,p.coral,p.lavender,p.sky].map((color,i)=><View key={i} style={[s.swatch,{backgroundColor:color}]}/>)}</View><View style={[s.nightStrip,{backgroundColor:theme.night.background}]}>{[theme.night.mint,theme.night.coral,theme.night.paper].map((color,i)=><View key={i} style={[s.swatch,{backgroundColor:color}]}/>)}</View></View>

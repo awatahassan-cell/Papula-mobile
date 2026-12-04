@@ -118,3 +118,15 @@ export function wrongLetters(profile: ChildProfile, target: { id: string }, coun
   }
   return chosen;
 }
+
+/** True while the child has not yet started or completed any step on the learning path. */
+export const isAtFirstStep = (profile: ChildProfile): boolean =>
+  completedLetterIds(profile).length === 0
+  && !Object.values(profile.playJourneys || {}).some(j => j.rounds.length > 0 || !!j.completedAt)
+  && !Object.values(profile.lessonProgress || {}).some(p => p.listened || p.formsPassed || p.seenExampleIds.length > 0 || p.recognizedExampleIds.length > 0 || !!p.completedAt)
+  && !(profile.gardenQuest?.steps.length)
+  && !Object.values(profile.gardenQuests || {}).some(q => q.steps.length > 0);
+
+/** True on the child's very first opening of the home screen while still at the first step of the path. */
+export const needsFirstHomeWelcome = (profile: ChildProfile): boolean =>
+  !profile.firstWelcomeSeen && isAtFirstStep(profile);

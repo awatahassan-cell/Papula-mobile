@@ -25,7 +25,7 @@ const STRIP = 6;
  * and the flower path as pictures. A six-year-old needs no reading to know what to press.
  */
 export function HomeHero() {
-  const { currentProfile, setRoute, setSelectedLetter, welcomePetBack } = useAppStore();
+  const { currentProfile, isFirstHomeWelcome, setRoute, setSelectedLetter, welcomePetBack } = useAppStore();
   const sleeping = needsWelcomeBack(currentProfile);
   const [greeted, setGreeted] = useState(false); // the welcome stays on screen after the friend wakes up
   const { colors: c, isNight } = useAppearance();
@@ -41,11 +41,11 @@ export function HomeHero() {
   const go = () => { void soundService.stopSpeaking(); if (current) { setSelectedLetter(next); setRoute('garden-quest'); } else setRoute('garden'); };
   return <LinearGradient testID="home-hero" colors={sky} style={s.card}>
     <TactileButton accessibilityRole="button" accessibilityLabel={sleeping ? T.wake : T.hearMe}
-      onPress={() => { if (sleeping) { welcomePetBack(); setGreeted(true); } void soundService.speakWord(introductionFor('home', waits) || ''); }} style={s.mascot}>
+      onPress={() => { if (sleeping) { welcomePetBack(); setGreeted(true); } void soundService.speakWord(introductionFor('home', waits, !!isFirstHomeWelcome) || ''); }} style={s.mascot}>
       <PapulaMascot size={150} mood={sleeping ? 'sleepy' : 'happy'} flap={!sleeping} />
-      <View style={[s.bubble, { backgroundColor: c.paper, borderColor: c.edge }]}>{sleeping ? <Text style={s.zzz}>💤</Text> : <Volume2 size={26} color={GOLD.starInk} strokeWidth={2.6} />}</View>
+      <View style={[s.bubble, { backgroundColor: c.paper, borderColor: c.edge }]}>{sleeping ? <Text style={s.zzz}>💤</Text> : <Volume2 size={26} color={isNight ? GOLD.face : GOLD.starInk} strokeWidth={2.6} />}</View>
     </TactileButton>
-    {(sleeping || greeted) && <View style={[s.say, { backgroundColor: c.paper, borderColor: c.edge }]}><Text style={[s.sayText, { color: c.ink }]}>{greeted ? T.welcomeBack : T.sleeping}</Text></View>}
+    {(sleeping || greeted || isFirstHomeWelcome) && <View style={[s.say, { backgroundColor: c.paper, borderColor: c.edge }]}><Text style={[s.sayText, { color: c.ink }]}>{greeted ? T.welcomeBack : sleeping ? T.sleeping : T.firstWelcome}</Text></View>}
     {waits ? <DayDone /> : <Breathe style={s.full}>
       <TactileButton accessibilityRole="button" accessibilityLabel={current ? T.playLabel(next.name) : T.allDone} onPress={go} style={s.play}>
         <View style={s.letterTile}><Text style={s.letter}>{current ? next.glyph : '🌸'}</Text></View>

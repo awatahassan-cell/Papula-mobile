@@ -167,6 +167,8 @@ export interface ChildProfile {
   pet?: { fed: number; bonus: number; lastFedDate?: string; welcomedDate?: string };
   /** Garden butterflies the child has already seen being revealed. */
   seenButterflyIds?: string[];
+  /** True once the child has already received the first-launch welcome on the home screen. */
+  firstWelcomeSeen?: boolean;
   /** Days on which the child learned something (a gap does not reset it, unlike the streak). */
   activeDays?: number;
   /** Day each adventure was last finished (its nectar reward is given once per day). */

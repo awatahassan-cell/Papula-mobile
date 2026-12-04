@@ -1,4 +1,5 @@
 export const LETTER_HIGHLIGHT_COLOR = '#dc2626';
+export const LETTER_HIGHLIGHT_NIGHT_COLOR = '#ff8585';
 
 /** Color ranges only: preserve every original character, space, and joining boundary. */
 export function letterHighlightRuns(text: string, glyph?: string): { text: string; target: boolean }[] {

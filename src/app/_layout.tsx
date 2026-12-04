@@ -29,6 +29,7 @@ import { BigButton } from '../components/BigButton';
 import { GardenNavigation } from '../components/GardenNavigation';
 import { GardenPageHeader } from '../components/GardenPageHeader';
 import { useAppearance } from '../theme/useAppearance';
+import { accentFill } from '../theme/appearance';
 import { useResponsive } from '../theme/responsive';
 import { soundService } from '../services/soundService';
 import { introductionFor } from '../services/sectionIntroductions';
@@ -68,6 +69,8 @@ const MainRouter: React.FC = () => {
     setAllMissionsCelebrationOpen,
     profiles,
     currentProfile,
+    isFirstHomeWelcome,
+    markFirstWelcomeSeen,
     setUpdateConfig,
     setUpdateModalOpen,
   } = useAppStore();
@@ -97,12 +100,17 @@ const MainRouter: React.FC = () => {
   const isBedtimeActive = session.bedtime;
 
   useEffect(() => {
-    // On the home screen the welcome depends on whether today's letter is already done (then there is no continue button to name).
-    const text = introductionFor(route, route === 'home' && currentProfile ? nextLetterWaits(currentProfile) : false);
-    if (!isHydrated || !text || session.blocked || exitConfirmOpen) return;
-    const timer = setTimeout(() => { void soundService.speakWord(text); }, 200);
+    if (!isHydrated || (profiles.length === 0 && route !== 'onboarding')) return;
+    // On the home screen the welcome depends on whether it is the child's first visit at step 1 or whether today's letter is already done.
+    const firstHome = route === 'home' && !!isFirstHomeWelcome;
+    const text = introductionFor(route, route === 'home' && currentProfile ? nextLetterWaits(currentProfile) : false, firstHome);
+    if (!text || session.blocked || exitConfirmOpen) return;
+    const timer = setTimeout(() => {
+      if (firstHome) markFirstWelcomeSeen?.();
+      void soundService.speakWord(text);
+    }, 200);
     return () => clearTimeout(timer);
-  }, [route, isHydrated, session.blocked, exitConfirmOpen]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [route, isHydrated, profiles.length, session.blocked, exitConfirmOpen]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => {
     const sub = BackHandler.addEventListener('hardwareBackPress', () => {
@@ -186,7 +194,7 @@ const MainRouter: React.FC = () => {
                   accessibilityRole="button"
                   accessibilityLabel="نەخێر، بمێنەوە"
                   onPress={() => setExitConfirmOpen(false)}
-                  style={[styles.exitStayBtn, { backgroundColor: appearanceColors.mint, borderBottomColor: appearanceColors.mintDark }]}
+                  style={[styles.exitStayBtn, { backgroundColor: accentFill(appearanceColors, isNight), borderBottomColor: appearanceColors.mintDark }]}
                 >
                   <Text style={styles.exitStayText}>نەخێر، بمێنەوە</Text>
                 </TouchableOpacity>

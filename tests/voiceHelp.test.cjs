@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),ts=require('typescript');
 test('one voice-help button sits in the page header, follows the focused exercise, ignores stale cleanup and respects breaks',()=>{
-  let state=null,context,sequence=0,focus,route='home';const spoken=[];
+  let state=null,context,sequence=0,focus,route='home',isFirstHomeWelcome=false;const spoken=[];
   const react={
     createContext:()=>context={value:null,Provider:'Provider'},
     useState:()=>[state,v=>state=typeof v==='function'?v(state):v],
@@ -18,9 +18,9 @@ test('one voice-help button sits in the page header, follows the focused exercis
     if(name==='lucide-react-native')return{CircleHelp:'HelpIcon'};
     if(name.endsWith('/TactileButton'))return{TactileButton:'Button'};
     if(name.endsWith('/soundService'))return{soundService:{speakWord:async text=>spoken.push(text)}};
-    if(name.endsWith('/useAppStore'))return{useAppStore:()=>({route,currentProfile:{}})};
+    if(name.endsWith('/useAppStore'))return{useAppStore:()=>({route,currentProfile:{},isFirstHomeWelcome})};
     if(name.endsWith('/exerciseHelp'))return{exerciseHelp:{story:'story-help',letter:'letter-help'}};
-    if(name.endsWith('/sectionIntroductions')){const sectionIntroductions={home:'home-intro',stories:'stories-intro'};return{sectionIntroductions,introductionFor:(r)=>sectionIntroductions[r]};}
+    if(name.endsWith('/sectionIntroductions')){const sectionIntroductions={homeFirst:'home-first-intro',home:'home-intro',stories:'stories-intro'};return{sectionIntroductions,introductionFor:(r,_done,first)=>r==='home'&&first?sectionIntroductions.homeFirst:sectionIntroductions[r]};}
     if(name.endsWith('/lessonPath'))return{nextLetterWaits:()=>false};
     throw Error(name);
   });
@@ -28,6 +28,8 @@ test('one voice-help button sits in the page header, follows the focused exercis
   const provide=()=>context.value=HelpProvider({children:null}).props.value;
   const pill=(disabled=false)=>HelpPill({disabled});
   provide();let button=pill();button.props.onPress();assert.equal(spoken.at(-1),'home-intro','falls back to the section introduction');
+  isFirstHomeWelcome=true;button=pill();button.props.onPress();assert.equal(spoken.at(-1),'home-first-intro','uses first-time welcome on initial home visit');
+  isFirstHomeWelcome=false;
   route='stories';button=pill();button.props.onPress();assert.equal(spoken.at(-1),'stories-intro');
   route='letter-detail';button=pill();button.props.onPress();assert.equal(spoken.at(-1),'letter-help');
   assert.equal(HelpHint({text:'story',disabled:true}),null,'screens register instructions without rendering a second button');

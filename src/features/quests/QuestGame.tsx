@@ -81,7 +81,7 @@ export const QuestGame: React.FC<{ onExit: () => void }> = ({ onExit }) => {
       <PapulaMascot size={200} mood="surprised" />
       <Text style={[s.title, { color: ink }]}>{T.done}</Text>
       <View style={s.basket}>{steps.map(item => <Text key={item.item.id} style={s.basketEmoji}>{item.item.emoji}</Text>)}</View>
-      <Text style={[s.reward, { color: GOLD.starInk }]}>{reward ? T.reward(reward) : T.rewardDone}</Text>
+      <Text style={[s.reward, { color: isNight ? GOLD.face : GOLD.starInk }]}>{reward ? T.reward(reward) : T.rewardDone}</Text>
     </LinearGradient>
     <TactileButton accessibilityRole="button" accessibilityLabel={T.again} style={s.gold} onPress={() => start(quest)}><Text style={s.goldText}>{T.again}</Text></TactileButton>
     <BackButton fullWidth onPress={() => setQuest(null)}>{T.back}</BackButton>
@@ -97,7 +97,7 @@ export const QuestGame: React.FC<{ onExit: () => void }> = ({ onExit }) => {
       </View>
       <PapulaMascot size={150} mood={rightId ? 'happy' : wrongIds.length ? 'calm' : index === 0 ? 'surprised' : 'calm'} />
       <TactileButton accessibilityRole="button" accessibilityLabel={`${T.listen}: ${step.item.word}`} onPress={() => ask(step.item, false)} style={[s.bubble, { backgroundColor: c.paper, borderColor: c.edge }]}>
-        <Volume2 size={30} color={GOLD.starInk} strokeWidth={2.6} />
+        <Volume2 size={30} color={isNight ? GOLD.face : GOLD.starInk} strokeWidth={2.6} />
         <Text style={[s.word, { color: c.ink }]}>{step.item.word}</Text>
       </TactileButton>
     </LinearGradient>

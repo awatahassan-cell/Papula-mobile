@@ -9,6 +9,7 @@ export const HOME_TEXT = {
   wake: 'پەپوولە بەخەبەر بێنە',
   sleeping: 'پەپوولە خەوتووە. دەست لێ بدە تا بەخەبەر بێتەوە',
   welcomeBack: 'بەخێربێیتەوە! زۆر بیرم دەکردیت 💗',
+  firstWelcome: 'بەخێربێیت! من پەپوولەم، هاوکارم بۆ فێربوونی کوردی 🦋',
 };
 
 /** Accessibility labels only: the "today's letter is done" card is all pictures. */

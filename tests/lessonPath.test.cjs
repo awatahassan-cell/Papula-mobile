@@ -66,3 +66,20 @@ test('a resumed lesson returns to its first unfinished step and repeated steps a
   assert.equal(lessonResumeStep(profile,letter.id),4);
   assert.equal(applyLessonStep(profile,letter.id,'recognition',letter.exampleWords[0].id),profile);
 });
+test('first-time home welcome applies only at the very first step before firstWelcomeSeen, and regular home says touch the continue button',()=>{
+  const {isAtFirstStep,needsFirstHomeWelcome}=load(path.join(__dirname,'../src/services/lessonPath.ts'));
+  const {introductionFor,sectionIntroductions}=load(path.join(__dirname,'../src/services/sectionIntroductions.ts'));
+  const brandNew=fresh();
+  assert.equal(isAtFirstStep(brandNew),true);
+  assert.equal(needsFirstHomeWelcome(brandNew),true);
+  assert.equal(needsFirstHomeWelcome({...brandNew,firstWelcomeSeen:true}),false);
+  assert.equal(isAtFirstStep({...brandNew,playJourneys:{dal:{rounds:['sound']}}}),false);
+  assert.equal(needsFirstHomeWelcome({...brandNew,playJourneys:{dal:{rounds:['sound']}}}),false);
+  assert.equal(isAtFirstStep({...brandNew,masteredLetterIds:['dal']}),false);
+  assert.equal(introductionFor('home',false,true),sectionIntroductions.homeFirst);
+  assert.ok(sectionIntroductions.homeFirst.includes('من پەپوولەم'));
+  assert.ok(sectionIntroductions.homeFirst.includes('ئێستا دەست لە دوگمەی بەردەوام بین بدە بۆ دەستپێکردنی گەشتی فێربوونی خوێندنەوە'));
+  assert.equal(introductionFor('home',false,false),sectionIntroductions.home);
+  assert.ok(sectionIntroductions.home.includes('دەست لە دوگمەی بەردەوام بین بدە'));
+  assert.equal(introductionFor('home',true,true),sectionIntroductions.homeDone);
+});
