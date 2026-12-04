@@ -20,7 +20,7 @@
 ### وەسفی تەواو (Full description) — ٤٠٠٠ پیت  (1874/4000)
 
 ```
-«پەپوولە» ئەپی فێربوونی ئەلفوبێی کوردی (سۆرانی) ـە بۆ منداڵانی ٣ بۆ ٨ ساڵ. منداڵ بە یاری، وێنە و دەنگی ڕوون و هێمن پیتەکان دەناسێت، وشە فێر دەبێت و چیرۆک گوێ لێ دەگرێت. نەخوێندەوار و نوێ ناسێنراویش بێ یارمەتی دەتوانێت بەکاری بهێنێت، چونکە هەموو شتێک بە دەنگ و وێنە ڕێنمایی دەکرێت.
+«پەپوولە» ئەپی فێربوونی ئەلفوبێی کوردی (سۆرانی) ـە بۆ منداڵانی ٤ بۆ ٨ ساڵ. منداڵ بە یاری، وێنە و دەنگی ڕوون و هێمن پیتەکان دەناسێت، وشە فێر دەبێت و چیرۆک گوێ لێ دەگرێت. نەخوێندەوار و نوێ ناسێنراویش بێ یارمەتی دەتوانێت بەکاری بهێنێت، چونکە هەموو شتێک بە دەنگ و وێنە ڕێنمایی دەکرێت.
 
 🦋 هەر ڕۆژە پیتێک
 هەر ڕۆژ تەنها یەک پیتی نوێ دەکرێتەوە، بۆ ئەوەی منداڵ بە هێمنی و بێ پەلە فێر بێت. پیتەکە سێ جار دەڵێت، پاشان پێنج وشەی وێنەدار نیشان دەدرێن کە ئەو پیتەیان تێدایە، و دواتر ڕاهێنان دێت.
@@ -79,7 +79,7 @@ Kurdish alphabet for kids: one letter a day, games, stories, butterfly garden
 ### وەسفی تەواو (Full description) — ٤٠٠٠ پیت  (1974/4000)
 
 ```
-Papula is a gentle, offline Kurdish (Sorani) alphabet app for children aged 3 to 8. Kids meet the letters through play, pictures and a clear, calm voice, learn first words and listen to illustrated stories. Children who cannot read yet can use it on their own, because everything is guided by voice and pictures.
+Papula is a gentle, offline Kurdish (Sorani) alphabet app for children aged 4 to 8. Kids meet the letters through play, pictures and a clear, calm voice, learn first words and listen to illustrated stories. Children who cannot read yet can use it on their own, because everything is guided by voice and pictures.
 
 🦋 ONE NEW LETTER A DAY
 Only one new letter opens each day, so learning stays calm and unhurried. The letter is said three times, then five picture words that contain it are shown, and practice follows.

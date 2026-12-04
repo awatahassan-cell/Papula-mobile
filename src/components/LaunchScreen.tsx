@@ -39,10 +39,14 @@ export function LaunchScreen({ fontsReady = true, error = false, onRetry, onLayo
         </>}
       </View>
     </ScrollView>
+    <View pointerEvents="none" accessible accessibilityLabel="پەپوولە یەکێکە لە بەرهەمەکانی چیمانۆڤا" style={s.footer}>
+      <Text style={s.byline}>یەکێک لە بەرهەمەکانی</Text>
+      <Image source={require('../../assets/chimanova-logo.png')} style={s.chimanova} resizeMode="contain" />
+    </View>
   </View>;
 }
 const s = StyleSheet.create({
-  screen: { flex: 1, backgroundColor: '#eaf8ff' },
+  screen: { flex: 1, backgroundColor: '#eaf8ff', overflow: 'hidden' },
   content: { flexGrow: 1, justifyContent: 'center', alignItems: 'center', paddingHorizontal: 28, paddingVertical: 56, gap: 36 },
   brand: { width: '100%', maxWidth: 430, alignItems: 'center' },
   halo: { width: 232, height: 232, borderRadius: 116, backgroundColor: '#ffffff99', borderWidth: 2, borderColor: '#ffffff', alignItems: 'center', justifyContent: 'center' },
@@ -53,6 +57,9 @@ const s = StyleSheet.create({
   dot: { width: 9, height: 9, borderRadius: 5 },
   status: { width: '100%', maxWidth: 360, alignItems: 'center', gap: 14 },
   message: { color: '#625675', fontSize: 14, lineHeight: 25, textAlign: 'center' },
+  footer: { position: 'absolute', left: 0, right: 0, bottom: 26, alignItems: 'center', gap: 6 },
+  byline: { color: '#625675', fontSize: 13, lineHeight: 22, textAlign: 'center' },
+  chimanova: { width: 52, height: 61 },
   cloud: { position: 'absolute', width: 180, height: 65, borderRadius: 65, backgroundColor: '#ffffff88', transform: [{ rotate: '-12deg' }] },
   spark: { position: 'absolute', width: 17, height: 17, borderRadius: 5, transform: [{ rotate: '35deg' }] },
 });

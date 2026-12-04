@@ -143,7 +143,7 @@ export const OnboardingScreen: React.FC = () => {
                       isSelected ? styles.ageTextSelected : styles.ageTextUnselected,
                     ]}
                   >
-                    {age} ساڵ
+                    {age === '3-4' ? '4' : age} ساڵ
                   </Text>
                 </TouchableOpacity>
               );

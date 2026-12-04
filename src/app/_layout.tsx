@@ -74,6 +74,8 @@ const MainRouter: React.FC = () => {
     setUpdateConfig,
     setUpdateModalOpen,
   } = useAppStore();
+  const [splashSeen, setSplashSeen] = React.useState(false);
+  useEffect(() => { const timer = setTimeout(() => setSplashSeen(true), 1800); return () => clearTimeout(timer); }, []);
 
   useEffect(() => {
     if (!isHydrated) return;
@@ -120,7 +122,8 @@ const MainRouter: React.FC = () => {
     return () => sub.remove();
   }, [goBack]);
 
-  if (!isHydrated) return <LaunchScreen error={loadError} onRetry={retryLoad} onLayout={hideNativeSplash} />;
+  // The brand screen stays for a moment even when the data is ready at once, so the logos can be seen.
+  if (!isHydrated || (!splashSeen && !loadError)) return <LaunchScreen error={loadError} onRetry={retryLoad} onLayout={hideNativeSplash} />;
 
   const bedtimeOverlay = session.blocked ? (
       <View {...rtlProps} style={[styles.bedtimeContainer, styles.overlay, rtlLayout]}>

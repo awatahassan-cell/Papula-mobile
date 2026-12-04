@@ -16,6 +16,7 @@ import {soundService} from '../../services/soundService';
 
 import {lessonPath} from '../../services/lessonPath';
 import { BedtimeSettings } from '../../components/BedtimeSettings';
+import { ChimanovaApps } from './ChimanovaApps';
 import { updateService, CURRENT_VERSION_NAME, CURRENT_VERSION_CODE } from '../../services/updateService';
 
 const tabs=[{id:'progress',label:'پێشکەوتن',Icon:TrendingUp},{id:'colors',label:'ڕەنگەکان',Icon:Palette},{id:'settings',label:'ڕێکخستن',Icon:SlidersHorizontal}] as const;
@@ -74,6 +75,7 @@ export const ParentDashboardScreen:React.FC=()=>{
       </View>
       {PAID_PLANS_ENABLED&&<View style={s.membership}><Star size={26} color={c.coralDark}/><Text style={s.sectionTitle}>پەپوولە پڵەس</Text><Text style={s.hint}>{parentSettings.isSubscribed?'ئابوونەکەت چالاکە':'چیرۆک و چالاکیی زیاتر بۆ گەشتی فێربوون'}</Text><TouchableOpacity accessibilityRole="button" onPress={()=>setPaywallOpen(true)} style={s.primary}><Text style={s.primaryText}>{parentSettings.isSubscribed?'بەڕێوەبردنی ئابوونە':'بینینی پلانەکان'}</Text></TouchableOpacity></View>}
     </>}
+    <ChimanovaApps/>
   </ScrollView>;
 };
 const baseStyles=StyleSheet.create({
