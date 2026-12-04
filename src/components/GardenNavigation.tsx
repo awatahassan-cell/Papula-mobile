@@ -79,29 +79,29 @@ export function GardenNavigation() {
 }
 
 const styles = StyleSheet.create({
+  // The phone's bar runs edge to edge: no side margins, no rounded corners, a line on top.
   dockOuter: {
     width: '100%',
-    paddingHorizontal: 14,
-    paddingBottom: 10,
-    paddingTop: 4,
-    alignItems: 'center',
+    alignItems: 'stretch',
   },
   railWrap: {
     alignSelf: 'stretch',
   },
   nav: {
     flexDirection: 'row',
-    borderRadius: 28,
-    borderWidth: 2,
-    shadowOpacity: 0.14,
-    shadowRadius: 16,
-    shadowOffset: { width: 0, height: 6 },
-    elevation: 10,
-    padding: 6,
-    gap: 6,
+    borderRadius: 0,
+    borderWidth: 0,
+    borderTopWidth: 2,
+    shadowOpacity: 0.12,
+    shadowRadius: 12,
+    shadowOffset: { width: 0, height: -4 },
+    elevation: 12,
+    paddingHorizontal: 8,
+    paddingTop: 8,
+    paddingBottom: 8,
+    gap: 4,
     width: '100%',
-    maxWidth: 640,
-    alignSelf: 'center',
+    alignSelf: 'stretch',
   },
   tab: {
     flex: 1,
@@ -110,7 +110,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 4,
     alignItems: 'center',
     justifyContent: 'center',
-    borderRadius: 24,
+    borderRadius: 20,
     gap: 2,
   },
   navTablet: {
