@@ -211,4 +211,19 @@ PICTURES['🧸'] = PICTURES['🐻']; // the teddy is the bear
 PICTURES['🐇'] = ORIGINAL_CHARACTERS['🐰'].replace(/#ffffff/gi, '#ead3b0').replace(/#fff[0-9a-f]{3}\b/gi, m => m);
 PICTURES['🔴']=box('<circle cx="50" cy="50" r="35" fill="#f06c75" stroke="#39334c" stroke-width="4"/>');
 PICTURES['⚪']=box('<circle cx="50" cy="50" r="34" fill="#fff9ed" stroke="#b4adc6" stroke-width="4"/>');
+PICTURES.pomegranate = box(`
+  <path d="M29 25 23 10 34 15 40 7 46 16 57 12 51 26"
+    fill="#d94b61" stroke="#872641" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M41 22C21 20 9 34 9 51c0 20 14 34 33 34s34-14 34-34C76 33 61 21 41 22Z"
+    fill="#d94b61" stroke="#872641" stroke-width="3"/>
+  <path d="M19 49c1-9 6-15 14-17" fill="none" stroke="#ff9b9b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="66" cy="67" r="26" fill="#ffe2bf" stroke="#872641" stroke-width="4"/>
+  <g fill="#ba2451" stroke="#f87583" stroke-width="1.5">
+    <circle cx="60" cy="51" r="4.5"/><circle cx="71" cy="51" r="4.5"/>
+    <circle cx="51" cy="61" r="4.5"/><circle cx="62" cy="62" r="4.5"/>
+    <circle cx="74" cy="61" r="4.5"/><circle cx="82" cy="68" r="4.5"/>
+    <circle cx="51" cy="73" r="4.5"/><circle cx="63" cy="73" r="4.5"/>
+    <circle cx="74" cy="75" r="4.5"/><circle cx="63" cy="84" r="4.5"/>
+  </g>
+`);
 export const pictureFor = (text: string): string | undefined => PICTURES[text.replace(/️/g, '').trim()];

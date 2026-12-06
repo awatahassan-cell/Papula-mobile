@@ -112,7 +112,7 @@ export const mockLetters: LetterItem[] = [
         word: 'هەنار',
         meaningEn: 'Pomegranate',
         meaningKu: 'هەناری سوور',
-        imageEmoji: '🍎',
+        imageEmoji: 'pomegranate',
         soundPlaceholder: '/audio/words/anar.mp3',
         verifiedByTeacher: true,
       },

@@ -255,7 +255,12 @@ export const GuidedLetterLesson: React.FC<{ letter: LetterItem }> = ({ letter })
             {letter.exampleWords.map((item, index) => <TouchableOpacity key={item.id} accessibilityRole="button"
               accessibilityLabel={`وشەی ${item.word}`} accessibilityState={{ selected: index === wordIndex }}
               style={[styles.wordTab, index === wordIndex && styles.activeWord]} onPress={() => selectWord(index)}>
-              <Text style={styles.wordTabText}>{kurdishNumber(index + 1)} {item.imageEmoji}</Text>
+              {item.imageEmoji === 'pomegranate' ? (
+                <View style={styles.wordTabContent}>
+                  <Text style={styles.wordTabText}>{kurdishNumber(index + 1)}</Text>
+                  <Text style={styles.wordTabText}>{item.imageEmoji}</Text>
+                </View>
+              ) : <Text style={styles.wordTabText}>{kurdishNumber(index + 1)} {item.imageEmoji}</Text>}
             </TouchableOpacity>)}
           </View>
           <TouchableOpacity accessibilityRole="button" disabled={savedWords.includes(example.word)}
@@ -372,6 +377,7 @@ const baseStyles = StyleSheet.create({
   roundBadge: { backgroundColor: '#ede5ff', paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12 },
   wordTab: { flex: 1, minHeight: 52, borderRadius: 16, backgroundColor: '#ffffff', borderWidth: 2, borderColor: '#e2e8f0', alignItems: 'center', justifyContent: 'center' },
   activeWord: { borderColor: '#b45309', backgroundColor: '#fef3c7' },
+  wordTabContent: { flexDirection: 'row', alignItems: 'center', gap: 4 },
   wordTabText: { fontSize: 19, color: '#78350f' },
   exampleEmoji: { fontSize: 40 },
   practiceWord: { fontFamily: 'IBMPlexSansArabic_700Bold', fontSize: 24, color: '#334155', textAlign: 'center' },
