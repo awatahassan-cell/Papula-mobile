@@ -16,6 +16,7 @@ import { View, ScrollView, StyleSheet } from 'react-native';
 import { Text } from '../../components/RTLText';
 import { SyllableBuilder } from '../learning/SyllableBuilder';
 import { WordBuilder } from '../learning/WordBuilder';
+import { WordGrow } from '../learning/WordGrow';
 import { LetterPractice } from '../learning/LetterPractice';
 import { useResponsive } from '../../theme/responsive';
 import { useAppStore } from '../../store/useAppStore';
@@ -31,7 +32,7 @@ import { FREE_PLAY_TEXT, FREE_PLAY_TILE } from '../freeplay/freePlayText';
 import { kurdishDigits } from '../../services/rewards';
 import { FreePlayId, freePlayStates } from '../../services/freePlay';
 
-type GameMode = 'word' | 'sound' | 'similar' | 'phonics' | 'syllables' | 'vocab' | 'quests' | FreePlayId;
+type GameMode = 'word' | 'grow' | 'sound' | 'similar' | 'phonics' | 'syllables' | 'vocab' | 'quests' | FreePlayId;
 const FREE_ICONS: Record<FreePlayId, { icon: string; tone: Tone }> = {
   pairs: { icon: '🃏', tone: 'purple' }, catch: { icon: '🫧', tone: 'sky' }, match: { icon: '🖼', tone: 'indigo' }, odd: { icon: '👁', tone: 'purple' },
   basket: { icon: '🧺', tone: 'emerald' }, fill: { icon: '🔍', tone: 'rose' }, train: { icon: '🚂', tone: 'amber' },
@@ -54,6 +55,7 @@ const GAME_SECTIONS: { level: string; items: GameItem[] }[] = [
     items: [
       { id: 'syllables', title: 'بڕگەکان', hint: 'وشەکە بە بڕگە پێکەوە ببەستە', icon: '🎵' },
       { id: 'word', title: 'وشە دروست بکەم', hint: 'پیتەکان پێکەوە ببەستە', icon: '🧩' },
+      { id: 'grow', title: 'پیت بە پیت', hint: 'وشەکە بە پیتەکانی بنیاد بنێ', icon: '🌱' },
       { id: 'vocab', title: VOCAB_TILE.title, hint: VOCAB_TILE.hint, icon: '🍎' },
     ],
   },
@@ -101,6 +103,7 @@ export const MatchGameScreen: React.FC = () => {
   if (mode === 'match') return <MatchLettersGame onExit={() => setMode('menu')} />;
   if (mode === 'fill') return <FillGame onExit={() => setMode('menu')} />;
   if (mode === 'word') return <WordBuilder onExit={() => setMode('menu')} />;
+  if (mode === 'grow') return <WordGrow onExit={() => setMode('menu')} />;
   if (mode === 'sound' || mode === 'similar') return <LetterPractice mode={mode} onExit={() => setMode('menu')} />;
 
   let tileIndex = 0;
