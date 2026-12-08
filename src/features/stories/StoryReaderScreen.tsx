@@ -282,13 +282,11 @@ export const StoryReaderScreen: React.FC = () => {
           </TouchableOpacity>
         </View>
 
-        <Text style={styles.pageCountText}>
-          لاپەڕە {pageIndex + 1} / {story.pages.length}
-        </Text>
+        <View accessible accessibilityLabel={`لاپەڕە ${pageIndex + 1} لە ${story.pages.length}`} style={styles.dots}>
+          {story.pages.map((_, index) => <View key={index} style={[styles.dot, index < pageIndex && styles.dotDone, index === pageIndex && styles.dotOn]} />)}
+        </View>
       </View>
 
-      <StoryVoiceRecorder key={`${currentProfile.id}:${story.id}`} storyId={story.id} profileId={currentProfile.id}
-        paused={learningPaused} narrationPlaying={isPlaying} onBegin={() => { stopNarration(); setReadMode('i_read'); }} onRecordingChange={setFamilyRecording} />
 
     {split ? <View style={styles.readerSplit}>
       <View style={{ width: artSize }}>
@@ -337,6 +335,8 @@ export const StoryReaderScreen: React.FC = () => {
 
       {readMode==='i_read' && <ReadAloudButton text={currentPage.textKu} resetKey={`${story.id}-${pageIndex}`} />}
     </>}
+      <View style={styles.recorderSlot}><StoryVoiceRecorder key={`${currentProfile.id}:${story.id}`} storyId={story.id} profileId={currentProfile.id}
+        paused={learningPaused} narrationPlaying={isPlaying} onBegin={() => { stopNarration(); setReadMode('i_read'); }} onRecordingChange={setFamilyRecording} /></View>
     </ScrollView>
       {/* Navigation & Audio Controls */}
       <View style={[styles.controlsRow, tablet && { maxWidth: pageMax }]}>
@@ -416,7 +416,9 @@ const baseStyles = StyleSheet.create({
   completionSecondary:{width:'100%',minHeight:54,flexDirection:'row',alignItems:'center',justifyContent:'center',gap:8,padding:12,borderRadius:20,backgroundColor:'#ffffff',borderWidth:1.5,borderColor:'#dce9e1'},
   completionSecondaryText:{flexShrink:1,color:'#176445',fontSize:15,lineHeight:25,textAlign:'center',fontFamily:'IBMPlexSansArabic_600SemiBold'},
   readerScreen:{flex:1},
-  storyTitle:{fontFamily:'IBMPlexSansArabic_700Bold',fontSize:24,color:'#1e293b',textAlign:'center',marginBottom:10},
+  storyTitle:{fontFamily:'IBMPlexSansArabic_700Bold',fontSize:22,lineHeight:34,color:'#1e293b',textAlign:'center',marginBottom:8},
+  dots:{flexDirection:'row',gap:6,alignItems:'center',justifyContent:'center',paddingVertical:2},dot:{width:9,height:9,borderRadius:5,backgroundColor:'#e2e8f0'},dotDone:{backgroundColor:'#b9aaf5'},dotOn:{width:26,backgroundColor:'#6d4fe0'},
+  recorderSlot:{width:'100%',maxWidth:620,alignSelf:'center',marginTop:4},
   readerSplit:{flexDirection:'row',gap:24,alignItems:'stretch',justifyContent:'center'},readerText:{flex:1,minWidth:0,justifyContent:'center'},
   readingCardSplit:{maxWidth:undefined,padding:28},
   storyParagraphSplit:{fontSize:34,lineHeight:62},
@@ -447,7 +449,7 @@ const baseStyles = StyleSheet.create({
     gap:10,
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 16,
+    marginBottom: 12,
   },
   modeTabs: {
     flexDirection: 'row',
@@ -458,7 +460,7 @@ const baseStyles = StyleSheet.create({
     gap: 4,
   },
   modeTab: {
-    flex:1,minWidth:0,minHeight:48,flexDirection:'row',alignItems:'center',justifyContent:'center',gap:7,
+    flex:1,minWidth:0,minHeight:44,flexDirection:'row',alignItems:'center',justifyContent:'center',gap:7,
     paddingHorizontal: 8,
     paddingVertical: 6,
     borderRadius: 12,
@@ -489,8 +491,8 @@ const baseStyles = StyleSheet.create({
     width: '100%', maxWidth: 620, alignSelf: 'center',
     backgroundColor: '#ffffff',
     borderRadius: 28,
-    borderWidth: 1,
-    borderColor: '#dce9e1',
+    borderWidth: 0,
+    shadowColor: '#4a35b3', shadowOffset: { width: 0, height: 6 }, shadowOpacity: 0.16, shadowRadius: 16, elevation: 4,
     overflow:'hidden',
     alignItems: 'center',
     justifyContent: 'center',
@@ -503,15 +505,15 @@ const baseStyles = StyleSheet.create({
     fontSize: 86,
   },
   readingCard: {
-    backgroundColor: '#ffffff',
-    borderRadius: 24,
-    borderWidth: 2,
-    borderColor: '#dce9e1',
-    padding: 20,
+    backgroundColor: '#fffaf0',
+    borderRadius: 28,
+    borderWidth: 1.5,
+    borderColor: '#f0e2c4',
+    padding: 22,
     marginBottom: 16,
     width:'100%',maxWidth:620,alignSelf:'center',
   },
-  storyParagraph: { color: '#1e293b', fontFamily: 'IBMPlexSansArabic_700Bold', fontSize: 26, lineHeight: 46, textAlign: 'right', writingDirection: 'rtl', width: '100%' },
+  storyParagraph: { color: '#1e293b', fontFamily: 'IBMPlexSansArabic_700Bold', fontSize: 27, lineHeight: 52, textAlign: 'right', writingDirection: 'rtl', width: '100%' },
   wordsWrap: {
     flexDirection: 'row',
     flexWrap: 'wrap',
