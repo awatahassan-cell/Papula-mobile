@@ -1,4 +1,5 @@
 import { StoryItem } from '../services/types';
+import { eduStoryArt } from './eduStoryArt';
 
 /**
  * The 30 educational stories (Pepule_30_Stories): five short pages each, a value to learn, and a question for the child.
@@ -311,11 +312,17 @@ const STORIES: EducationalStory[] = [
     ] },
 ];
 
-export const mockStories: StoryItem[] = STORIES.map(story => ({
-  id: story.id, titleKu: story.titleKu, titleEn: story.titleEn, level: story.level,
-  durationMinutes: 2, isPremium: false, coverEmoji: story.emoji, coverThemeColor: story.color,
-  summaryKu: story.summaryKu, questionKu: story.questionKu,
-  pages: story.pages.map((textKu, index) => ({
-    pageNumber: index + 1, textKu, illustrationTheme: 'educational-story', illustrationSvgId: '', audioDurationMs: 0, wordTimings: [],
-  })),
-}));
+/** Stories whose pictures have arrived (see eduStoryArt) show them; the others show the cover emoji. */
+export const mockStories: StoryItem[] = STORIES.map(story => {
+  const art = eduStoryArt[story.id];
+  return {
+    id: story.id, titleKu: story.titleKu, titleEn: story.titleEn, level: story.level,
+    durationMinutes: 2, isPremium: false, coverEmoji: story.emoji, coverThemeColor: story.color,
+    summaryKu: story.summaryKu, questionKu: story.questionKu,
+    ...(art ? { coverImage: art[0] } : {}),
+    pages: story.pages.map((textKu, index) => ({
+      pageNumber: index + 1, textKu, illustrationTheme: 'educational-story', illustrationSvgId: '', audioDurationMs: 0, wordTimings: [],
+      ...(art?.[index] !== undefined ? { illustrationImage: art[index], illustrationAspectRatio: 1 } : {}),
+    })),
+  };
+});
