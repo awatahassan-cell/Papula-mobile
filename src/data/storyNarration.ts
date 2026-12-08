@@ -86,7 +86,7 @@ export const storyNarration: Record<string, StoryDirection> = {
   'alfube-nwe-69': plan('کۆتایی ساڵ؛ یادەوەریی خۆش، سوپاسی مامۆستا و ماڵئاواییی پڕسۆز.', page([], [cue('تێر یاریمان کرد', 'playful'), cue('سوپاست دەکەین مامۆستا گیان،', 'pause'), cue('هەر بیرت دەکەین', 'voice breaking'), cue('خواتان لەگەڵ،', 'pause')])),
 
   // The 30 educational stories: a calm, warm reading at the app's slow pace; no sound effects, so the voice stays clear for the child.
-  "edu-01": plan("خوێندنەوەیەکی گەرم و هێواش و ڕوون؛ پەیام: میهرەبانی لەگەڵ ئاژەڵان و گوتنی «بسم اللە»", page([]), page([]), page([]), page([]), page([])),
+  "edu-01": plan("خوێندنەوەیەکی گەرم و هێواش و ڕوون؛ پەیام: میهرەبانی لەگەڵ ئاژەڵان و گوتنی «بەناوی خودا»", page([]), page([]), page([]), page([]), page([])),
   "edu-02": plan("خوێندنەوەیەکی گەرم و هێواش و ڕوون؛ پەیام: ڕاستگۆیی و سوپاسگوزاری بۆ نیعمەتەکانی خوا", page([]), page([]), page([]), page([]), page([])),
   "edu-03": plan("خوێندنەوەیەکی گەرم و هێواش و ڕوون؛ پەیام: هاوکاری، هاوڕێیەتی و نزاکردن بۆ یەکتر", page([]), page([]), page([]), page([]), page([])),
   "edu-04": plan("خوێندنەوەیەکی گەرم و هێواش و ڕوون؛ پەیام: بەزەیی و پاراستنی باڵندەکان", page([]), page([]), page([]), page([]), page([])),
