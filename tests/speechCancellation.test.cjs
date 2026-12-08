@@ -7,6 +7,7 @@ const waits=new Map();let timerId=0;const listeners=[];
 const rates=[];const requests=[];let plays=0;const spoken=[];const cached=new Map();const bodies=[];
 const bundled={};const mocks={
  './storyPlayback':playback,
+ './storyPageAudio':{storyPageTrack:()=>undefined},
  '../data/pronunciations':require('../scripts/story-narration-catalog.cjs').createLoader()(require('path').join(__dirname,'../src/data/pronunciations.ts')),
  './dynamicSentences':require('../scripts/story-narration-catalog.cjs').createLoader()(require('path').join(__dirname,'../src/services/dynamicSentences.ts')),
  '../data/mockLetters':require('../scripts/story-narration-catalog.cjs').createLoader()(require('path').join(__dirname,'../src/data/mockLetters.ts')),

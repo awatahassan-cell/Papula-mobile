@@ -7,6 +7,7 @@ import { Platform } from 'react-native';
 import { createAudioPlayer, AudioPlayer } from 'expo-audio';
 import { File, Paths } from 'expo-file-system';
 import * as Speech from 'expo-speech';
+import { storyPageTrack } from './storyPageAudio';
 import { learningStoryChunks, LEARNING_STORY_RATE, LEARNING_SENTENCE_PAUSE_MS, NarrationChunk } from './storyPlayback';
 
 // Applied at playback so bundled and cached ElevenLabs recordings slow down too.
@@ -191,7 +192,23 @@ class MobileSoundService {
   // Sentence-by-sentence learning: wait for actual completion, then give the
   // child time to understand before starting the next sentence.
   public async speakStory(storyId: string, pageNumber: number, text: string, options: SpeechOptions = {}) {
+    // Educational stories ship one recording per page (narrator + character voices) with word timings.
+    const recorded = storyPageTrack(storyId, pageNumber, text);
+    if (recorded) return this.speakRecordedPage(recorded, options);
     return this.speakSequence(learningStoryChunks(storyId, pageNumber, text), options, LEARNING_SENTENCE_PAUSE_MS, LEARNING_STORY_RATE);
+  }
+
+  private async speakRecordedPage(track: OfflineTrack, options: SpeechOptions) {
+    if (this.learningPaused) { options.onError?.(); return; }
+    const stopping = this.stopSpeaking();
+    const token = this.storyGeneration;
+    await stopping;
+    if (token !== this.storyGeneration) return;
+    const generation = this.speechGeneration;
+    this.isSpeaking = true; this.activeSpeakingText = null; this.notify();
+    options.onStart?.();
+    try { await this.playOfflineTrack(track, options, 1); }
+    catch { if (generation === this.speechGeneration) { this.isSpeaking = false; this.notify(); options.onError?.(); } }
   }
 
   /** True when a recording for exactly this text ships in the app (syllables and handwriting tips are optional). */
