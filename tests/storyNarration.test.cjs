@@ -5,7 +5,7 @@ const { stories, storyNarration, getStoryNarration, AUDIO_TAGS } = narrationCata
 const withoutTags = text => text.replace(/\[[a-z ]+\] /g, '');
 
 test('every app story and practice page has a reviewed performance direction', () => {
-  assert.equal(stories.length, 117);
+  assert.equal(stories.length, 140);
   assert.equal(Object.keys(storyNarration).length, stories.length);
   for (const story of stories) {
     const plan = storyNarration[story.id];

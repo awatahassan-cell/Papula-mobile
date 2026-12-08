@@ -94,6 +94,8 @@ export interface StoryItem {
   coverEmoji: string;
   coverThemeColor: string;
   summaryKu: string;
+  /** An open question for the child, shown when the story is finished. */
+  questionKu?: string;
   pages: StoryPage[];
   quiz?: StoryQuiz;
 }

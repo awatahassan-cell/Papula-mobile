@@ -193,6 +193,9 @@ export const StoryReaderScreen: React.FC = () => {
             <View style={styles.completedBookCopy}><Text style={styles.completedBookLabel}>چیرۆکی ئەمڕۆت</Text><Text style={styles.completedBookTitle}>{story.titleKu}</Text></View>
             <View style={styles.completedBookCheck}><Check size={18} color={styles.completionBadgeText.color}/></View>
           </View>
+          {!!story.questionKu && <View accessible accessibilityLabel={`پرسیار بۆ تۆ: ${story.questionKu}`} style={styles.completedBook}>
+            <View style={styles.completedBookCopy}><Text style={styles.completedBookLabel}>پرسیار بۆ تۆ</Text><Text style={styles.completedBookTitle}>{story.questionKu}</Text></View>
+          </View>}
           <View style={styles.completionActions}>
             {targetLetter&&<TouchableOpacity accessibilityRole="button" accessibilityLabel={story.journeyLetterId ? 'گەڕانەوە بۆ باخ و ڕوواندنی گوڵ' : `بەردەوام بە لە وانەی پیتی ${targetLetter.glyph}`} onPress={continueLesson} style={styles.completionPrimary}><View style={styles.completionActionIcon}><Shapes size={23} color="#ffffff"/></View><Text style={styles.completionPrimaryText}>{story.journeyLetterId?'با گوڵەکەم بڕوێنم':'بەردەوام بە لە وانەکە'}</Text><ArrowLeft size={20} color="#ffffff"/></TouchableOpacity>}
             {!story.journeyLetterId && <BackButton fullWidth onPress={()=>setRoute('stories')}>گەڕانەوە بۆ چیرۆکەکان</BackButton>}

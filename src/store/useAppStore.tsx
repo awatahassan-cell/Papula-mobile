@@ -178,7 +178,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     lastActiveDate: new Date().toISOString(),
     masteredLetterIds: ['hamza', 'alif', 'ba'],
     inProgressLetterIds: ['pa', 'ta', 'jim'],
-    readStoryIds: ['story-butterfly'],
+    readStoryIds: [],
     unlockedStickerIds: ['stk-butterfly', 'stk-fox', 'stk-bear'],
     savedWords: ['پەپوولە', 'ئاسک', 'باران'],
     dailyPracticeCompletedToday: false,

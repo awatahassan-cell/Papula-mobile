@@ -117,3 +117,13 @@ A bare word is read with the voice's own guesses: «ورچ» came out «وەرچ
 voice for such words (currently `ورچ → وِرچ`, `مریشک → مْریشک`: first guesses, an agent cannot hear them). The catalog records the hinted spelling; the app plays the hinted recording
 when it exists and the plain one otherwise. After recording, ask the owner to listen; if a word is still wrong, change the hint and record that word again.
 The question «کام پیت وون بووە؟» is written with «وون» (the old «ون» was read «ڤون»).
+
+## The 30 educational stories (2026-12-08)
+
+`src/data/mockStories.ts` now holds the 30 stories (ids `edu-01` … `edu-30`, five pages each) in place of the old seven illustrated library stories.
+Their voice is not recorded yet: `node scripts/generate-offline-audio.cjs --standalone-all-words` shows about **1023 requests / 31,000 characters**
+(page sentences in batches plus every new word on its own). After `--generate` and `--finalize`:
+1. delete the `NEW_STORY` block in `tests/offlineAudio.test.cjs` and its three uses, so the strict checks cover the new stories;
+2. have the owner listen: Arabic phrases (بسم اللە، الحمدللە، سبحان اللە، «اللە أکبر»، «اقرأ»، «أعوذ باللە…»، the bedtime dua in story 17) are the likeliest to be misread — fix them with `SPOKEN_AS` in `src/data/pronunciations.ts`;
+3. `node scripts/build-voice-review.cjs` and republish the review page.
+Pages have no pictures yet (the cover emoji shows); add `illustrationImage` per page when artwork exists.
