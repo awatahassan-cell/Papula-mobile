@@ -10,6 +10,7 @@ import { View, StyleSheet, ScrollView, Platform } from 'react-native';
 import { ResponsiveStoryImage } from '../../components/ResponsiveStoryImage';
 import { Text, InlineText } from '../../components/RTLText';
 import { StoryVoiceRecorder } from './StoryVoiceRecorder';
+import { ReadAloudButton } from './ReadAloudButton';
 import { HelpHint } from '../../components/HelpButton';
 import { exerciseHelp } from '../../services/exerciseHelp';
 import { androidLetterHighlightRuns, LETTER_HIGHLIGHT_COLOR, LETTER_HIGHLIGHT_NIGHT_COLOR } from '../../services/letterHighlight';
@@ -311,7 +312,7 @@ export const StoryReaderScreen: React.FC = () => {
             : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
         </Text>
       </View>
-
+      {readMode==='i_read' && <ReadAloudButton text={currentPage.textKu} resetKey={`${story.id}-${pageIndex}`} />}
       </View>
     </View> : <>
       {readMode==='i_read' && !readableText(currentPage.textKu,currentProfile) && <Text style={styles.finishedSub}>وشە یان پیتی نوێ تێدایە؛ دەتوانیت بە یارمەتی بخوێنیتەوە یان گوێی لێ بگریت.</Text>}
@@ -334,6 +335,7 @@ export const StoryReaderScreen: React.FC = () => {
         </Text>
       </View>
 
+      {readMode==='i_read' && <ReadAloudButton text={currentPage.textKu} resetKey={`${story.id}-${pageIndex}`} />}
     </>}
     </ScrollView>
       {/* Navigation & Audio Controls */}

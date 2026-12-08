@@ -51,6 +51,13 @@
           "recordAudioAndroid": true,
           "enableBackgroundPlayback": false
         }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "پەپوولە مایکرۆفۆن بەکاردەهێنێت بۆ ئەوەی گوێ لە خوێندنەوەکەت بگرێت.",
+          "speechRecognitionPermission": "پەپوولە ناسینەوەی دەنگ بەکاردەهێنێت بۆ ئەوەی خوێندنەوەکەت بپشکنێت."
+        }
       ]
     ],
     "scheme": "papula"
