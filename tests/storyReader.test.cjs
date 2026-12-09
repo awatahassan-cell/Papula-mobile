@@ -50,7 +50,7 @@ tree=render();
 assert.equal(speech.at(-1).text,'پیتی د');speech.at(-1).opts.onEnd();assert.match(speech.at(-1).text,/ئێستا با/);speech.at(-1).opts.onEnd();
 assert.match(speech.at(-1).opts.narrationText,/^\[playful\]/,'narration tags reach the speech service');
 assert.equal(speech.at(-1).text,story.pages[0].textKu,'visible and fallback text stay clean');
-assert.deepEqual(nodes(tree).filter(n=>n.type==='Image').map(n=>n.props.source),[123,456],'source illustrations display including the second image');
+assert.deepEqual(nodes(tree).filter(n=>n.type==='Image'&&!n.props.blurRadius).map(n=>n.props.source),[123,456],'source illustrations display including the second image');
 assert.ok(!texts(tree).some(t=>t.includes('ئیبراهیم ئەمین باڵدار')),'requested credit line is hidden');
 speech.at(-1).opts.onWord(0,5);tree=render();assert.ok(nodes(tree).some(n=>Object.assign({},...(Array.isArray(n.props.style)?n.props.style:[n.props.style])).backgroundColor==='#ffe29a'),'spoken word highlights from playback callbacks');
 assert.equal(content(nodes(tree).find(n=>n.props.testID==='story-paragraph')),story.pages[0].textKu,'line breaks and source text are preserved');

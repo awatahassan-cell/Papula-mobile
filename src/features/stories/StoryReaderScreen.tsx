@@ -6,7 +6,7 @@ import { LEARNING_PAGE_PAUSE_MS } from '../../services/storyPlayback';
 import { StorySequence } from '../learning/StorySequence';
 import { readableText } from '../../services/foundationalLearning';
 import React, { useState, useEffect, useRef } from 'react';
-import { View, StyleSheet, ScrollView, Platform } from 'react-native';
+import { View, StyleSheet, ScrollView, Platform, Image } from 'react-native';
 import { ResponsiveStoryImage } from '../../components/ResponsiveStoryImage';
 import { Text, InlineText } from '../../components/RTLText';
 import { StoryVoiceRecorder } from './StoryVoiceRecorder';
@@ -314,24 +314,21 @@ export const StoryReaderScreen: React.FC = () => {
       </View>
     </View> : <>
       {readMode==='i_read' && !readableText(currentPage.textKu,currentProfile) && <Text style={styles.finishedSub}>وشە یان پیتی نوێ تێدایە؛ دەتوانیت بە یارمەتی بخوێنیتەوە یان گوێی لێ بگریت.</Text>}
-      {/* Story Illustration Card */}
-      <View style={styles.storyArtworkFrame}>
+      {/* Stage: blurred picture backdrop, square picture on top, text glass overlapping its lower edge */}
+      <View style={styles.stage}>
+        {currentPage.illustrationImage !== undefined && <Image source={currentPage.illustrationImage} blurRadius={24} accessible={false} resizeMode="cover" style={[styles.stageBlur, Platform.OS === 'web' ? ({ filter: 'blur(24px)' } as object) : null]} />}
         {currentPage.illustrationImage !== undefined
-          ? <ResponsiveStoryImage source={currentPage.illustrationImage} label={story.titleKu} aspectRatio={currentPage.illustrationAspectRatio} />
+          ? <View style={[styles.stagePic, { aspectRatio: currentPage.illustrationAspectRatio ?? 1 }]}><Image source={currentPage.illustrationImage} accessibilityLabel={story.titleKu} resizeMode="cover" style={styles.stagePicImg} /></View>
           : <Text style={styles.illustrationEmoji}>{story.coverEmoji}</Text>}
+        <View style={styles.stageGlass}>
+          <Text testID="story-paragraph" accessibilityLabel={currentPage.textKu} style={{ ...styles.storyParagraph, ...styles.stageText }}>
+            {currentPage.textKu.split(/(\s+)/).map((part, index, parts) => /\s/.test(part)
+              ? part
+              : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
+          </Text>
+        </View>
       </View>
       {currentPage.additionalImages?.map((source, index) => <ResponsiveStoryImage key={index} source={source} label={`${story.titleKu}، وێنەی ${index + 2}`} />)}
-
-
-
-      {/* Synchronized Word by Word Karaoke Text */}
-      <View style={styles.readingCard}>
-        <Text testID="story-paragraph" accessibilityLabel={currentPage.textKu} style={styles.storyParagraph}>
-          {currentPage.textKu.split(/(\s+)/).map((part, index, parts) => /\s/.test(part)
-            ? part
-            : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
-        </Text>
-      </View>
 
       {readMode==='i_read' && <ReadAloudButton text={currentPage.textKu} resetKey={`${story.id}-${pageIndex}`} />}
     </>}
@@ -418,6 +415,12 @@ const baseStyles = StyleSheet.create({
   readerScreen:{flex:1},
   storyTitle:{fontFamily:'IBMPlexSansArabic_700Bold',fontSize:22,lineHeight:34,color:'#1e293b',textAlign:'center',marginBottom:8},
   dots:{flexDirection:'row',gap:6,alignItems:'center',justifyContent:'center',paddingVertical:2},dot:{width:9,height:9,borderRadius:5,backgroundColor:'#e2e8f0'},dotDone:{backgroundColor:'#b9aaf5'},dotOn:{width:26,backgroundColor:'#6d4fe0'},
+  stage:{width:'100%',maxWidth:620,alignSelf:'center',borderRadius:30,overflow:'hidden',backgroundColor:'#c9bfe8',paddingBottom:12,shadowColor:'#4a35b3',shadowOffset:{width:0,height:8},shadowOpacity:0.2,shadowRadius:18,elevation:5},
+  stageBlur:{position:'absolute',top:0,left:0,right:0,bottom:0,width:'100%',height:'100%',transform:[{scale:1.3}]},
+  stageText:{fontSize:22,lineHeight:38},
+  stagePic:{width:'100%',borderRadius:30,overflow:'hidden'},
+  stagePicImg:{position:'absolute',top:0,left:0,width:'100%',height:'100%'},
+  stageGlass:{marginHorizontal:10,marginTop:-64,backgroundColor:'rgba(255,255,255,0.93)',borderRadius:24,paddingVertical:12,paddingHorizontal:16,shadowColor:'#000',shadowOffset:{width:0,height:6},shadowOpacity:0.18,shadowRadius:14,elevation:4},
   recorderSlot:{width:'100%',maxWidth:620,alignSelf:'center',marginTop:4},
   readerSplit:{flexDirection:'row',gap:24,alignItems:'stretch',justifyContent:'center'},readerText:{flex:1,minWidth:0,justifyContent:'center'},
   readingCardSplit:{maxWidth:undefined,padding:28},
