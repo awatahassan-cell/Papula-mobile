@@ -4,6 +4,22 @@ export const LEARNING_STORY_RATE = 0.7;
 export const LEARNING_SENTENCE_PAUSE_MS = 1800;
 export const LEARNING_PAGE_PAUSE_MS = 3200;
 
+export const storyOpening = (title: string) => `چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «${title}».`;
+
+/** Break a long passage near its midpoint, preferring a sentence boundary. */
+export function storyTextSections(text: string, limit: number) {
+  if (text.length <= limit) return [{ text, offset: 0 }];
+  const midpoint = text.length / 2;
+  const breaks = [...text.matchAll(/\s+(?=\S)/gu)].map(match => ({
+    offset: match.index + match[0].length,
+    sentence: /[.!?؟؛]\s*$/u.test(text.slice(0, match.index)) || match[0].includes('\n'),
+  })).filter(point => point.offset >= midpoint / 2 && point.offset <= midpoint * 1.5);
+  const split = breaks.sort((a, b) =>
+    Number(b.sentence) - Number(a.sentence) || Math.abs(a.offset - midpoint) - Math.abs(b.offset - midpoint)
+  )[0]?.offset;
+  return split ? [{ text: text.slice(0, split), offset: 0 }, { text: text.slice(split), offset: split }] : [{ text, offset: 0 }];
+}
+
 export type NarrationChunk = { text: string; narrationText: string; startOffset?: number };
 const emotions = new Set(['weak', 'angry', 'bored', 'menacing', 'playful', 'tired', 'excited']);
 const deliveries = new Set(['whispering', 'singing', 'sleepy drowsy voice', 'witch voice', 'drunken voice']);

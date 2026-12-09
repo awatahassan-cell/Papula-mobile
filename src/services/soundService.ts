@@ -19,6 +19,7 @@ export interface SpeechOptions {
   letterName?: string;
   voice?: string;
   voiceId?: string;
+  allowDeviceVoice?: boolean;
   onWord?: (start: number, end: number) => void;
   onStart?: () => void;
   onEnd?: () => void;
@@ -191,11 +192,16 @@ class MobileSoundService {
 
   // Sentence-by-sentence learning: wait for actual completion, then give the
   // child time to understand before starting the next sentence.
-  public async speakStory(storyId: string, pageNumber: number, text: string, options: SpeechOptions = {}) {
+  public async speakStory(storyId: string, pageNumber: number, text: string, options: SpeechOptions = {}, startOffset = 0) {
     // Educational stories ship one recording per page (narrator + character voices) with word timings.
     const recorded = storyPageTrack(storyId, pageNumber, text);
-    if (recorded) return this.speakRecordedPage(recorded, options);
-    return this.speakSequence(learningStoryChunks(storyId, pageNumber, text), options, LEARNING_SENTENCE_PAUSE_MS, LEARNING_STORY_RATE);
+    if (recorded) {
+      const firstWord = startOffset > 0 ? recorded.timings.find(word => word.start >= startOffset) : undefined;
+      return this.speakRecordedPage(firstWord ? { ...recorded, start: firstWord.from } : recorded, options);
+    }
+    const chunks = learningStoryChunks(storyId, pageNumber, text)
+      .filter(chunk => (chunk.startOffset ?? 0) + chunk.text.length > startOffset);
+    return this.speakSequence(chunks, options, LEARNING_SENTENCE_PAUSE_MS, LEARNING_STORY_RATE);
   }
 
   private async speakRecordedPage(track: OfflineTrack, options: SpeechOptions) {
@@ -332,9 +338,8 @@ class MobileSoundService {
       catch { if (generation === this.speechGeneration) { this.isSpeaking = false; this.activeSpeakingText = null; this.notify(); opts.onError?.(); } }
       return;
     }
-    // A missing asset is an explicit error; never silently switch to an online
-    // device voice or a stale cache in the installed app.
-    if (!this.elevenLabsApiKey) {
+    // Only callers that explicitly opt in can use the device narrator.
+    if (!this.elevenLabsApiKey && !opts.allowDeviceVoice) {
       this.isSpeaking = false; this.activeSpeakingText = null; this.notify(); opts.onError?.(); return;
     }
     const cached = this.audioMemoryCache.get(timedKey) || (!opts.onWord ? await audioCache.get(cacheKey) : null);
@@ -344,7 +349,7 @@ class MobileSoundService {
     }
 
     // 1. ElevenLabs v4 API with audio playback
-    if (this.elevenLabsApiKey) {
+    if (this.elevenLabsApiKey && !opts.allowDeviceVoice) {
       try {
         const endpoint = opts.onWord ? `https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(voiceId)}/with-timestamps` : literalLetter ? `https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(voiceId)}` : 'https://api.elevenlabs.io/v1/text-to-dialogue';
         const res = await fetch(endpoint, {
@@ -462,8 +467,12 @@ class MobileSoundService {
 
     // 3. Native Mobile fallback
     try {
+      const voices = opts.allowDeviceVoice ? await Speech.getAvailableVoicesAsync().catch(() => []) : [];
+      if (generation !== this.speechGeneration) return;
+      const kurdish = voices.find(voice => /^ckb(?:-|$)/i.test(voice.language));
       Speech.speak(speakText, {
-        language: 'ar-IQ',
+        language: kurdish?.language ?? 'ar-IQ',
+        ...(kurdish && { voice: kurdish.identifier }),
         pitch: 1.12,
         rate: opts.playbackRate ?? 0.75,
         onBoundary: (event: {charIndex:number;charLength:number}) => { if(generation === this.speechGeneration) opts.onWord?.(event.charIndex,event.charIndex+event.charLength); },

@@ -3,7 +3,7 @@ import { AppState, Platform, StyleSheet, View } from 'react-native';
 import { AudioModule, RecordingPresets, setAudioModeAsync, useAudioPlayer, useAudioPlayerStatus, useAudioRecorder } from 'expo-audio';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { File, Paths } from 'expo-file-system';
-import { Mic, Play, Square } from 'lucide-react-native';
+import { Mic, Pause, Play, Square } from 'lucide-react-native';
 import { Text } from '../../components/RTLText';
 import { TactileButton } from '../../components/TactileButton';
 import { useAppearance } from '../../theme/useAppearance';
@@ -119,22 +119,19 @@ export function StoryVoiceRecorder({ storyId, profileId, onBegin, onRecordingCha
     finally { locked.current = false; if (active.current) setBusy(false); }
   };
 
-  return <View style={[s.panel, { backgroundColor: c.lavender, borderColor: c.edge }]}>
-    <Text style={[s.title, { color: c.ink }]}>خوێندنەوەی خۆمان</Text>
-    <Text style={{ color: c.muted }}>خۆت یان لەگەڵ دایک و باوک چیرۆکەکە بخوێننەوە، پاشان گوێی لێ بگرنەوە.</Text>
+  return <View style={s.panel}>
     <View style={s.row}>
       <TactileButton accessibilityRole="button" accessibilityLabel={recording ? 'وەستاندن و هەڵگرتنی خوێندنەوە' : 'تۆمارکردنی خوێندنەوە'} disabled={busy} onPress={() => void toggle()} style={[s.button, { backgroundColor: recording ? '#b91c1c' : c.mintDark }]}>
-        {recording ? <Square size={20} color="#ffffff" /> : <Mic size={20} color="#ffffff" />}<Text style={s.buttonText}>{recording ? 'وەستاندن و هەڵگرتن' : uri ? 'دووبارە تۆمار بکەم' : 'دەنگمان تۆمار بکەین'}</Text>
+        {recording ? <Square size={18} color="#ffffff" /> : <Mic size={19} color="#ffffff" />}
       </TactileButton>
-      {uri && !recording && <TactileButton accessibilityRole="button" accessibilityLabel="گوێگرتن لە خوێندنەوەی خۆمان" disabled={busy} onPress={() => void play()} style={[s.button, { backgroundColor: c.paper }]}><Play size={20} color={c.ink} /><Text style={{ color: c.ink }}>{playback.playing ? 'بوەستێنە' : 'گوێ بگرەوە'}</Text></TactileButton>}
+      {uri && !recording && <TactileButton accessibilityRole="button" accessibilityLabel={playback.playing ? 'وەستاندنی خوێندنەوەی خۆمان' : 'گوێگرتن لە خوێندنەوەی خۆمان'} disabled={busy} onPress={() => void play()} style={[s.button, { backgroundColor: c.lavender }]}>{playback.playing ? <Pause size={18} color={c.ink} /> : <Play size={18} color={c.ink} />}</TactileButton>}
     </View>
-    {recording && <Text accessibilityLiveRegion="polite" style={{ color: c.ink }}>● دەنگ تۆمار دەکرێت…</Text>}
-    {!!error && <Text accessibilityRole="alert" style={{ color: c.ink }}>{error}</Text>}
+    {!!error && <Text accessibilityRole="alert" style={[s.error, { color: c.ink }]}>{error}</Text>}
   </View>;
 }
 const s = StyleSheet.create({
-  panel: { width: '100%', maxWidth: 620, alignSelf: 'center', padding: 14, borderWidth: 1, borderRadius: 20, gap: 8, marginBottom: 16 },
-  title: { fontSize: 16, fontWeight: '700' }, row: { flexDirection: 'row', flexWrap: 'wrap', gap: 8 },
-  button: { minHeight: 48, padding: 12, borderRadius: 16, flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6, flexGrow: 1, flexShrink: 1 },
-  buttonText: { color: '#ffffff', flexShrink: 1 },
+  panel: { alignItems: 'center', gap: 4 },
+  row: { flexDirection: 'row', gap: 4 },
+  button: { width: 44, height: 44, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
+  error: { maxWidth: 120, fontSize: 12, textAlign: 'center' },
 });

@@ -47,7 +47,7 @@ const Inner: React.FC<Props> = ({ text, resetKey, onResult }) => {
   const verdict = result?.verdict;
   return <View style={s.wrap}>
     <TouchableOpacity accessibilityRole="button" accessibilityLabel={listening ? 'وەستان' : 'من دەیخوێنمەوە'} onPress={toggle} style={[s.mic, listening && s.micOn]}>
-      {verdict === 'great' ? <Star size={30} color="#fff" fill="#fff" /> : verdict === 'good' ? <Check size={30} color="#fff" /> : verdict === 'again' ? <RotateCcw size={28} color="#fff" /> : <Mic size={30} color="#fff" />}
+      {verdict === 'great' ? <Star size={20} color="#fff" fill="#fff" /> : verdict === 'good' ? <Check size={20} color="#fff" /> : verdict === 'again' ? <RotateCcw size={20} color="#fff" /> : <Mic size={20} color="#fff" />}
     </TouchableOpacity>
     {result && <View style={s.words}>{result.words.map((w, i) => <Text key={i} style={[s.word, w.heard && s.heard]}>{w.word}</Text>)}</View>}
   </View>;
@@ -56,8 +56,8 @@ const Inner: React.FC<Props> = ({ text, resetKey, onResult }) => {
 export const ReadAloudButton: React.FC<Props> = props => speech ? <Inner {...props} /> : null;
 
 const s = StyleSheet.create({
-  wrap: { alignItems: 'center', gap: 12, paddingVertical: 8 },
-  mic: { width: 72, height: 72, borderRadius: 36, backgroundColor: '#7357e8', borderBottomWidth: 5, borderBottomColor: '#4a35b3', alignItems: 'center', justifyContent: 'center' },
+  wrap: { alignItems: 'center', gap: 6, paddingVertical: 4 },
+  mic: { width: 44, height: 44, borderRadius: 15, backgroundColor: '#7357e8', borderBottomWidth: 3, borderBottomColor: '#4a35b3', alignItems: 'center', justifyContent: 'center' },
   micOn: { backgroundColor: '#e8575f', borderBottomColor: '#b3353d' },
   words: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, justifyContent: 'center' },
   word: { fontSize: 18, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 12, backgroundColor: '#eef0f3', color: '#657d79', overflow: 'hidden' },

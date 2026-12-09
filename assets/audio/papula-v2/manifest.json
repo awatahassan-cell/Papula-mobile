@@ -7472,6 +7472,41 @@
       "file": "cc93cd03f60c463af2acf2251456c73929d80a48ca76d961e2656f3d87e26c45.mp3",
       "bytes": 94501,
       "characters": 67
+    },
+    "23ccf498b8b1d20c36d041991c199df9b06f0ca724502d7267ef6b18a27cfac4": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "bytes": 1313270,
+      "characters": 1087
+    },
+    "4b7706816103d77b5c20c4779e148d29a15191ed49b3decf79080188de9839d3": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "bytes": 1464154,
+      "characters": 1064
+    },
+    "063057a808b6f8edac9c67bfde75beb4c2aef30ff6156c73e6e2666cbf8e3fdc": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "bytes": 1405221,
+      "characters": 1091
+    },
+    "fa283826d2cf5fa3eeaf301b9db384ded908e8fb2ccbae9be858a7207517ab8d": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "bytes": 1437404,
+      "characters": 1093
+    },
+    "aca26f6f47feb4ec46142208376ff574936b2c0b489b94878834d60602da3978": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "bytes": 1360500,
+      "characters": 1058
+    },
+    "c6f7233b7871d334f844f8680f23cc2ea8fc6931208f8c5b671df970e4cc17a2": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "bytes": 1360500,
+      "characters": 1041
+    },
+    "2ab453bd8c6491d3f2d98723121ff59dead1196878f570d48baa5b7de886c0a8": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "bytes": 1283595,
+      "characters": 964
     }
   },
   "records": {
@@ -77864,7 +77899,7435 @@
       ],
       "category": "prompt",
       "standalone": true
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 0,
+      "end": 2.973,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.48,
+          "to": 1.12
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.2,
+          "to": 1.76
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.8,
+          "to": 1.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 1.96,
+          "to": 2.48
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 2.64,
+          "to": 2.973
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دارا».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 3.385,
+      "end": 6.48,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 3.4,
+          "to": 3.92
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 4,
+          "to": 4.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 4.72,
+          "to": 5.28
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 5.32,
+          "to": 5.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 5.48,
+          "to": 6
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 6.16,
+          "to": 6.48
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دارا و دار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 6.825,
+      "end": 10.373,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 6.84,
+          "to": 7.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 7.48,
+          "to": 8.16
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 8.24,
+          "to": 8.72
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 8.76,
+          "to": 8.88
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 8.92,
+          "to": 9.44
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 9.6,
+          "to": 9.92
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 9.96,
+          "to": 10
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 10.08,
+          "to": 10.373
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «داو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 10.745,
+      "end": 13.76,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 10.76,
+          "to": 11.36
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 11.4,
+          "to": 12.08
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 12.16,
+          "to": 12.64
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 12.68,
+          "to": 12.8
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 12.84,
+          "to": 13.36
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 13.52,
+          "to": 13.76
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دوو دار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 14.205,
+      "end": 17.413,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 14.22,
+          "to": 14.72
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 14.8,
+          "to": 15.44
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 15.52,
+          "to": 16.04
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 16.08,
+          "to": 16.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 16.24,
+          "to": 16.72
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 16.88,
+          "to": 17.12
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "from": 17.16,
+          "to": 17.413
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «وازی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 17.805,
+      "end": 20.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 17.82,
+          "to": 18.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 18.36,
+          "to": 19.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 19.12,
+          "to": 19.6
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 19.64,
+          "to": 19.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 19.8,
+          "to": 20.32
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 20.48,
+          "to": 20.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دۆ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 21.185,
+      "end": 24,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 21.2,
+          "to": 21.76
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 21.8,
+          "to": 22.453
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 22.56,
+          "to": 23.04
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 23.08,
+          "to": 23.2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 23.24,
+          "to": 23.76
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 23.92,
+          "to": 24
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 24.425,
+      "end": 27.4,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 24.44,
+          "to": 25
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 25.04,
+          "to": 25.68
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 25.76,
+          "to": 26.32
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 26.36,
+          "to": 26.48
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 26.52,
+          "to": 26.96
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 27.2,
+          "to": 27.4
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دادە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 27.805,
+      "end": 30.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 27.82,
+          "to": 28.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 28.36,
+          "to": 29.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 29.12,
+          "to": 29.6
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 29.64,
+          "to": 29.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 29.8,
+          "to": 30.32
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 30.48,
+          "to": 30.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ڕاو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 31.245,
+      "end": 34.12,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 31.26,
+          "to": 31.76
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 31.8,
+          "to": 32.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 32.56,
+          "to": 33.04
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 33.08,
+          "to": 33.2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 33.24,
+          "to": 33.76
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 33.92,
+          "to": 34.12
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دۆ ڕژاوە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 34.464999999999996,
+      "end": 38,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 34.48,
+          "to": 35.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 35.08,
+          "to": 35.76
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 35.84,
+          "to": 36.36
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 36.4,
+          "to": 36.52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 36.56,
+          "to": 37.12
+        },
+        {
+          "start": 36,
+          "end": 39,
+          "from": 37.24,
+          "to": 37.36
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "from": 37.44,
+          "to": 38
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «زریزە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 38.385,
+      "end": 41.44,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 38.4,
+          "to": 38.8
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 38.88,
+          "to": 39.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 39.6,
+          "to": 40.12
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 40.16,
+          "to": 40.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 40.32,
+          "to": 40.8
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 41,
+          "to": 41.44
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «داری درێژ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 41.825,
+      "end": 45.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 41.84,
+          "to": 42.28
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 42.32,
+          "to": 43.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 43.12,
+          "to": 43.56
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 43.6,
+          "to": 43.72
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 43.76,
+          "to": 44.32
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 44.52,
+          "to": 44.72
+        },
+        {
+          "start": 42,
+          "end": 48,
+          "from": 44.8,
+          "to": 45.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاودان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 45.665,
+      "end": 48.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 45.68,
+          "to": 46.12
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 46.16,
+          "to": 46.88
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 46.96,
+          "to": 47.4
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 47.44,
+          "to": 47.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 47.6,
+          "to": 48.16
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "from": 48.28,
+          "to": 48.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «نازی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 49.185,
+      "end": 52.24,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 49.2,
+          "to": 49.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 49.68,
+          "to": 50.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 50.48,
+          "to": 50.92
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 50.96,
+          "to": 51.08
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 51.12,
+          "to": 51.68
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 51.88,
+          "to": 52.24
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دار دەڕوێنم».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 52.625,
+      "end": 56,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 52.64,
+          "to": 53.08
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 53.12,
+          "to": 53.84
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 53.92,
+          "to": 54.36
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 54.4,
+          "to": 54.52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 54.56,
+          "to": 55.12
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 55.32,
+          "to": 55.44
+        },
+        {
+          "start": 41,
+          "end": 50,
+          "from": 55.52,
+          "to": 56
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مەڕە زەرد».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 56.385,
+      "end": 59.68,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 56.4,
+          "to": 56.84
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 56.88,
+          "to": 57.6
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 57.68,
+          "to": 58.133
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 58.16,
+          "to": 58.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 58.32,
+          "to": 58.88
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 58.987,
+          "to": 59.2
+        },
+        {
+          "start": 42,
+          "end": 48,
+          "from": 59.28,
+          "to": 59.68
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مێوژی نایاب».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 60.065,
+      "end": 63.68,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 60.08,
+          "to": 60.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 60.56,
+          "to": 61.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 61.36,
+          "to": 61.8
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 61.84,
+          "to": 61.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 62,
+          "to": 62.56
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 62.68,
+          "to": 63.04
+        },
+        {
+          "start": 43,
+          "end": 50,
+          "from": 63.12,
+          "to": 63.68
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «بەبەی زەینەب».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 64.065,
+      "end": 67.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 64.08,
+          "to": 64.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 64.56,
+          "to": 65.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 65.36,
+          "to": 65.8
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 65.84,
+          "to": 65.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 66,
+          "to": 66.56
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 66.693,
+          "to": 66.96
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "from": 67.04,
+          "to": 67.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «باران دەبارێت».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 67.985,
+      "end": 71.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 68,
+          "to": 68.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 68.48,
+          "to": 69.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 69.28,
+          "to": 69.72
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 69.76,
+          "to": 69.88
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 69.92,
+          "to": 70.48
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 70.68,
+          "to": 70.88
+        },
+        {
+          "start": 43,
+          "end": 52,
+          "from": 70.96,
+          "to": 71.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «تەیارە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 71.985,
+      "end": 75.04,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 72,
+          "to": 72.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 72.48,
+          "to": 73.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 73.28,
+          "to": 73.72
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 73.76,
+          "to": 73.88
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 73.92,
+          "to": 74.44
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "from": 74.56,
+          "to": 75.04
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «وەس بە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 75.505,
+      "end": 78.48,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 75.52,
+          "to": 75.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 75.92,
+          "to": 76.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 76.72,
+          "to": 77.173
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 77.2,
+          "to": 77.32
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 77.36,
+          "to": 77.92
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 78.04,
+          "to": 78.24
+        },
+        {
+          "start": 41,
+          "end": 45,
+          "from": 78.32,
+          "to": 78.48
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سێو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222497b9ad39ec0e81e45ff7a8168d081ec41fb1af2225487d01c0598c6e91f0.mp3",
+      "start": 78.865,
+      "end": 81.84,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 78.88,
+          "to": 79.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 79.36,
+          "to": 80.08
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 80.16,
+          "to": 80.6
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 80.64,
+          "to": 80.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 80.8,
+          "to": 81.36
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 81.52,
+          "to": 81.84
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ڕۆژ باش».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 0,
+      "end": 3.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.52,
+          "to": 1.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.28,
+          "to": 1.84
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.88,
+          "to": 2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 2.04,
+          "to": 2.56
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 2.96,
+          "to": 3.28
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "from": 3.36,
+          "to": 3.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «شووشە شیر».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 4.105,
+      "end": 8.04,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 4.12,
+          "to": 4.76
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 4.8,
+          "to": 5.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 5.6,
+          "to": 6.16
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 6.2,
+          "to": 6.32
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 6.36,
+          "to": 6.88
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 7.28,
+          "to": 7.68
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "from": 7.76,
+          "to": 8.04
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «شەڕە مریشک».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 8.465,
+      "end": 12.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 8.48,
+          "to": 9.12
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 9.2,
+          "to": 9.84
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 9.92,
+          "to": 10.52
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 10.56,
+          "to": 10.68
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 10.72,
+          "to": 11.36
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 11.72,
+          "to": 12
+        },
+        {
+          "start": 42,
+          "end": 49,
+          "from": 12.08,
+          "to": 12.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کەوی من».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 13.184999999999999,
+      "end": 16.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 13.2,
+          "to": 13.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 13.68,
+          "to": 14.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 14.48,
+          "to": 15
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 15.04,
+          "to": 15.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 15.2,
+          "to": 15.84
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 16.12,
+          "to": 16.4
+        },
+        {
+          "start": 42,
+          "end": 46,
+          "from": 16.48,
+          "to": 16.72
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «یاریی تۆپ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 17.265,
+      "end": 21.04,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 17.28,
+          "to": 17.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 17.76,
+          "to": 18.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 18.56,
+          "to": 19.04
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 19.08,
+          "to": 19.2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 19.28,
+          "to": 19.84
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 20.2,
+          "to": 20.6
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "from": 20.64,
+          "to": 21.04
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پشە سپی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 21.585,
+      "end": 25.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 21.6,
+          "to": 22.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 22.08,
+          "to": 22.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 22.88,
+          "to": 23.4
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 23.44,
+          "to": 23.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 23.6,
+          "to": 24.24
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 24.56,
+          "to": 24.8
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "from": 24.88,
+          "to": 25.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سێ سەگ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 25.745,
+      "end": 29.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 25.76,
+          "to": 26.2
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 26.24,
+          "to": 26.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 27.04,
+          "to": 27.56
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 27.6,
+          "to": 27.72
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 27.76,
+          "to": 28.4
+        },
+        {
+          "start": 36,
+          "end": 39,
+          "from": 28.72,
+          "to": 28.96
+        },
+        {
+          "start": 40,
+          "end": 45,
+          "from": 29,
+          "to": 29.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کارە سپی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 29.905,
+      "end": 33.44,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 29.92,
+          "to": 30.28
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 30.32,
+          "to": 31.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 31.12,
+          "to": 31.64
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 31.68,
+          "to": 31.8
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 31.84,
+          "to": 32.48
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 32.76,
+          "to": 33.04
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "from": 33.12,
+          "to": 33.44
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مەل».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 34.065,
+      "end": 37.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 34.08,
+          "to": 34.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 34.507,
+          "to": 35.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 35.36,
+          "to": 35.8
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 35.84,
+          "to": 35.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 36,
+          "to": 36.64
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 37,
+          "to": 37.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «بلوێر لێدان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 37.825,
+      "end": 41.68,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 37.84,
+          "to": 38.24
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 38.32,
+          "to": 39.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 39.12,
+          "to": 39.6
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 39.64,
+          "to": 39.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 39.84,
+          "to": 40.4
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 40.8,
+          "to": 41.12
+        },
+        {
+          "start": 43,
+          "end": 50,
+          "from": 41.16,
+          "to": 41.68
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «هێلکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 42.144999999999996,
+      "end": 45.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 42.16,
+          "to": 42.56
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 42.64,
+          "to": 43.36
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 43.44,
+          "to": 43.96
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 44,
+          "to": 44.12
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 44.16,
+          "to": 44.8
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 45.08,
+          "to": 45.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاوازی گوڵ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 46.144999999999996,
+      "end": 49.84,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 46.16,
+          "to": 46.56
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 46.6,
+          "to": 47.36
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 47.44,
+          "to": 47.893
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 47.92,
+          "to": 48.04
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 48.08,
+          "to": 48.72
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 49,
+          "to": 49.52
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 49.6,
+          "to": 49.84
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کالەک».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 50.464999999999996,
+      "end": 53.84,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 50.48,
+          "to": 50.84
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 50.88,
+          "to": 51.6
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 51.68,
+          "to": 52.2
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 52.24,
+          "to": 52.36
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 52.4,
+          "to": 53.04
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 53.32,
+          "to": 53.84
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کۆتر و ڕیشۆڵە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 54.464999999999996,
+      "end": 58.4,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 54.48,
+          "to": 54.84
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 54.88,
+          "to": 55.6
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 55.68,
+          "to": 56.2
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 56.24,
+          "to": 56.36
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 56.4,
+          "to": 57.04
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 57.32,
+          "to": 57.68
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 57.72,
+          "to": 57.76
+        },
+        {
+          "start": 44,
+          "end": 52,
+          "from": 57.8,
+          "to": 58.4
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کەڵەباب و قاز».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 58.865,
+      "end": 62.88,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 58.88,
+          "to": 59.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 59.36,
+          "to": 60.08
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 60.16,
+          "to": 60.68
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 60.72,
+          "to": 60.84
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 60.88,
+          "to": 61.52
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 61.8,
+          "to": 62.32
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "from": 62.36,
+          "to": 62.4
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "from": 62.48,
+          "to": 62.88
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دیلانی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 63.425,
+      "end": 66.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 63.44,
+          "to": 63.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 63.92,
+          "to": 64.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 64.72,
+          "to": 65.24
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 65.28,
+          "to": 65.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 65.44,
+          "to": 66.08
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "from": 66.36,
+          "to": 66.96
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کەف».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 67.505,
+      "end": 70.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 67.52,
+          "to": 67.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 67.92,
+          "to": 68.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 68.72,
+          "to": 69.24
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 69.28,
+          "to": 69.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 69.44,
+          "to": 70.08
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 70.36,
+          "to": 70.72
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «فرفرۆکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 71.345,
+      "end": 74.88,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 71.36,
+          "to": 71.72
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 71.76,
+          "to": 72.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 72.56,
+          "to": 73.08
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 73.12,
+          "to": 73.24
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 73.28,
+          "to": 73.92
+        },
+        {
+          "start": 36,
+          "end": 46,
+          "from": 74.28,
+          "to": 74.88
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کەو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 75.505,
+      "end": 78.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 75.52,
+          "to": 75.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 75.92,
+          "to": 76.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 76.72,
+          "to": 77.24
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 77.28,
+          "to": 77.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 77.44,
+          "to": 78.08
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 78.36,
+          "to": 78.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مرۆڤ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 79.265,
+      "end": 82.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 79.28,
+          "to": 79.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 79.68,
+          "to": 80.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 80.48,
+          "to": 81
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 81.04,
+          "to": 81.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 81.2,
+          "to": 81.84
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 82.2,
+          "to": 82.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «گڤە گڤی با».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 83.185,
+      "end": 86.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 83.2,
+          "to": 83.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 83.68,
+          "to": 84.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 84.48,
+          "to": 85
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 85.04,
+          "to": 85.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 85.2,
+          "to": 85.84
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 86.16,
+          "to": 86.36
+        },
+        {
+          "start": 41,
+          "end": 44,
+          "from": 86.4,
+          "to": 86.64
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "from": 86.72,
+          "to": 86.96
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «نانی ساج».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a0f95d6e9f98e2cd52cfb93622e6138c39a401c5422a3bfd9fe3d3e349a40ddd.mp3",
+      "start": 87.585,
+      "end": 91.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 87.6,
+          "to": 87.96
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 88,
+          "to": 88.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 88.8,
+          "to": 89.32
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 89.36,
+          "to": 89.48
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 89.52,
+          "to": 90.16
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 90.56,
+          "to": 90.8
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "from": 90.88,
+          "to": 91.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «جووجەکان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 0,
+      "end": 3.48,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.48,
+          "to": 1.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.28,
+          "to": 1.84
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.88,
+          "to": 2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 2.04,
+          "to": 2.56
+        },
+        {
+          "start": 36,
+          "end": 47,
+          "from": 2.88,
+          "to": 3.48
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مام وورچ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 3.8649999999999998,
+      "end": 7.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 3.88,
+          "to": 4.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 4.52,
+          "to": 5.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 5.28,
+          "to": 5.88
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 5.92,
+          "to": 6
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 6.08,
+          "to": 6.64
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 7.04,
+          "to": 7.2
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "from": 7.28,
+          "to": 7.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «چالاک».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 8.065,
+      "end": 11.52,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 8.08,
+          "to": 8.56
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 8.6,
+          "to": 9.36
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 9.44,
+          "to": 9.893
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 9.92,
+          "to": 10.04
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 10.08,
+          "to": 10.64
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 10.96,
+          "to": 11.52
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «شاخ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 11.985,
+      "end": 15.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 12,
+          "to": 12.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 12.48,
+          "to": 13.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 13.28,
+          "to": 13.787
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 13.813,
+          "to": 13.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 14,
+          "to": 14.56
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 14.88,
+          "to": 15.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «نەسرین خان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 15.745,
+      "end": 19.36,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 15.76,
+          "to": 16.2
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 16.24,
+          "to": 16.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 17.04,
+          "to": 17.547
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 17.573,
+          "to": 17.68
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 17.76,
+          "to": 18.32
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 18.52,
+          "to": 18.96
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 19.04,
+          "to": 19.36
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «گا بەڵەک».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 19.745,
+      "end": 23.36,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 19.76,
+          "to": 20.24
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 20.28,
+          "to": 20.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 21.12,
+          "to": 21.56
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 21.6,
+          "to": 21.72
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 21.76,
+          "to": 22.32
+        },
+        {
+          "start": 36,
+          "end": 39,
+          "from": 22.64,
+          "to": 22.8
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "from": 22.88,
+          "to": 23.36
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «گوڵ و ڕێحانە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 23.745,
+      "end": 27.52,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 23.76,
+          "to": 24.24
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 24.28,
+          "to": 24.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 25.12,
+          "to": 25.56
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 25.6,
+          "to": 25.72
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 25.76,
+          "to": 26.32
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 26.6,
+          "to": 26.8
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "from": 26.84,
+          "to": 26.88
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "from": 26.96,
+          "to": 27.52
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «بەرخ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 27.985,
+      "end": 31.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 28,
+          "to": 28.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 28.48,
+          "to": 29.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 29.28,
+          "to": 29.787
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 29.813,
+          "to": 29.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 30,
+          "to": 30.56
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 30.84,
+          "to": 31.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «عەلی شیش».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 31.665,
+      "end": 35.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 31.68,
+          "to": 32.12
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 32.16,
+          "to": 32.88
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 32.96,
+          "to": 33.467
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 33.493,
+          "to": 33.6
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 33.68,
+          "to": 34.24
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 34.48,
+          "to": 34.72
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "from": 34.8,
+          "to": 35.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «قەلە ڕەش».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 35.665,
+      "end": 39.12,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 35.68,
+          "to": 36.12
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 36.16,
+          "to": 36.88
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 36.96,
+          "to": 37.467
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 37.493,
+          "to": 37.6
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 37.68,
+          "to": 38.24
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 38.48,
+          "to": 38.68
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "from": 38.72,
+          "to": 39.12
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «غارغارێن».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 39.585,
+      "end": 43.04,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 39.6,
+          "to": 40.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 40.08,
+          "to": 40.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 40.88,
+          "to": 41.387
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 41.413,
+          "to": 41.52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 41.6,
+          "to": 42.16
+        },
+        {
+          "start": 36,
+          "end": 47,
+          "from": 42.4,
+          "to": 43.04
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مۆسیقا و ستران».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 43.505,
+      "end": 47.36,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 43.52,
+          "to": 43.96
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 44,
+          "to": 44.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 44.8,
+          "to": 45.307
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 45.333,
+          "to": 45.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 45.52,
+          "to": 46.08
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 46.28,
+          "to": 46.8
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "from": 46.84,
+          "to": 46.88
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "from": 46.96,
+          "to": 47.36
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «یاری».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 47.825,
+      "end": 51.12,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 47.84,
+          "to": 48.28
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 48.32,
+          "to": 49.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 49.12,
+          "to": 49.6
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 49.64,
+          "to": 49.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 49.84,
+          "to": 50.4
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 50.64,
+          "to": 51.12
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کاری ناوماڵ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 51.505,
+      "end": 55.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 51.52,
+          "to": 52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 52.027,
+          "to": 52.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 52.88,
+          "to": 53.32
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 53.36,
+          "to": 53.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 53.52,
+          "to": 54.08
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 54.36,
+          "to": 54.64
+        },
+        {
+          "start": 42,
+          "end": 50,
+          "from": 54.72,
+          "to": 55.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کۆلارە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 55.665,
+      "end": 59.04,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 55.68,
+          "to": 56.12
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 56.16,
+          "to": 56.88
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 56.96,
+          "to": 57.467
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 57.493,
+          "to": 57.6
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 57.68,
+          "to": 58.24
+        },
+        {
+          "start": 36,
+          "end": 45,
+          "from": 58.44,
+          "to": 59.04
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ترێ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 59.505,
+      "end": 62.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 59.52,
+          "to": 59.96
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 60,
+          "to": 60.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 60.8,
+          "to": 61.307
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 61.333,
+          "to": 61.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 61.52,
+          "to": 62.08
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 62.32,
+          "to": 62.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پشیلەکەم».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 63.105,
+      "end": 66.48,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 63.12,
+          "to": 63.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 63.6,
+          "to": 64.24
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 64.4,
+          "to": 64.84
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 64.88,
+          "to": 65
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 65.04,
+          "to": 65.6
+        },
+        {
+          "start": 36,
+          "end": 47,
+          "from": 65.8,
+          "to": 66.48
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دەنگی مۆسیقا».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 66.945,
+      "end": 70.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 66.96,
+          "to": 67.4
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 67.44,
+          "to": 68.16
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 68.24,
+          "to": 68.747
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 68.773,
+          "to": 68.88
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 68.96,
+          "to": 69.52
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 69.76,
+          "to": 70.12
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "from": 70.16,
+          "to": 70.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ساڵ تەواو بوو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 71.185,
+      "end": 74.92,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 71.2,
+          "to": 71.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 71.707,
+          "to": 72.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 72.56,
+          "to": 72.987
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 73.013,
+          "to": 73.12
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 73.2,
+          "to": 73.76
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 74.08,
+          "to": 74.24
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "from": 74.32,
+          "to": 74.72
+        },
+        {
+          "start": 47,
+          "end": 52,
+          "from": 74.8,
+          "to": 74.92
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دارا و دوو دار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 75.345,
+      "end": 79.12,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 75.36,
+          "to": 75.8
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 75.84,
+          "to": 76.56
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 76.64,
+          "to": 77.147
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 77.173,
+          "to": 77.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 77.36,
+          "to": 77.92
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 78.28,
+          "to": 78.48
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 78.56,
+          "to": 78.6
+        },
+        {
+          "start": 44,
+          "end": 47,
+          "from": 78.64,
+          "to": 78.84
+        },
+        {
+          "start": 48,
+          "end": 53,
+          "from": 78.88,
+          "to": 79.12
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «باران و دار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 79.585,
+      "end": 83.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 79.6,
+          "to": 80.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 80.08,
+          "to": 80.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 80.88,
+          "to": 81.387
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 81.413,
+          "to": 81.52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 81.6,
+          "to": 82.16
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 82.52,
+          "to": 82.8
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 82.88,
+          "to": 82.96
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "from": 83.12,
+          "to": 83.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئارام و هەنار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "49fe72ea1804cb7e72c086ea72da10fa38431fee8610a185f780040754709d47.mp3",
+      "start": 83.745,
+      "end": 87.52,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 83.76,
+          "to": 84.2
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 84.24,
+          "to": 84.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 85.04,
+          "to": 85.547
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 85.573,
+          "to": 85.68
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 85.76,
+          "to": 86.32
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 86.56,
+          "to": 86.96
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 87,
+          "to": 87.04
+        },
+        {
+          "start": 45,
+          "end": 52,
+          "from": 87.12,
+          "to": 87.52
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ورچ و وێنە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 0,
+      "end": 3.76,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.48,
+          "to": 1.173
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.28,
+          "to": 1.76
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.8,
+          "to": 1.88
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 1.92,
+          "to": 2.48
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 2.88,
+          "to": 3.2
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "from": 3.28,
+          "to": 3.36
+        },
+        {
+          "start": 43,
+          "end": 49,
+          "from": 3.44,
+          "to": 3.76
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پەری و پەردە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 4.1850000000000005,
+      "end": 8.08,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 4.2,
+          "to": 4.84
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 4.88,
+          "to": 5.573
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 5.68,
+          "to": 6.16
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 6.2,
+          "to": 6.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 6.32,
+          "to": 6.88
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 7.28,
+          "to": 7.52
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 7.6,
+          "to": 7.68
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "from": 7.76,
+          "to": 8.08
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دوو بووکی سوور».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 8.545,
+      "end": 12.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 8.56,
+          "to": 9.16
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 9.2,
+          "to": 9.893
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 10,
+          "to": 10.52
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 10.56,
+          "to": 10.64
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 10.72,
+          "to": 11.28
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 11.76,
+          "to": 11.92
+        },
+        {
+          "start": 41,
+          "end": 46,
+          "from": 12,
+          "to": 12.32
+        },
+        {
+          "start": 47,
+          "end": 53,
+          "from": 12.48,
+          "to": 12.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «زانا و زەنگ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 13.264999999999999,
+      "end": 17.12,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 13.28,
+          "to": 13.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 13.76,
+          "to": 14.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 14.56,
+          "to": 15
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 15.04,
+          "to": 15.12
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 15.2,
+          "to": 15.76
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 16.2,
+          "to": 16.56
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 16.64,
+          "to": 16.72
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 16.8,
+          "to": 17.12
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «باران و بەفر».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 17.665,
+      "end": 21.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 17.68,
+          "to": 18.08
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 18.16,
+          "to": 18.88
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 18.96,
+          "to": 19.4
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 19.44,
+          "to": 19.52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 19.6,
+          "to": 20.16
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 20.56,
+          "to": 20.96
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 21.04,
+          "to": 21.12
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 21.2,
+          "to": 21.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاسک و ئاو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 22.064999999999998,
+      "end": 25.76,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 22.08,
+          "to": 22.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 22.56,
+          "to": 23.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 23.36,
+          "to": 23.8
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 23.84,
+          "to": 23.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 24,
+          "to": 24.56
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 24.92,
+          "to": 25.28
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 25.36,
+          "to": 25.44
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 25.52,
+          "to": 25.76
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ڕۆژین و ڕێگا».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 26.224999999999998,
+      "end": 30.16,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 26.24,
+          "to": 26.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 26.72,
+          "to": 27.44
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 27.52,
+          "to": 27.973
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 28,
+          "to": 28.08
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 28.16,
+          "to": 28.8
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 29.12,
+          "to": 29.6
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 29.68,
+          "to": 29.76
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 29.84,
+          "to": 30.16
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «مینا و ماسی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 30.705,
+      "end": 34.56,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 30.72,
+          "to": 31.12
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 31.2,
+          "to": 31.92
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 32,
+          "to": 32.427
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 32.453,
+          "to": 32.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 32.64,
+          "to": 33.2
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 33.56,
+          "to": 33.92
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 34,
+          "to": 34.08
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 34.12,
+          "to": 34.56
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ناز و نان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 35.025,
+      "end": 38.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 35.04,
+          "to": 35.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 35.52,
+          "to": 36.24
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 36.32,
+          "to": 36.773
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 36.8,
+          "to": 36.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 36.96,
+          "to": 37.6
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 37.92,
+          "to": 38.24
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "from": 38.32,
+          "to": 38.4
+        },
+        {
+          "start": 43,
+          "end": 48,
+          "from": 38.56,
+          "to": 38.72
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سێوەکەی شێر».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 39.185,
+      "end": 42.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 39.2,
+          "to": 39.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 39.68,
+          "to": 40.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 40.48,
+          "to": 40.933
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 40.96,
+          "to": 41.04
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 41.12,
+          "to": 41.76
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 42.08,
+          "to": 42.56
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "from": 42.72,
+          "to": 42.96
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «تارا و تۆپ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 43.425,
+      "end": 47.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 43.44,
+          "to": 43.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 43.92,
+          "to": 44.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 44.72,
+          "to": 45.173
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 45.2,
+          "to": 45.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 45.36,
+          "to": 46
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 46.28,
+          "to": 46.64
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 46.68,
+          "to": 46.72
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 46.88,
+          "to": 47.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «یاسەمین و یاری».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 47.585,
+      "end": 51.68,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 47.6,
+          "to": 48.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 48.08,
+          "to": 48.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 48.88,
+          "to": 49.333
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 49.36,
+          "to": 49.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 49.52,
+          "to": 50.16
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 50.44,
+          "to": 51.04
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "from": 51.12,
+          "to": 51.2
+        },
+        {
+          "start": 47,
+          "end": 53,
+          "from": 51.28,
+          "to": 51.68
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سارا و سێو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 52.065,
+      "end": 55.84,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 52.08,
+          "to": 52.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 52.56,
+          "to": 53.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 53.36,
+          "to": 53.813
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 53.84,
+          "to": 53.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 54,
+          "to": 54.64
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 54.96,
+          "to": 55.36
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 55.4,
+          "to": 55.44
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 55.6,
+          "to": 55.84
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «شەماڵ و شێر».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 56.305,
+      "end": 60.16,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 56.32,
+          "to": 56.76
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 56.8,
+          "to": 57.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 57.6,
+          "to": 58.04
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 58.08,
+          "to": 58.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 58.24,
+          "to": 58.8
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 59.2,
+          "to": 59.6
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 59.68,
+          "to": 59.76
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "from": 59.84,
+          "to": 60.16
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پەری و پەپوولە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 60.545,
+      "end": 64.4,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 60.56,
+          "to": 61
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 61.04,
+          "to": 61.76
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 61.84,
+          "to": 62.293
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 62.32,
+          "to": 62.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 62.48,
+          "to": 63.12
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 63.4,
+          "to": 63.68
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 63.72,
+          "to": 63.76
+        },
+        {
+          "start": 44,
+          "end": 53,
+          "from": 63.84,
+          "to": 64.4
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «لالە و لیمۆ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 64.865,
+      "end": 68.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 64.88,
+          "to": 65.28
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 65.36,
+          "to": 66.08
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 66.16,
+          "to": 66.587
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 66.613,
+          "to": 66.72
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 66.8,
+          "to": 67.36
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 67.68,
+          "to": 68.08
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 68.12,
+          "to": 68.16
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 68.24,
+          "to": 68.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «گوڵ و دڵخۆشی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 69.105,
+      "end": 73.04,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 69.12,
+          "to": 69.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 69.6,
+          "to": 70.32
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 70.4,
+          "to": 70.827
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 70.853,
+          "to": 70.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 71.04,
+          "to": 71.6
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 71.96,
+          "to": 72.16
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "from": 72.24,
+          "to": 72.32
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "from": 72.36,
+          "to": 73.04
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کاوە و کتێب».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 73.425,
+      "end": 77.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 73.44,
+          "to": 73.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 73.92,
+          "to": 74.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 74.72,
+          "to": 75.173
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 75.2,
+          "to": 75.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 75.36,
+          "to": 76
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 76.28,
+          "to": 76.64
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 76.693,
+          "to": 76.747
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 76.8,
+          "to": 77.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «گەلا و گوڵ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 77.585,
+      "end": 81.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 77.6,
+          "to": 78.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 78.08,
+          "to": 78.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 78.88,
+          "to": 79.333
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 79.36,
+          "to": 79.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 79.52,
+          "to": 80.16
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 80.48,
+          "to": 80.72
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 80.8,
+          "to": 80.88
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 80.96,
+          "to": 81.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سۆما و مۆز».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 81.585,
+      "end": 85.44,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 81.6,
+          "to": 82.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 82.08,
+          "to": 82.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 82.88,
+          "to": 83.333
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 83.36,
+          "to": 83.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 83.52,
+          "to": 84.16
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 84.48,
+          "to": 84.88
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 84.92,
+          "to": 84.96
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 85.04,
+          "to": 85.44
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «جوان و جل».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a74fcf8ee121b41e6ce78f5802b6d491fd5cee83536203912875f570b66d4602.mp3",
+      "start": 85.905,
+      "end": 89.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 85.92,
+          "to": 86.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 86.4,
+          "to": 87.12
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 87.2,
+          "to": 87.627
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 87.653,
+          "to": 87.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 87.84,
+          "to": 88.4
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 88.76,
+          "to": 89.12
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 89.2,
+          "to": 89.28
+        },
+        {
+          "start": 44,
+          "end": 48,
+          "from": 89.44,
+          "to": 89.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «چیا و چۆلەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 0,
+      "end": 3.76,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.48,
+          "to": 1.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.28,
+          "to": 1.76
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.8,
+          "to": 1.88
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 1.92,
+          "to": 2.48
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 2.88,
+          "to": 3.12
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "from": 3.2,
+          "to": 3.24
+        },
+        {
+          "start": 43,
+          "end": 51,
+          "from": 3.28,
+          "to": 3.76
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خەجاڵ و خەرگۆش».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 4.305000000000001,
+      "end": 8.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 4.32,
+          "to": 5
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 5.04,
+          "to": 5.84
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 5.92,
+          "to": 6.347
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 6.373,
+          "to": 6.48
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 6.56,
+          "to": 7.12
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 7.4,
+          "to": 7.84
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 7.92,
+          "to": 8
+        },
+        {
+          "start": 45,
+          "end": 53,
+          "from": 8.08,
+          "to": 8.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «حەسەن لە حەوشە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 9.264999999999999,
+      "end": 13.12,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 9.28,
+          "to": 9.76
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 9.8,
+          "to": 10.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 10.56,
+          "to": 11
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 11.04,
+          "to": 11.12
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 11.2,
+          "to": 11.76
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 12.12,
+          "to": 12.52
+        },
+        {
+          "start": 43,
+          "end": 45,
+          "from": 12.56,
+          "to": 12.68
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "from": 12.72,
+          "to": 13.12
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ژینا و ژوور».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 13.825,
+      "end": 17.52,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 13.84,
+          "to": 14.24
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 14.32,
+          "to": 15.04
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 15.12,
+          "to": 15.547
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 15.573,
+          "to": 15.68
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 15.76,
+          "to": 16.32
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 16.68,
+          "to": 16.96
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 17.04,
+          "to": 17.12
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 17.2,
+          "to": 17.52
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «فەرهاد و فیل».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 18.145,
+      "end": 21.92,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 18.16,
+          "to": 18.6
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 18.64,
+          "to": 19.36
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 19.44,
+          "to": 19.84
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 19.88,
+          "to": 20
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 20.08,
+          "to": 20.64
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 20.92,
+          "to": 21.44
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "from": 21.48,
+          "to": 21.52
+        },
+        {
+          "start": 46,
+          "end": 51,
+          "from": 21.6,
+          "to": 21.92
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ڤیان و ڤازە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 22.544999999999998,
+      "end": 26.32,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 22.56,
+          "to": 23
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 23.04,
+          "to": 23.76
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 23.84,
+          "to": 24.267
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 24.293,
+          "to": 24.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 24.48,
+          "to": 25.04
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 25.36,
+          "to": 25.68
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 25.76,
+          "to": 25.84
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 25.92,
+          "to": 26.32
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «قادر و قەلەم».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 26.945,
+      "end": 30.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 26.96,
+          "to": 27.4
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 27.44,
+          "to": 28.16
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 28.24,
+          "to": 28.667
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 28.693,
+          "to": 28.8
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 28.88,
+          "to": 29.44
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 29.76,
+          "to": 30.08
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 30.12,
+          "to": 30.16
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "from": 30.32,
+          "to": 30.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاسک و غونچە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 31.265,
+      "end": 34.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 31.28,
+          "to": 31.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 31.76,
+          "to": 32.4
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 32.48,
+          "to": 32.933
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 32.96,
+          "to": 33.12
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 33.16,
+          "to": 33.68
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 34.04,
+          "to": 34.4
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 34.44,
+          "to": 34.48
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "from": 34.56,
+          "to": 34.96
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «عەلی و چاویلکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 35.665,
+      "end": 39.36,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 35.68,
+          "to": 36.08
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 36.12,
+          "to": 36.8
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 36.88,
+          "to": 37.32
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 37.36,
+          "to": 37.44
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 37.52,
+          "to": 38.08
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 38.4,
+          "to": 38.64
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 38.68,
+          "to": 38.72
+        },
+        {
+          "start": 44,
+          "end": 53,
+          "from": 38.8,
+          "to": 39.36
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «هانا و هەنار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 39.985,
+      "end": 43.76,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 40,
+          "to": 40.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 40.48,
+          "to": 41.2
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 41.28,
+          "to": 41.707
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 41.733,
+          "to": 41.84
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 41.92,
+          "to": 42.48
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 42.8,
+          "to": 43.12
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 43.2,
+          "to": 43.24
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "from": 43.28,
+          "to": 43.76
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دارا و بێچووە پشیلەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 44.305,
+      "end": 48.56,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 44.32,
+          "to": 44.76
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 44.8,
+          "to": 45.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 45.6,
+          "to": 46.027
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 46.053,
+          "to": 46.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 46.24,
+          "to": 46.8
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 47.12,
+          "to": 47.44
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 47.52,
+          "to": 47.56
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 47.6,
+          "to": 47.973
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "from": 48,
+          "to": 48.56
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «هێلین و سێوە سوورەکانی باپیرە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 49.185,
+      "end": 54.08,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 49.2,
+          "to": 49.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 49.68,
+          "to": 50.32
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 50.4,
+          "to": 50.853
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 50.88,
+          "to": 51
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 51.04,
+          "to": 51.6
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 51.96,
+          "to": 52.32
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 52.4,
+          "to": 52.48
+        },
+        {
+          "start": 45,
+          "end": 49,
+          "from": 52.56,
+          "to": 52.84
+        },
+        {
+          "start": 50,
+          "end": 59,
+          "from": 52.88,
+          "to": 53.52
+        },
+        {
+          "start": 60,
+          "end": 68,
+          "from": 53.6,
+          "to": 54.08
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پەپوولە شیلان و نێرگزەکان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 54.705,
+      "end": 59.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 54.72,
+          "to": 55.16
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 55.2,
+          "to": 55.92
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 56,
+          "to": 56.427
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 56.453,
+          "to": 56.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 56.64,
+          "to": 57.2
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 57.493,
+          "to": 57.84
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "from": 57.92,
+          "to": 58.32
+        },
+        {
+          "start": 51,
+          "end": 52,
+          "from": 58.36,
+          "to": 58.4
+        },
+        {
+          "start": 53,
+          "end": 64,
+          "from": 58.48,
+          "to": 59.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاڵا و چۆلەکە بچووکەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 59.745,
+      "end": 64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 59.76,
+          "to": 60.2
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 60.24,
+          "to": 60.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 61.04,
+          "to": 61.44
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 61.48,
+          "to": 61.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 61.6,
+          "to": 62.24
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 62.52,
+          "to": 62.8
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 62.84,
+          "to": 62.88
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 62.96,
+          "to": 63.36
+        },
+        {
+          "start": 51,
+          "end": 61,
+          "from": 63.44,
+          "to": 64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «بێوار و نەمامە سەوزەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 64.625,
+      "end": 68.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 64.64,
+          "to": 65.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 65.08,
+          "to": 65.76
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 65.84,
+          "to": 66.28
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 66.32,
+          "to": 66.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 66.48,
+          "to": 67.04
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 67.4,
+          "to": 67.84
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 67.88,
+          "to": 67.92
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 67.96,
+          "to": 68.36
+        },
+        {
+          "start": 52,
+          "end": 61,
+          "from": 68.4,
+          "to": 68.96
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ڕۆژین و مێروولە ماندوونەناسەکان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 69.585,
+      "end": 74.4,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 69.6,
+          "to": 70
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 70.04,
+          "to": 70.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 70.8,
+          "to": 71.24
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 71.28,
+          "to": 71.36
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 71.44,
+          "to": 72
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 72.32,
+          "to": 72.8
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 72.84,
+          "to": 72.88
+        },
+        {
+          "start": 45,
+          "end": 52,
+          "from": 72.96,
+          "to": 73.36
+        },
+        {
+          "start": 53,
+          "end": 70,
+          "from": 73.48,
+          "to": 74.4
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «زانیار و دەستەکانی دایکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 75.025,
+      "end": 79.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 75.04,
+          "to": 75.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 75.52,
+          "to": 76.16
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 76.24,
+          "to": 76.693
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 76.72,
+          "to": 76.84
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 76.88,
+          "to": 77.44
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 77.84,
+          "to": 78.32
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "from": 78.36,
+          "to": 78.4
+        },
+        {
+          "start": 46,
+          "end": 55,
+          "from": 78.48,
+          "to": 79.12
+        },
+        {
+          "start": 56,
+          "end": 63,
+          "from": 79.2,
+          "to": 79.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سۆما و چاویلکەکەی باپیرە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "155a6f261ee3fb2453531e7d0460c5087e493586855645146ba6a359d47c9a46.mp3",
+      "start": 80.225,
+      "end": 84.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 80.24,
+          "to": 80.64
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 80.72,
+          "to": 81.36
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 81.44,
+          "to": 81.88
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 81.92,
+          "to": 82
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 82.08,
+          "to": 82.64
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 83.04,
+          "to": 83.36
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 83.4,
+          "to": 83.44
+        },
+        {
+          "start": 44,
+          "end": 54,
+          "from": 83.52,
+          "to": 84.16
+        },
+        {
+          "start": 55,
+          "end": 63,
+          "from": 84.24,
+          "to": 84.72
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کاوە و میوانە نەناسراوەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 0,
+      "end": 4.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.48,
+          "to": 1.173
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.28,
+          "to": 1.84
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.867,
+          "to": 1.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 2,
+          "to": 2.56
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 2.96,
+          "to": 3.28
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 3.36,
+          "to": 3.44
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 3.52,
+          "to": 3.92
+        },
+        {
+          "start": 51,
+          "end": 64,
+          "from": 3.96,
+          "to": 4.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ژینۆ و برا بچووکەکەی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 5.505,
+      "end": 9.92,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 5.52,
+          "to": 6
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 6.027,
+          "to": 6.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 6.88,
+          "to": 7.333
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 7.36,
+          "to": 7.48
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 7.52,
+          "to": 8.16
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 8.56,
+          "to": 8.96
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 9.04,
+          "to": 9.12
+        },
+        {
+          "start": 44,
+          "end": 47,
+          "from": 9.2,
+          "to": 9.28
+        },
+        {
+          "start": 48,
+          "end": 59,
+          "from": 9.36,
+          "to": 9.92
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «شەماڵ و دیارییەکەی ڕۆژی جەژن».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 10.545,
+      "end": 15.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 10.56,
+          "to": 11.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 11.12,
+          "to": 11.84
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 12,
+          "to": 12.427
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 12.453,
+          "to": 12.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 12.64,
+          "to": 13.2
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 13.6,
+          "to": 14
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 14.08,
+          "to": 14.16
+        },
+        {
+          "start": 45,
+          "end": 55,
+          "from": 14.24,
+          "to": 14.84
+        },
+        {
+          "start": 56,
+          "end": 60,
+          "from": 14.88,
+          "to": 15.2
+        },
+        {
+          "start": 61,
+          "end": 67,
+          "from": 15.28,
+          "to": 15.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «لاڤە و نانە گەرمەکەی دراوسێ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 16.224999999999998,
+      "end": 21.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 16.24,
+          "to": 16.72
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 16.8,
+          "to": 17.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 17.68,
+          "to": 18.107
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 18.133,
+          "to": 18.24
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 18.32,
+          "to": 18.88
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 19.28,
+          "to": 19.68
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 19.72,
+          "to": 19.76
+        },
+        {
+          "start": 44,
+          "end": 48,
+          "from": 19.84,
+          "to": 20.12
+        },
+        {
+          "start": 49,
+          "end": 57,
+          "from": 20.16,
+          "to": 20.64
+        },
+        {
+          "start": 58,
+          "end": 66,
+          "from": 20.68,
+          "to": 21.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئەژین و بەرماڵە بچووکەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 21.825,
+      "end": 26.48,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 21.84,
+          "to": 22.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 22.4,
+          "to": 23.12
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 23.28,
+          "to": 23.707
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 23.733,
+          "to": 23.84
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 23.92,
+          "to": 24.48
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 24.853,
+          "to": 25.2
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 25.28,
+          "to": 25.36
+        },
+        {
+          "start": 45,
+          "end": 52,
+          "from": 25.44,
+          "to": 25.84
+        },
+        {
+          "start": 53,
+          "end": 63,
+          "from": 25.92,
+          "to": 26.48
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «بڕوا و دڵۆپە ئاوەکان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 27.105,
+      "end": 31.6,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 27.12,
+          "to": 27.6
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 27.627,
+          "to": 28.32
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 28.48,
+          "to": 28.933
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 28.96,
+          "to": 29.08
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 29.12,
+          "to": 29.68
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 30.08,
+          "to": 30.48
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 30.52,
+          "to": 30.56
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 30.64,
+          "to": 31
+        },
+        {
+          "start": 50,
+          "end": 59,
+          "from": 31.04,
+          "to": 31.6
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «نارین و وشە جوانەکان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 32.225,
+      "end": 36.8,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 32.24,
+          "to": 32.72
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 32.747,
+          "to": 33.44
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 33.6,
+          "to": 34.053
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 34.08,
+          "to": 34.2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 34.24,
+          "to": 34.8
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 35.2,
+          "to": 35.68
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 35.76,
+          "to": 35.84
+        },
+        {
+          "start": 45,
+          "end": 48,
+          "from": 35.96,
+          "to": 36.12
+        },
+        {
+          "start": 49,
+          "end": 59,
+          "from": 36.16,
+          "to": 36.8
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «هەڵۆ و ژوورە پەرشوبڵاوەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 37.425,
+      "end": 42,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 37.44,
+          "to": 37.92
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 37.947,
+          "to": 38.64
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 38.8,
+          "to": 39.253
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 39.28,
+          "to": 39.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 39.44,
+          "to": 40
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 40.44,
+          "to": 40.8
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 40.827,
+          "to": 40.853
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 40.88,
+          "to": 41.16
+        },
+        {
+          "start": 50,
+          "end": 64,
+          "from": 41.2,
+          "to": 42
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سارا و ئەستێرەی پێش خەوتن».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 42.705,
+      "end": 47.44,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 42.72,
+          "to": 43.16
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 43.2,
+          "to": 43.92
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 44.08,
+          "to": 44.507
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 44.533,
+          "to": 44.64
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 44.72,
+          "to": 45.28
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 45.68,
+          "to": 46.08
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 46.12,
+          "to": 46.16
+        },
+        {
+          "start": 44,
+          "end": 52,
+          "from": 46.24,
+          "to": 46.72
+        },
+        {
+          "start": 53,
+          "end": 56,
+          "from": 46.8,
+          "to": 47
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "from": 47.04,
+          "to": 47.44
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «میران و کانییە پاکەکەی گوند».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 48.065,
+      "end": 52.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 48.08,
+          "to": 48.56
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 48.6,
+          "to": 49.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 49.52,
+          "to": 49.893
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 49.92,
+          "to": 50.04
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 50.08,
+          "to": 50.64
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 51.08,
+          "to": 51.52
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 51.56,
+          "to": 51.6
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 51.68,
+          "to": 52.04
+        },
+        {
+          "start": 52,
+          "end": 59,
+          "from": 52.08,
+          "to": 52.56
+        },
+        {
+          "start": 60,
+          "end": 66,
+          "from": 52.64,
+          "to": 52.96
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پەری و قەڵەمە ونبووەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 53.585,
+      "end": 58,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 53.6,
+          "to": 54.08
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 54.16,
+          "to": 54.88
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 55.04,
+          "to": 55.413
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 55.44,
+          "to": 55.56
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 55.6,
+          "to": 56.16
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 56.52,
+          "to": 56.8
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 56.84,
+          "to": 56.88
+        },
+        {
+          "start": 44,
+          "end": 50,
+          "from": 56.96,
+          "to": 57.36
+        },
+        {
+          "start": 51,
+          "end": 61,
+          "from": 57.48,
+          "to": 58
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کاروان و پاسکیلە شینەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 58.705,
+      "end": 63.36,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 58.72,
+          "to": 59.16
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 59.2,
+          "to": 59.92
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 60.08,
+          "to": 60.507
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 60.533,
+          "to": 60.64
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 60.72,
+          "to": 61.28
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 61.64,
+          "to": 62.08
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "from": 62.16,
+          "to": 62.24
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "from": 62.32,
+          "to": 62.8
+        },
+        {
+          "start": 54,
+          "end": 62,
+          "from": 62.88,
+          "to": 63.36
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «کانی و زەردەخەنە گەورەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 64.065,
+      "end": 68.56,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 64.08,
+          "to": 64.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 64.56,
+          "to": 65.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 65.44,
+          "to": 65.813
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 65.84,
+          "to": 65.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 66,
+          "to": 66.56
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 66.96,
+          "to": 67.28
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 67.32,
+          "to": 67.36
+        },
+        {
+          "start": 44,
+          "end": 53,
+          "from": 67.44,
+          "to": 68.04
+        },
+        {
+          "start": 54,
+          "end": 63,
+          "from": 68.08,
+          "to": 68.56
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «شوان و دەنگی تووڕەیی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 69.265,
+      "end": 73.68,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 69.28,
+          "to": 69.72
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 69.76,
+          "to": 70.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 70.64,
+          "to": 71.067
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 71.093,
+          "to": 71.2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 71.28,
+          "to": 71.84
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 72.24,
+          "to": 72.56
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 72.64,
+          "to": 72.72
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 72.8,
+          "to": 73.12
+        },
+        {
+          "start": 50,
+          "end": 59,
+          "from": 73.2,
+          "to": 73.68
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «هانا و هاوڕێ نوێیەکەی قوتابخانە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 74.385,
+      "end": 79.36,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 74.4,
+          "to": 74.8
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 74.88,
+          "to": 75.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 75.76,
+          "to": 76.133
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 76.16,
+          "to": 76.28
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 76.32,
+          "to": 76.88
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 77.32,
+          "to": 77.68
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 77.72,
+          "to": 77.76
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "from": 77.84,
+          "to": 78.16
+        },
+        {
+          "start": 50,
+          "end": 58,
+          "from": 78.24,
+          "to": 78.64
+        },
+        {
+          "start": 59,
+          "end": 70,
+          "from": 78.72,
+          "to": 79.36
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئاراس و بەڵێنەکەی بە باوکی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6b766838c76b1fd54666c43794e48362f9a700b7182202ea6a6ab1a073d168d4.mp3",
+      "start": 80.065,
+      "end": 84.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 80.08,
+          "to": 80.48
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 80.56,
+          "to": 81.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 81.44,
+          "to": 81.813
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 81.84,
+          "to": 81.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 82,
+          "to": 82.56
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 82.92,
+          "to": 83.36
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 83.44,
+          "to": 83.52
+        },
+        {
+          "start": 45,
+          "end": 54,
+          "from": 83.6,
+          "to": 84.12
+        },
+        {
+          "start": 55,
+          "end": 57,
+          "from": 84.16,
+          "to": 84.28
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "from": 84.32,
+          "to": 84.72
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «دڵنیا و مانگی ڕەمەزان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 0,
+      "end": 4.56,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 0.48,
+          "to": 1.173
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.28,
+          "to": 1.787
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 1.813,
+          "to": 1.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 1.96,
+          "to": 2.48
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 2.88,
+          "to": 3.28
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 3.48,
+          "to": 3.52
+        },
+        {
+          "start": 45,
+          "end": 50,
+          "from": 3.6,
+          "to": 3.96
+        },
+        {
+          "start": 51,
+          "end": 60,
+          "from": 4,
+          "to": 4.56
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «سۆران و سندوقی خێرەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 5.265000000000001,
+      "end": 9.92,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 5.28,
+          "to": 5.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 5.76,
+          "to": 6.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 6.56,
+          "to": 7.013
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 7.04,
+          "to": 7.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 7.2,
+          "to": 7.84
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 8.16,
+          "to": 8.64
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 8.72,
+          "to": 8.8
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 8.88,
+          "to": 9.36
+        },
+        {
+          "start": 52,
+          "end": 60,
+          "from": 9.44,
+          "to": 9.92
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «گەشبین و کتێبخانە بچووکەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 10.625,
+      "end": 15.44,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 10.64,
+          "to": 11.04
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 11.12,
+          "to": 11.84
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 11.92,
+          "to": 12.373
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 12.4,
+          "to": 12.52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 12.56,
+          "to": 13.2
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 13.48,
+          "to": 14
+        },
+        {
+          "start": 44,
+          "end": 45,
+          "from": 14.08,
+          "to": 14.16
+        },
+        {
+          "start": 46,
+          "end": 54,
+          "from": 14.24,
+          "to": 14.8
+        },
+        {
+          "start": 55,
+          "end": 65,
+          "from": 14.88,
+          "to": 15.44
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «تارا و ئەستێرەکانی شەوی زستان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 16.064999999999998,
+      "end": 21.2,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 16.08,
+          "to": 16.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 16.56,
+          "to": 17.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 17.36,
+          "to": 17.813
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 17.84,
+          "to": 17.96
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 18,
+          "to": 18.64
+        },
+        {
+          "start": 36,
+          "end": 41,
+          "from": 18.92,
+          "to": 19.28
+        },
+        {
+          "start": 42,
+          "end": 43,
+          "from": 19.36,
+          "to": 19.44
+        },
+        {
+          "start": 44,
+          "end": 55,
+          "from": 19.52,
+          "to": 20.32
+        },
+        {
+          "start": 56,
+          "end": 60,
+          "from": 20.4,
+          "to": 20.64
+        },
+        {
+          "start": 61,
+          "end": 68,
+          "from": 20.72,
+          "to": 21.2
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «بەڵێن و پێڵاوە کۆنەکە».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 21.745,
+      "end": 26.24,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 21.76,
+          "to": 22.16
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 22.24,
+          "to": 22.96
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 23.04,
+          "to": 23.493
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 23.52,
+          "to": 23.64
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 23.68,
+          "to": 24.32
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 24.6,
+          "to": 25.04
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 25.08,
+          "to": 25.12
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 25.2,
+          "to": 25.68
+        },
+        {
+          "start": 52,
+          "end": 60,
+          "from": 25.76,
+          "to": 26.24
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «ئەستێرە و باخچەی هیوا».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 26.865,
+      "end": 31.28,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 26.88,
+          "to": 27.28
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 27.36,
+          "to": 28.08
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 28.16,
+          "to": 28.613
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 28.64,
+          "to": 28.76
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 28.8,
+          "to": 29.44
+        },
+        {
+          "start": 36,
+          "end": 44,
+          "from": 29.733,
+          "to": 30.24
+        },
+        {
+          "start": 45,
+          "end": 46,
+          "from": 30.28,
+          "to": 30.32
+        },
+        {
+          "start": 47,
+          "end": 53,
+          "from": 30.4,
+          "to": 30.88
+        },
+        {
+          "start": 54,
+          "end": 60,
+          "from": 30.96,
+          "to": 31.28
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «باخچەی بچووک».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 31.905,
+      "end": 35.68,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 31.92,
+          "to": 32.32
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 32.4,
+          "to": 33.12
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 33.2,
+          "to": 33.653
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 33.68,
+          "to": 33.8
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 33.84,
+          "to": 34.48
+        },
+        {
+          "start": 36,
+          "end": 43,
+          "from": 34.8,
+          "to": 35.2
+        },
+        {
+          "start": 44,
+          "end": 51,
+          "from": 35.28,
+          "to": 35.68
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «پشیلە و ماسی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 36.305,
+      "end": 40.24,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 36.32,
+          "to": 36.72
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 36.8,
+          "to": 37.52
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 37.6,
+          "to": 38.053
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 38.08,
+          "to": 38.2
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 38.24,
+          "to": 38.88
+        },
+        {
+          "start": 36,
+          "end": 42,
+          "from": 39.2,
+          "to": 39.6
+        },
+        {
+          "start": 43,
+          "end": 44,
+          "from": 39.64,
+          "to": 39.68
+        },
+        {
+          "start": 45,
+          "end": 51,
+          "from": 39.76,
+          "to": 40.24
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆر و مانگ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 40.865,
+      "end": 44.4,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 40.88,
+          "to": 41.28
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 41.307,
+          "to": 42
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 42.16,
+          "to": 42.587
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 42.613,
+          "to": 42.72
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 42.8,
+          "to": 43.36
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 43.64,
+          "to": 43.92
+        },
+        {
+          "start": 41,
+          "end": 42,
+          "from": 43.96,
+          "to": 44
+        },
+        {
+          "start": 43,
+          "end": 49,
+          "from": 44.08,
+          "to": 44.4
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: دار».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 45.025,
+      "end": 49.52,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 45.04,
+          "to": 45.44
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 45.52,
+          "to": 46.24
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 46.32,
+          "to": 46.773
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 46.8,
+          "to": 46.92
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 46.96,
+          "to": 47.6
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 47.88,
+          "to": 48.08
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 48.12,
+          "to": 48.8
+        },
+        {
+          "start": 53,
+          "end": 58,
+          "from": 49.32,
+          "to": 49.52
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: نان».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 50.144999999999996,
+      "end": 54.48,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 50.16,
+          "to": 50.56
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 50.6,
+          "to": 51.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 51.44,
+          "to": 51.867
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 51.893,
+          "to": 52
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 52.08,
+          "to": 52.64
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 52.92,
+          "to": 53.12
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 53.16,
+          "to": 53.84
+        },
+        {
+          "start": 53,
+          "end": 58,
+          "from": 54.32,
+          "to": 54.48
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: گوڵ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 55.105,
+      "end": 59.52,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 55.12,
+          "to": 55.52
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 55.6,
+          "to": 56.32
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 56.4,
+          "to": 56.853
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 56.88,
+          "to": 57
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 57.04,
+          "to": 57.68
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 57.96,
+          "to": 58.16
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 58.2,
+          "to": 58.88
+        },
+        {
+          "start": 53,
+          "end": 58,
+          "from": 59.24,
+          "to": 59.52
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: ماسی».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 60.065,
+      "end": 64.64,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 60.08,
+          "to": 60.56
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 60.587,
+          "to": 61.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 61.44,
+          "to": 61.867
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 61.893,
+          "to": 62
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 62.08,
+          "to": 62.64
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 62.92,
+          "to": 63.12
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 63.16,
+          "to": 63.84
+        },
+        {
+          "start": 53,
+          "end": 59,
+          "from": 64.16,
+          "to": 64.64
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: باران».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 65.265,
+      "end": 69.84,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 65.28,
+          "to": 65.68
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 65.76,
+          "to": 66.48
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 66.56,
+          "to": 67.013
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 67.04,
+          "to": 67.16
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 67.2,
+          "to": 67.84
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 68.12,
+          "to": 68.32
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 68.36,
+          "to": 69.04
+        },
+        {
+          "start": 53,
+          "end": 60,
+          "from": 69.36,
+          "to": 69.84
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: خۆر».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 70.465,
+      "end": 74.88,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 70.48,
+          "to": 70.88
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 70.96,
+          "to": 71.68
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 71.76,
+          "to": 72.213
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 72.24,
+          "to": 72.36
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 72.4,
+          "to": 73.04
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 73.32,
+          "to": 73.52
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 73.56,
+          "to": 74.24
+        },
+        {
+          "start": 53,
+          "end": 58,
+          "from": 74.6,
+          "to": 74.88
+        }
+      ],
+      "category": "story-opening"
+    },
+    "[1,\"چیرۆکی ئەمجارەمان بریتییە لە چیرۆکی «خۆم دەخوێنمەوە: مانگ».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
+      "start": 75.505,
+      "end": 80,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 75.52,
+          "to": 75.92
+        },
+        {
+          "start": 7,
+          "end": 17,
+          "from": 76,
+          "to": 76.72
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 76.8,
+          "to": 77.253
+        },
+        {
+          "start": 26,
+          "end": 28,
+          "from": 77.28,
+          "to": 77.4
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 77.44,
+          "to": 78.08
+        },
+        {
+          "start": 36,
+          "end": 40,
+          "from": 78.36,
+          "to": 78.56
+        },
+        {
+          "start": 41,
+          "end": 52,
+          "from": 78.6,
+          "to": 79.28
+        },
+        {
+          "start": 53,
+          "end": 59,
+          "from": 79.6,
+          "to": 80
+        }
+      ],
+      "category": "story-opening"
     }
   },
-  "completedAt": "2026-12-04T08:34:50.152Z"
+  "completedAt": "2026-12-09T15:24:04.277Z"
 }

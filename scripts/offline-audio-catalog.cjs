@@ -12,7 +12,7 @@ function catalog() {
   const data = file => load(path.join(root, 'src', file));
   const { mockLetters } = data('data/mockLetters.ts');
   const { LEARNING_WORDS } = data('services/learningEngine.ts');
-  const { learningStoryChunks } = data('services/storyPlayback.ts');
+  const { learningStoryChunks, storyOpening } = data('services/storyPlayback.ts');
   const { getKurdishStrokeGuide } = data('data/kurdishLetterGuides.ts');
   const { spokenAs } = data('data/pronunciations.ts');
   const entries = new Map();
@@ -81,6 +81,7 @@ function catalog() {
   for (const text of ADVENTURE_TEXTS) addExtra(text, 'adventure');
   for (const text of GUIDE_TEXTS) addExtra(text, 'guide');
   for (const text of Object.values(data('features/freeplay/freePlayText.ts').FREE_PLAY_GUIDES)) addExtra(text, 'freeplay');
+  for (const story of narrationCatalog().stories) addExtra(storyOpening(story.titleKu), 'story-opening');
   return [...entries.values()];
 }
 

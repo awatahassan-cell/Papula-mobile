@@ -2,7 +2,7 @@ import { BackButton } from '../../components/BackButton';
 import { TactileButton as TouchableOpacity } from '../../components/TactileButton';
 import { useAppearance, useThemeStyles } from '../../theme/useAppearance';
 import { mockLetters } from '../../data/mockLetters';
-import { LEARNING_PAGE_PAUSE_MS } from '../../services/storyPlayback';
+import { LEARNING_PAGE_PAUSE_MS, storyOpening, storyTextSections } from '../../services/storyPlayback';
 import { StorySequence } from '../learning/StorySequence';
 import { readableText } from '../../services/foundationalLearning';
 import React, { useState, useEffect, useRef } from 'react';
@@ -51,6 +51,8 @@ export const StoryReaderScreen: React.FC = () => {
   const [quizSuccess, setQuizSuccess] = useState<boolean | null>(null);
   const [storyFinished, setStoryFinished] = useState(false);
   const [familyRecording, setFamilyRecording] = useState(false);
+  const [sectionIndex, setSectionIndex] = useState(0);
+  const passageLimit = split ? 150 : info.height < 700 ? 90 : 125;
   useEffect(() => {
     if (storyFinished) clearCheckpoint?.();
     else if (selectedStory) saveCheckpoint?.({ kind: 'story', contentId: selectedStory.id, journeyLetterId: selectedStory.journeyLetterId, pageIndex, readMode });
@@ -84,7 +86,7 @@ export const StoryReaderScreen: React.FC = () => {
     return () => stopNarration();
     /* eslint-enable react-hooks/set-state-in-effect, react-hooks/immutability */
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [pageIndex, readMode, showQuiz, storyFinished, sequencing, learningPaused]);
+  }, [story?.id, pageIndex, readMode, showQuiz, storyFinished, sequencing, learningPaused]);
 
   useEffect(() => () => { if (quizTimerRef.current) clearTimeout(quizTimerRef.current); }, []);
 
@@ -98,6 +100,10 @@ export const StoryReaderScreen: React.FC = () => {
   }
 
   const currentPage: StoryPage = story.pages[pageIndex];
+  const sections = storyTextSections(currentPage.textKu, passageLimit);
+  const visibleSection = Math.min(sectionIndex, sections.length - 1);
+  const section = sections[visibleSection];
+  const hasNext = visibleSection < sections.length - 1 || pageIndex < story.pages.length - 1;
 
   const finishReading = () => {
     if (story.quiz) setShowQuiz(true);
@@ -110,29 +116,45 @@ export const StoryReaderScreen: React.FC = () => {
     }
   };
 
-  const startKaraokeNarration = (pIdx: number) => {
+  const startKaraokeNarration = (pIdx: number, fromSection = 0) => {
     stopNarration();
     setIsPlaying(true);
+    setSectionIndex(fromSection);
 
     const page = story.pages[pIdx];
+    const pageSections = storyTextSections(page.textKu, passageLimit);
     const token = narrationRef.current;
-    const readPage = () => { if(token !== narrationRef.current)return; void soundService.speakStory(story.id, page.pageNumber, page.textKu, {
-      onWord:(start,end)=>{if(token===narrationRef.current)setActiveWord({start,end});},
+    let started = false;
+    const readPage = () => {
+      if (token !== narrationRef.current || started) return;
+      started = true;
+      if (playbackTimerRef.current) clearTimeout(playbackTimerRef.current);
+      void soundService.speakStory(story.id, page.pageNumber, page.textKu, {
+      onWord:(start,end)=>{
+        if(token!==narrationRef.current)return;
+        setActiveWord({start,end});
+        if (pageSections.length > 1) setSectionIndex(start >= pageSections[1].offset ? 1 : fromSection);
+      },
       onEnd: () => {
       if (token !== narrationRef.current) return;
       setIsPlaying(false);
       setActiveWord(null);
+      setSectionIndex(pageSections.length - 1);
       if (readMode === 'read_to_me') {
         playbackTimerRef.current = setTimeout(() => {
           if (token !== narrationRef.current) return;
-          if (pIdx < story.pages.length - 1) setPageIndex(pIdx + 1);
+          if (pIdx < story.pages.length - 1) {
+            setSectionIndex(0);
+            setPageIndex(pIdx + 1);
+          }
           else finishReading();
         }, LEARNING_PAGE_PAUSE_MS);
       }
-    }, onError: () => { if (token === narrationRef.current) {setIsPlaying(false);setActiveWord(null);} }}); };
-    if(targetLetter && pIdx===0 && !introduced.current){
+    }, onError: () => { if (token === narrationRef.current) {setIsPlaying(false);setActiveWord(null);} }}, pageSections[fromSection]?.offset); };
+    if(pIdx===0 && !introduced.current && story.titleKu){
       introduced.current=true;
-      void soundService.speakWord(`پیتی ${targetLetter.name}`,{onEnd:()=>{if(token!==narrationRef.current)return;void soundService.speakWord('ئێستا با چیرۆکێک ببیستین. لە وشەکاندا پیتەکە بدۆزەوە.',{onEnd:readPage,onError:readPage});},onError:readPage});
+      playbackTimerRef.current = setTimeout(readPage, 12000);
+      void soundService.speakWord(storyOpening(story.titleKu),{allowDeviceVoice:true,onEnd:readPage,onError:readPage});
     }else readPage();
   };
 
@@ -140,7 +162,7 @@ export const StoryReaderScreen: React.FC = () => {
     if (isPlaying) {
       stopNarration();
     } else {
-      startKaraokeNarration(pageIndex);
+      startKaraokeNarration(pageIndex, visibleSection);
     }
   };
 
@@ -255,12 +277,34 @@ export const StoryReaderScreen: React.FC = () => {
     );
   }
 
+  const paragraph = (style: typeof styles.storyParagraph) => (
+    <Text testID="story-paragraph" accessibilityLabel={section.text} style={style}>
+      {[...section.text.matchAll(/\s+|\S+/gu)].map(match => {
+        const word = match[0];
+        const offset = section.offset + match.index;
+        if (/^\s/u.test(word)) return word;
+        return (
+          <InlineText key={offset} style={[activeWord && offset >= activeWord.start && offset < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(word)}>
+            {androidLetterHighlightRuns(word, targetLetter?.glyph).map((run, index) => run.target
+              ? <InlineText key={index} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText>
+              : Platform.OS === 'android' ? run.displayText : run.text)}
+          </InlineText>
+        );
+      })}
+    </Text>
+  );
+  const extraArt = currentPage.additionalImages ?? [];
+  const portraitArtSize = Math.min(340, Math.max(130, info.height * 0.27), (info.width - 40) / (extraArt.length + 1));
+
   return (
     <View style={styles.readerScreen}><ScrollView contentContainerStyle={[styles.container, tablet && { maxWidth: pageMax, width: '100%', alignSelf: 'center' }]}>
-      {targetLetter && <BackButton accessibilityLabel={`گەڕانەوە بۆ وانەی پیتی ${targetLetter.glyph}`} onPress={()=>{stopNarration();setSelectedLetter(targetLetter);setRoute(story.journeyLetterId?'garden-quest':'letter-detail');}} style={{ marginBottom: 12 }}>{`وانەی پیتی «${targetLetter.glyph}»`}</BackButton>}
-      {/* Mode Selector & Header */}
       <HelpHint text={exerciseHelp.story} disabled={familyRecording} />
-      <Text style={styles.storyTitle}>{story.titleKu}</Text>
+      <View style={styles.storyHeader}>
+        {targetLetter && <TouchableOpacity accessibilityRole="button" accessibilityLabel={`گەڕانەوە بۆ وانەی پیتی ${targetLetter.glyph}`} onPress={()=>{stopNarration();setSelectedLetter(targetLetter);setRoute(story.journeyLetterId?'garden-quest':'letter-detail');}} style={styles.lessonBack}><ArrowLeft size={22} color={tone('#334155')} /></TouchableOpacity>}
+        <Text style={styles.storyTitle}>{story.titleKu}</Text>
+        <StoryVoiceRecorder key={`${currentProfile.id}:${story.id}`} storyId={story.id} profileId={currentProfile.id}
+          paused={learningPaused} narrationPlaying={isPlaying} onBegin={() => { stopNarration(); setReadMode('i_read'); }} onRecordingChange={setFamilyRecording} />
+      </View>
       <View style={styles.headerRow}>
         <View style={styles.modeTabs}>
           <TouchableOpacity
@@ -292,9 +336,10 @@ export const StoryReaderScreen: React.FC = () => {
           </TouchableOpacity>
         </View>
 
-        <View accessible accessibilityLabel={`لاپەڕە ${pageIndex + 1} لە ${story.pages.length}`} style={styles.dots}>
+        <View accessible accessibilityLabel={`لاپەڕە ${pageIndex + 1} لە ${story.pages.length}${sections.length > 1 ? `، بەشی ${visibleSection + 1} لە ${sections.length}` : ''}`} style={styles.dots}>
           {story.pages.map((_, index) => <View key={index} style={[styles.dot, index < pageIndex && styles.dotDone, index === pageIndex && styles.dotOn]} />)}
         </View>
+        {sections.length > 1 && <Text style={styles.pageCountText}>{`${visibleSection + 1} / ${sections.length}`}</Text>}
       </View>
 
 
@@ -311,51 +356,42 @@ export const StoryReaderScreen: React.FC = () => {
 
       </View>
       <View style={styles.readerText}>
-      {readMode==='i_read' && !readableText(currentPage.textKu,currentProfile) && <Text style={styles.finishedSub}>وشە یان پیتی نوێ تێدایە؛ دەتوانیت بە یارمەتی بخوێنیتەوە یان گوێی لێ بگریت.</Text>}
-      {/* Synchronized Word by Word Karaoke Text */}
       <View style={[styles.readingCard, split && styles.readingCardSplit]}>
-        <Text testID="story-paragraph" accessibilityLabel={currentPage.textKu} style={[styles.storyParagraph, split && styles.storyParagraphSplit]}>
-          {currentPage.textKu.split(/(\s+)/).map((part, index, parts) => /\s/.test(part)
-            ? part
-            : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
-        </Text>
+        {paragraph({ ...styles.storyParagraph, ...styles.storyParagraphSplit })}
       </View>
-      {readMode==='i_read' && <ReadAloudButton text={currentPage.textKu} resetKey={`${story.id}-${pageIndex}`} />}
       </View>
     </View> : <>
-      {readMode==='i_read' && !readableText(currentPage.textKu,currentProfile) && <Text style={styles.finishedSub}>وشە یان پیتی نوێ تێدایە؛ دەتوانیت بە یارمەتی بخوێنیتەوە یان گوێی لێ بگریت.</Text>}
       {/* Stage: blurred picture backdrop, square picture on top, text glass overlapping its lower edge */}
       <View style={styles.stage}>
         {currentPage.illustrationImage !== undefined && <Image source={currentPage.illustrationImage} blurRadius={24} accessible={false} resizeMode="cover" style={[styles.stageBlur, Platform.OS === 'web' ? ({ filter: 'blur(24px)' } as object) : null]} />}
         {currentPage.illustrationImage !== undefined
-          ? <View style={[styles.stagePic, { aspectRatio: currentPage.illustrationAspectRatio ?? 1 }]}><Image source={currentPage.illustrationImage} accessibilityLabel={story.titleKu} resizeMode="cover" style={styles.stagePicImg} /></View>
+          ? <View style={styles.stageArtStrip}>
+              <View style={[styles.stagePic, { width: portraitArtSize, aspectRatio: currentPage.illustrationAspectRatio ?? 1 }]}><Image source={currentPage.illustrationImage} accessibilityLabel={story.titleKu} resizeMode="cover" style={styles.stagePicImg} /></View>
+              {extraArt.map((source, index) => <View key={index} style={{ width: portraitArtSize }}><ResponsiveStoryImage source={source} label={`${story.titleKu}، وێنەی ${index + 2}`} /></View>)}
+            </View>
           : <Text style={styles.illustrationEmoji}>{story.coverEmoji}</Text>}
         <View style={styles.stageGlass}>
-          <Text testID="story-paragraph" accessibilityLabel={currentPage.textKu} style={{ ...styles.storyParagraph, ...styles.stageText }}>
-            {currentPage.textKu.split(/(\s+)/).map((part, index, parts) => /\s/.test(part)
-              ? part
-              : <InlineText key={index} style={[activeWord && parts.slice(0,index).join('').length >= activeWord.start && parts.slice(0,index).join('').length < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(part)}>{androidLetterHighlightRuns(part, targetLetter?.glyph).map((run, runIndex) => run.target ? <InlineText key={runIndex} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText> : Platform.OS === 'android' ? run.displayText : run.text)}</InlineText>)}
-          </Text>
+          {paragraph({ ...styles.storyParagraph, ...styles.stageText })}
         </View>
       </View>
-      {currentPage.additionalImages?.map((source, index) => <ResponsiveStoryImage key={index} source={source} label={`${story.titleKu}، وێنەی ${index + 2}`} />)}
-
-      {readMode==='i_read' && <ReadAloudButton text={currentPage.textKu} resetKey={`${story.id}-${pageIndex}`} />}
     </>}
-      <View style={styles.recorderSlot}><StoryVoiceRecorder key={`${currentProfile.id}:${story.id}`} storyId={story.id} profileId={currentProfile.id}
-        paused={learningPaused} narrationPlaying={isPlaying} onBegin={() => { stopNarration(); setReadMode('i_read'); }} onRecordingChange={setFamilyRecording} /></View>
+      {readMode==='i_read' && !familyRecording && <ReadAloudButton text={section.text} resetKey={`${story.id}-${pageIndex}-${visibleSection}`} />}
     </ScrollView>
       {/* Navigation & Audio Controls */}
       <View style={[styles.controlsRow, tablet && { maxWidth: pageMax }]}>
         <TouchableOpacity
           onPress={() => {
-            if (pageIndex > 0) {
+            if (visibleSection > 0) {
+              stopNarration();
+              setSectionIndex(visibleSection - 1);
+            } else if (pageIndex > 0) {
               soundService.playPop();
+              setSectionIndex(storyTextSections(story.pages[pageIndex - 1].textKu, passageLimit).length - 1);
               setPageIndex(pageIndex - 1);
             }
           }}
-          disabled={pageIndex === 0}
-          style={[styles.navBtn, pageIndex === 0 && styles.navBtnDisabled]}
+          disabled={pageIndex === 0 && visibleSection === 0}
+          style={[styles.navBtn, pageIndex === 0 && visibleSection === 0 && styles.navBtnDisabled]}
         >
           <ChevronRight size={18} color={tone('#334155')} />
           <Text style={styles.navBtnText}>پێشوو</Text>
@@ -378,10 +414,14 @@ export const StoryReaderScreen: React.FC = () => {
         </TouchableOpacity>
 
         <TouchableOpacity
-          disabled={familyRecording && pageIndex === story.pages.length - 1}
+          disabled={familyRecording && !hasNext}
           onPress={() => {
             soundService.playPop();
-            if (pageIndex < story.pages.length - 1) {
+            if (visibleSection < sections.length - 1) {
+              stopNarration();
+              setSectionIndex(visibleSection + 1);
+            } else if (pageIndex < story.pages.length - 1) {
+              setSectionIndex(0);
               setPageIndex(pageIndex + 1);
             } else {
               finishReading();
@@ -390,7 +430,7 @@ export const StoryReaderScreen: React.FC = () => {
           style={styles.navBtn}
         >
           <Text style={styles.navBtnText}>
-            {pageIndex < story.pages.length - 1 ? 'دواتر' : story.quiz ? 'تاقیکردنەوە' : 'تەواو بکەم'}
+            {hasNext ? 'دواتر' : story.quiz ? 'تاقیکردنەوە' : 'تەواو بکەم'}
           </Text>
           <ChevronLeft size={18} color={tone('#334155')} />
         </TouchableOpacity>
@@ -423,15 +463,17 @@ const baseStyles = StyleSheet.create({
   completionSecondary:{width:'100%',minHeight:54,flexDirection:'row',alignItems:'center',justifyContent:'center',gap:8,padding:12,borderRadius:20,backgroundColor:'#ffffff',borderWidth:1.5,borderColor:'#dce9e1'},
   completionSecondaryText:{flexShrink:1,color:'#176445',fontSize:15,lineHeight:25,textAlign:'center',fontFamily:'IBMPlexSansArabic_600SemiBold'},
   readerScreen:{flex:1},
-  storyTitle:{fontFamily:'IBMPlexSansArabic_700Bold',fontSize:22,lineHeight:34,color:'#1e293b',textAlign:'center',marginBottom:8},
+  storyHeader:{flexDirection:'row',alignItems:'center',gap:6,marginBottom:6},
+  lessonBack:{width:44,height:44,alignItems:'center',justifyContent:'center'},
+  storyTitle:{flex:1,fontFamily:'IBMPlexSansArabic_700Bold',fontSize:19,lineHeight:28,color:'#1e293b',textAlign:'center'},
   dots:{flexDirection:'row',gap:6,alignItems:'center',justifyContent:'center',paddingVertical:2},dot:{width:9,height:9,borderRadius:5,backgroundColor:'#e2e8f0'},dotDone:{backgroundColor:'#b9aaf5'},dotOn:{width:26,backgroundColor:'#6d4fe0'},
   stage:{width:'100%',maxWidth:620,alignSelf:'center',borderRadius:30,overflow:'hidden',backgroundColor:'#c9bfe8',paddingBottom:12,shadowColor:'#4a35b3',shadowOffset:{width:0,height:8},shadowOpacity:0.2,shadowRadius:18,elevation:5},
   stageBlur:{position:'absolute',top:0,left:0,right:0,bottom:0,width:'100%',height:'100%',transform:[{scale:1.3}]},
-  stageText:{fontSize:22,lineHeight:38},
-  stagePic:{width:'100%',borderRadius:30,overflow:'hidden'},
+  stageText:{fontSize:21,lineHeight:33},
+  stageArtStrip:{flexDirection:'row',justifyContent:'center',gap:4},
+  stagePic:{borderRadius:26,overflow:'hidden'},
   stagePicImg:{position:'absolute',top:0,left:0,width:'100%',height:'100%'},
-  stageGlass:{marginHorizontal:10,marginTop:-64,backgroundColor:'rgba(255,255,255,0.93)',borderRadius:24,paddingVertical:12,paddingHorizontal:16,shadowColor:'#000',shadowOffset:{width:0,height:6},shadowOpacity:0.18,shadowRadius:14,elevation:4},
-  recorderSlot:{width:'100%',maxWidth:620,alignSelf:'center',marginTop:4},
+  stageGlass:{marginHorizontal:10,marginTop:-20,backgroundColor:'rgba(255,255,255,0.93)',borderRadius:24,paddingVertical:8,paddingHorizontal:12,shadowColor:'#000',shadowOffset:{width:0,height:6},shadowOpacity:0.18,shadowRadius:14,elevation:4},
   readerSplit:{flexDirection:'row',gap:24,alignItems:'stretch',justifyContent:'center'},readerText:{flex:1,minWidth:0,justifyContent:'center'},
   readingCardSplit:{maxWidth:undefined,padding:28},
   storyParagraphSplit:{fontSize:34,lineHeight:62},
@@ -440,7 +482,7 @@ const baseStyles = StyleSheet.create({
   targetGlyph: { color: LETTER_HIGHLIGHT_COLOR },
   container: {
     padding: 16,
-    paddingBottom: 40,
+    paddingBottom: 8,
     backgroundColor: '#fffdfa',
   },
   emptyContainer: {
@@ -459,10 +501,10 @@ const baseStyles = StyleSheet.create({
   },
   headerRow: {
     flexDirection: 'column',
-    gap:10,
+    gap:4,
     justifyContent: 'space-between',
     alignItems: 'center',
-    marginBottom: 12,
+    marginBottom: 6,
   },
   modeTabs: {
     flexDirection: 'row',
