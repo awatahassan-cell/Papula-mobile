@@ -234,6 +234,7 @@ export interface ParentSettings {
 export interface LearningCheckpoint {
   kind: 'lesson' | 'story' | 'writing';
   contentId: string;
+  journeyLetterId?: string;
   step?: number;
   wordIndex?: number;
   round?: number;

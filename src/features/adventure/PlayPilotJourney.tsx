@@ -1,3 +1,4 @@
+import { QUEST_TEXT } from './questText';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Animated, Platform, StyleSheet, View, useWindowDimensions } from 'react-native';
 import { useFocusEffect } from 'expo-router';
@@ -109,12 +110,15 @@ export function PlayPilotJourney({startAtBeginning=false,letterId=PLAY_PILOT_LET
   const [mistakes,setMistakes]=useState(0),[demoVersion,setDemoVersion]=useState(0),[error,setError]=useState(false);
   const token=useRef(0),locked=useRef(false),nextLock=useRef(false),timer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined),guard=useRef<ReturnType<typeof setTimeout>|undefined>(undefined);
   const done=index>=rounds.length,round=rounds[Math.min(index,2)];
-  const checking=done&&checkRequested&&!checkDismissed&&!practice;
+  const story=getLetterStory(letterId);
+  const needsStory=done&&!isLessonComplete(currentProfile,letterId)&&!!story;
+  const checking=done&&!needsStory&&checkRequested&&!checkDismissed&&!practice;
   const planted=gardenProgress(currentProfile,letterId).flowerSpot!==undefined;
   const beginner=currentProfile.ageGroup!=='7-8'||currentProfile.placement?.recommendedLevel===1;
   const twoChoices=beginner||mistakes>=2;
   const options=twoChoices?round.options.filter(item=>item.id===round.answer||item.id===round.options.find(other=>other.id!==round.answer)!.id):round.options;
-  const instruction=done?(planted?T.planted:T.done):round.instruction;
+  const instruction=needsStory?QUEST_TEXT.story:done?(planted?T.planted:T.done):round.instruction;
+  const openStory=()=>{if(!story)return;void soundService.stopSpeaking();setSelectedLetter(letter);setSelectedStory({...story,journeyLetterId:letterId});setRoute('story-reader');};
   const intro=index===0&&showIntro;
   const [listening,setListening]=useState(()=>index===0); // the letter is introduced by ear before the first round
   const narrate=useCallback(()=>{
@@ -147,13 +151,16 @@ export function PlayPilotJourney({startAtBeginning=false,letterId=PLAY_PILOT_LET
   if(listening)return <LetterIntro letter={letter} onDone={()=>setListening(false)}/>;
   return <View testID="play-pilot-journey" style={[s.page,{backgroundColor:c.background},compact&&{padding:8,gap:6}]}>
     <HelpHint text={instruction}/>
-    <View style={[s.header,compact&&{height:40}]}><View style={s.dots}>{PLAY_PILOT_STEPS.map((step,i)=><View key={step} style={[s.dot,{backgroundColor:i<index||(i===index&&phase==='won')?c.mint:c.edge}]}/>)}</View><TactileButton accessibilityRole="button" accessibilityLabel="ڕێنماییەکە دووبارە ببیستە" onPress={narrate} style={[s.audio,{backgroundColor:c.lavender}]}><Volume2 size={27} color={c.mint}/></TactileButton></View>
+    <View style={[s.header,compact&&{height:40}]}><View style={s.dots}>{PLAY_PILOT_STEPS.map((step,i)=><View key={step} style={[s.dot,{backgroundColor:i<index||(i===index&&phase==='won')?c.mint:c.edge}]}/>)}{story&&<View accessibilityLabel="چیرۆکی پیتەکە" style={[s.dot,{backgroundColor:done&&!needsStory?c.mint:c.edge}]}/>}</View><TactileButton accessibilityRole="button" accessibilityLabel="ڕێنماییەکە دووبارە ببیستە" onPress={narrate} style={[s.audio,{backgroundColor:c.lavender}]}><Volume2 size={27} color={c.mint}/></TactileButton></View>
     <GrowingFlowerScene steps={Math.min(3,index+(phase==='won'?1:0))} celebrate={done||phase==='won'} compact={compact}/>
-    {done?<View style={s.finish}>
+    {needsStory?<View style={s.finish}>
+      <Text style={[s.title,{color:c.ink}]}>{story?.titleKu}</Text>
+      <TactileButton accessibilityRole="button" accessibilityLabel="چیرۆکی پیتەکە ببیستین" onPress={openStory} style={[s.primary,{backgroundColor:fill}]}><BookOpen size={25} color="#fff"/><Text style={s.primaryText}>چیرۆکی پیتەکە ببیستین</Text></TactileButton>
+    </View>:done?<View style={s.finish}>
       <Finale compact={compact}/>
       <Text style={[s.title,{color:c.ink}]}>{planted?'گوڵەکەت لە باخچەکەتە!':'گوڵەکەت ئامادەیە!'}</Text>
       <TactileButton accessibilityRole="button" accessibilityLabel={planted?'باخچەکەم ببینم':'گوڵەکەم بچێنم'} onPress={()=>{if(planted){setRoute('garden');return;}plantQuestFlower(0,letterId);soundService.playCorrect();}} style={[s.primary,{backgroundColor:fill},compact&&{minHeight:50,padding:6}]}><Flower2 size={28} color="#fff"/><Text style={s.primaryText}>{planted?'باخچەکەم ببینم':'گوڵەکەم بچێنم'}</Text></TactileButton>
-      <View style={s.extras}><TactileButton accessibilityRole="button" accessibilityLabel="چیرۆکی پیتەکە" onPress={()=>{const story=getLetterStory(letterId);if(story){setSelectedStory(story);setRoute('story-reader');}}} style={[s.extra,{backgroundColor:c.sky}]}><BookOpen size={27} color={c.mint}/><Text style={{color:c.ink}}>چیرۆک</Text></TactileButton><TactileButton accessibilityRole="button" accessibilityLabel="مەشقی نووسین" onPress={()=>{setSelectedLetter(letter);setRoute('writing');}} style={[s.extra,{backgroundColor:c.leaf}]}><PencilLine size={27} color={c.mint}/><Text style={{color:c.ink}}>نووسین</Text></TactileButton><TactileButton accessibilityRole="button" accessibilityLabel="دووبارە یاری بکەم" onPress={()=>{locked.current=false;nextLock.current=false;setMistakes(0);setPhase('watch');setIndex(0);}} style={[s.extra,{backgroundColor:c.lavender}]}><RotateCcw size={27} color={c.mint}/><Text style={{color:c.ink}}>یاری</Text></TactileButton><TactileButton accessibilityRole="button" accessibilityLabel="ڕاهێنانی ئەم پیتە" onPress={()=>setPractice(true)} style={[s.extra,{backgroundColor:c.peach}]}><Puzzle size={27} color={c.mint}/><Text style={{color:c.ink}}>ڕاهێنان</Text></TactileButton></View>
+      <View style={s.extras}><TactileButton accessibilityRole="button" accessibilityLabel="چیرۆکی پیتەکە" onPress={openStory} style={[s.extra,{backgroundColor:c.sky}]}><BookOpen size={27} color={c.mint}/><Text style={{color:c.ink}}>چیرۆک</Text></TactileButton><TactileButton accessibilityRole="button" accessibilityLabel="مەشقی نووسین" onPress={()=>{setSelectedLetter(letter);setRoute('writing');}} style={[s.extra,{backgroundColor:c.leaf}]}><PencilLine size={27} color={c.mint}/><Text style={{color:c.ink}}>نووسین</Text></TactileButton><TactileButton accessibilityRole="button" accessibilityLabel="دووبارە یاری بکەم" onPress={()=>{locked.current=false;nextLock.current=false;setMistakes(0);setPhase('watch');setIndex(0);}} style={[s.extra,{backgroundColor:c.lavender}]}><RotateCcw size={27} color={c.mint}/><Text style={{color:c.ink}}>یاری</Text></TactileButton><TactileButton accessibilityRole="button" accessibilityLabel="ڕاهێنانی ئەم پیتە" onPress={()=>setPractice(true)} style={[s.extra,{backgroundColor:c.peach}]}><Puzzle size={27} color={c.mint}/><Text style={{color:c.ink}}>ڕاهێنان</Text></TactileButton></View>
     </View>:<>
       <Text style={[s.title,{color:c.ink}]}>{round.title}</Text>
       <TactileButton accessibilityRole="button" accessibilityLabel={index===0?letter.name:target.word} onPress={()=>{void soundService.stopSpeaking();void soundService.speakWord(index===0?letter.glyph:target.word,index===0?{letterName:letter.name}:{playbackRate:0.78});}} style={[s.task,compact&&{minHeight:64,flexDirection:index===2?'row':'column',gap:8},{backgroundColor:c.paper,borderColor:c.edge}]}>

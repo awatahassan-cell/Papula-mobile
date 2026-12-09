@@ -1,12 +1,15 @@
 import { ChildProfile, LearningSkill } from './types';
 import { mockLetters } from '../data/mockLetters';
 import { reviewPlan } from './learningEngine';
-import { completedLetterIds, isLessonUnlocked } from './lessonPath';
+import { completedLetterIds, isLessonUnlocked, todaysLetter } from './lessonPath';
 
 export function personalPractice(profile: ChildProfile, now = new Date()) {
   const done = new Set(completedLetterIds(profile));
   const known = (id: string) => profile.masteredLetterIds.includes(id) || done.has(id) || !!profile.lessonProgress?.[id]?.listened || !!profile.writingProgress?.[id]?.tracePassed || (profile.letterReviews?.[id]?.attempts || 0) > 0;
-  return reviewPlan(profile, mockLetters.length, now).filter(letter => known(letter.id) && isLessonUnlocked(profile, letter.id)).slice(0, 3).map(letter => {
+  const today = todaysLetter(profile, now);
+  const review = reviewPlan(profile, mockLetters.length, now)
+    .filter(letter => letter.id !== today?.id && known(letter.id) && isLessonUnlocked(profile, letter.id));
+  return (today ? [today, ...review] : review).slice(0, 3).map(letter => {
     const writing = profile.writingProgress?.[letter.id];
     const record = profile.letterReviews?.[letter.id];
     const kind = writing?.tracePassed && (!writing.copyPassed || writing.independentPassDates.length < 2) ? 'writing' as const : 'lesson' as const;

@@ -13,7 +13,7 @@ import { journeyPracticePlan } from '../../services/journeyPractice';
 import { soundService } from '../../services/soundService';
 import { QUEST_TEXT } from './questText';
 
-export function JourneyPractice({letterId,free=false,onExit}:{letterId:string;free?:boolean;onExit:()=>void}) {
+export function JourneyPractice({letterId,free=false,onExit,exitLabel='گەڕانەوە بۆ گەشتەکەم'}:{letterId:string;free?:boolean;onExit:()=>void;exitLabel?:string}) {
   const {currentProfile,recordPracticeResult}=useAppStore();
   const {colors:c,isNight}=useAppearance();
   // Keep the session fixed even when recording a response updates the profile.
@@ -30,7 +30,7 @@ export function JourneyPractice({letterId,free=false,onExit}:{letterId:string;fr
   },[instruction,round]);
   useFocusEffect(useCallback(()=>{setHeard(false);narrate();return()=>{token.current++;clearTimeout(timer.current);void soundService.stopSpeaking();};},[narrate]));
   const buttonStyle=[s.primary,{backgroundColor:accentFill(c,isNight),borderBottomColor:c.mintDark}];
-  if(!round)return <ScrollView contentContainerStyle={s.page}><Text style={[s.title,{color:c.ink}]}>{plan.length?QUEST_TEXT.practiceDone:QUEST_TEXT.practiceEmpty}</Text><BackButton fullWidth onPress={onExit}>گەڕانەوە بۆ گەشتەکەم</BackButton></ScrollView>;
+  if(!round)return <ScrollView contentContainerStyle={s.page}><Text style={[s.title,{color:c.ink}]}>{plan.length?QUEST_TEXT.practiceDone:QUEST_TEXT.practiceEmpty}</Text><BackButton fullWidth onPress={onExit}>{exitLabel}</BackButton></ScrollView>;
   const Icon=round.kind==='missing'?Puzzle:round.kind==='similar'?Eye:Search;
   return <ScrollView contentContainerStyle={s.page}>
     <HelpHint text={instruction}/>
@@ -45,7 +45,7 @@ export function JourneyPractice({letterId,free=false,onExit}:{letterId:string;fr
       {result!==null&&<Text accessibilityLiveRegion="polite" style={[s.prompt,{color:c.ink}]}>{result?QUEST_TEXT.practiceCorrect:QUEST_TEXT.retry}</Text>}
       {result===true&&<TactileButton accessibilityRole="button" accessibilityLabel="یاریی دواتر" onPress={()=>{if(!locked.current)return;locked.current=false;token.current++;clearTimeout(timer.current);void soundService.stopSpeaking();setHeard(false);setResult(null);setIndex(i=>i+1);}} style={buttonStyle}><Text style={s.label}>{index+1===plan.length?'مەشقەکەم تەواو بکەم':'یاریی دواتر'}</Text></TactileButton>}
     </View>
-    <BackButton fullWidth onPress={onExit}>گەڕانەوە بۆ گەشتەکەم</BackButton>
+    <BackButton fullWidth onPress={onExit}>{exitLabel}</BackButton>
   </ScrollView>;
 }
 const s=StyleSheet.create({page:{padding:18,gap:16,width:'100%',maxWidth:620,alignSelf:'center',paddingBottom:32},heading:{flexDirection:'row',gap:12,alignItems:'center',justifyContent:'center'},title:{fontSize:24,lineHeight:42,fontWeight:'700',textAlign:'center'},count:{textAlign:'center',fontSize:16},card:{borderWidth:2,borderRadius:28,padding:16,gap:18},prompt:{fontSize:18,lineHeight:32,textAlign:'center'},primary:{minHeight:60,borderRadius:22,borderBottomWidth:5,padding:12,flexDirection:'row',gap:12,alignItems:'center',justifyContent:'center'},label:{color:'#fff',fontSize:18,fontWeight:'700'},options:{flexDirection:'row',gap:10},option:{flex:1,minHeight:90,borderRadius:24,alignItems:'center',justifyContent:'center'},glyph:{fontSize:42,lineHeight:70,fontWeight:'700'},word:{fontSize:48,lineHeight:86,textAlign:'center',writingDirection:'rtl',fontWeight:'700'},emoji:{fontSize:56,textAlign:'center'}});

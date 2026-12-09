@@ -9,15 +9,21 @@ export function playPilotProgress(profile:ChildProfile,letterId=PLAY_PILOT_LETTE
   for(const step of PLAY_PILOT_STEPS){if(!raw.includes(step))break;result.push(step);}
   return result;
 }
-/** A short play journey completes a lesson, without claiming writing mastery or reading a story. */
 export function finishPlayPilotRound(profile:ChildProfile,step:PlayPilotStep,letterId=PLAY_PILOT_LETTER):ChildProfile {
   if(!isLessonUnlocked(profile,letterId))return profile;
   const before=playPilotProgress(profile,letterId);
   if(PLAY_PILOT_STEPS[before.length]!==step)return profile;
   const rounds=[...before,step];
-  const finished=rounds.length===PLAY_PILOT_STEPS.length;
-  const completedAt=finished?new Date().toISOString():undefined;
-  const next={...profile,playJourneys:{...profile.playJourneys,[letterId]:{rounds,completedAt}}};
-  if(!finished||isLessonComplete(profile,letterId))return next;
-  return {...next,stars:profile.stars+2,lessonProgress:{...profile.lessonProgress,[letterId]:{listened:true,formsPassed:false,seenExampleIds:[],recognizedExampleIds:[],...profile.lessonProgress?.[letterId],completedAt}}};
+  return {...profile,playJourneys:{...profile.playJourneys,[letterId]:{...profile.playJourneys?.[letterId],rounds}}};
+}
+
+export function finishPlayPilotStory(profile:ChildProfile,letterId:string,storyId:string):ChildProfile {
+  if (!profile.readStoryIds?.includes(storyId) || isLessonComplete(profile,letterId)) return profile;
+  const rounds=playPilotProgress(profile,letterId);
+  if (rounds.length!==PLAY_PILOT_STEPS.length) return profile;
+  const completedAt=new Date().toISOString();
+  return {...profile,stars:profile.stars+2,
+    playJourneys:{...profile.playJourneys,[letterId]:{rounds,completedAt}},
+    lessonProgress:{...profile.lessonProgress,[letterId]:{listened:true,formsPassed:false,seenExampleIds:[],recognizedExampleIds:[],...profile.lessonProgress?.[letterId],completedAt}},
+  };
 }

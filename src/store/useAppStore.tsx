@@ -1,4 +1,4 @@
-import { finishPlayPilotRound, PlayPilotStep } from '../services/playPilot';
+import { finishPlayPilotRound, finishPlayPilotStory, PlayPilotStep } from '../services/playPilot';
 import { finishGardenStep, plantGardenFlower, GardenStep } from '../services/gardenQuest';
 import { advanceWriting, writingMastered, skillAttempt, readingPracticeStories } from '../services/foundationalLearning';
 import { applyLetterCheck } from '../services/letterChecks';
@@ -291,7 +291,10 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         const resumeLetter = checkpoint?.kind !== 'story' ? letters.find(letter => letter.id === checkpoint?.contentId && isLessonUnlocked(chosen, letter.id)) : undefined;
         setSelectedLetter(resumeLetter || nextLessonLetter(chosen) || letters[0]);
         const stories = await storiesRepo.getAllStories();
-        const resumeStory = checkpoint?.kind === 'story' ? [...stories, ...personalStories(chosen), ...readingPracticeStories(chosen)].find(story => story.id === checkpoint.contentId && (!story.isPremium || settings.isSubscribed)) : undefined;
+        const savedStory = checkpoint?.kind === 'story' ? [...stories, ...personalStories(chosen), ...readingPracticeStories(chosen)].find(story => story.id === checkpoint.contentId && (!story.isPremium || settings.isSubscribed)) : undefined;
+        const journeyLetterId = checkpoint?.journeyLetterId;
+        const resumeStory = savedStory && journeyLetterId && isLessonUnlocked(chosen, journeyLetterId)
+          ? { ...savedStory, journeyLetterId, targetLetterId: journeyLetterId } : savedStory;
         if (stories.length) setSelectedStory(resumeStory || stories[0]);
         if (allProfiles.length && route === 'home') {
           if (resumeLetter) navigateInternal(checkpoint?.kind === 'writing' ? 'writing' : 'letter-detail');
@@ -590,8 +593,10 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
       dailyMissions:base.dailyMissions?.map(m=>m.targetType==='read_stories' && firstToday && !m.claimed
         ? {...m,currentCount:Math.min(m.targetCount,m.currentCount+1),completed:m.currentCount+1>=m.targetCount}:m),
     });
+    const letterId=selectedStory?.id === storyId ? selectedStory.journeyLetterId : undefined;
+    const finished=letterId ? finishPlayPilotStory(updated,letterId,storyId) : updated;
     updateCurrentProfile(selectedStory?.id === storyId && selectedStory.journeyLetterId
-      ? finishGardenStep(updated, 'story', selectedStory.journeyLetterId) : updated);
+      ? finishGardenStep(finished, 'story', selectedStory.journeyLetterId) : finished);
   };
 
   const saveWord = (word: string) => {
@@ -762,7 +767,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     if (stack.length <= 1 && prev === 'home') {
       if (route === 'writing') prev = selectedLetter ? 'letter-detail' : 'alphabet';
       else if (route === 'letter-detail') prev = 'alphabet';
-      else if (route === 'story-reader') prev = 'stories';
+      else if (route === 'story-reader') prev = selectedStory?.journeyLetterId ? 'garden-quest' : 'stories';
     }
     historyRef.current = prev === 'home' ? ['home'] : [...stack.filter((r) => r !== prev), prev];
     navigateInternal(prev);

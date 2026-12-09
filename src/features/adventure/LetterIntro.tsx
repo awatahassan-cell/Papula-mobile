@@ -1,3 +1,4 @@
+import { HelpHint } from '../../components/HelpButton';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { Play, Volume2 } from 'lucide-react-native';
@@ -62,8 +63,9 @@ export function LetterIntro({ letter, onDone }: { letter: Letter; onDone: () => 
 
   const fill = accentFill(c, isNight);
   const play = <TactileButton accessibilityRole="button" accessibilityLabel="دەست پێ بکە" onPress={() => { stopAll(); onDone(); }} style={[s.go, { backgroundColor: fill }]}><Play size={40} color="#ffffff" fill="#ffffff" /></TactileButton>;
-  const replay = () => { setCurrent(-1); setAgain(n => n + 1); };
+  const replay = React.useCallback(() => { setCurrent(-1); setAgain(n => n + 1); }, []);
   return <ScrollView testID="letter-intro" contentContainerStyle={[s.page, { backgroundColor: c.background }]}>
+    <HelpHint text={SPOKEN_GUIDES.letterWords} onPlay={replay} />
     <View style={s.top}>
       <TactileButton accessibilityRole="button" accessibilityLabel="دووبارە ببیستە" onPress={replay} style={[s.round, { backgroundColor: c.sky }]}><Volume2 size={30} color={c.mint} /></TactileButton>
     </View>

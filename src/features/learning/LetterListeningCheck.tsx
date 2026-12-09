@@ -1,3 +1,4 @@
+import { HelpHint } from '../../components/HelpButton';
 import React, { useCallback, useRef, useState } from 'react';
 import { ScrollView, StyleSheet, View } from 'react-native';
 import { useFocusEffect } from 'expo-router';
@@ -50,6 +51,7 @@ export function LetterListeningCheck({ letterId, onExit }: { letterId: string; o
     if (id === letterId) soundService.playCorrect(); else soundService.playEncouragingTryAgain();
   };
   return <ScrollView contentContainerStyle={s.page}>
+    <HelpHint text={exerciseHelp.letter} onPlay={play} disabled={answer !== null} />
     <Text style={[s.title, { color: c.ink }]}>گوێ بگرە و هەڵبژێرە</Text>
     <TactileButton accessibilityRole="button" accessibilityLabel="دەنگەکە دووبارە ببیستە" disabled={answer !== null} onPress={play} style={[s.speaker, { backgroundColor: c.lavender }]}><Volume2 size={52} color={c.mint}/></TactileButton>
     <View style={s.options}>{options.map(item => <TactileButton key={item.id} accessibilityRole="button" accessibilityLabel={`پیتی ${item.name}`} disabled={!heard || answer !== null} onPress={() => pick(item.id)} style={[s.option, { backgroundColor: c.paper, borderColor: answer !== null && item.id === letterId ? c.mint : c.edge }]}><Text style={[s.glyph, { color: c.ink }]}>{item.glyph}</Text></TactileButton>)}</View>

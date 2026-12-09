@@ -50,4 +50,6 @@ test('personal practice is child-specific, excludes locked/unseen letters and gi
   const advice=parentAdvice(profile,now); assert.ok(advice.focus.includes('نووسین')); assert.ok(advice.homeActivity.includes(first.glyph)); assert.equal(advice.learned[0].id,first.id);
   assert.equal(personalPractice({...profile,id:'two',masteredLetterIds:[],lessonProgress:{},letterReviews:{},writingProgress:{}}).length,0);
   assert.ok(!plan.some(item=>item.letter.id===second.id),'an unseen currently unlocked letter is not a review task');
+  const attemptedNext={...profile,letterReviews:{[second.id]:{level:0,attempts:1,errors:1,dueAt:'2020-01-01'}}};
+  assert.deepEqual(personalPractice(attemptedNext,now).map(item=>item.letter.id),[first.id,second.id]);
 });

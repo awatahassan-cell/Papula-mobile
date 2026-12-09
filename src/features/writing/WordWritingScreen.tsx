@@ -1,3 +1,5 @@
+import { HelpHint } from '../../components/HelpButton';
+import { sectionIntroductions } from '../../services/sectionIntroductions';
 import { BackButton } from '../../components/BackButton';
 import { TactileButton as TouchableOpacity } from '../../components/TactileButton';
 import React, { useEffect, useRef, useState } from 'react';
@@ -11,7 +13,6 @@ import { soundService } from '../../services/soundService';
 import { TracingScoreResult } from '../../services/tracingScorer';
 import { StrokePoint } from '../../services/types';
 import {
-  availableSentenceWritingTasks,
   availableWordWritingTasks,
   sessionDone,
   startSession,
@@ -25,8 +26,6 @@ import { tileSet } from '../../theme/candy';
 import { WritingBoard } from './WritingBoard';
 import { WritingResultDetails } from './WritingResultDetails';
 
-type Tab = 'word' | 'sentence';
-
 export const WordWritingScreen: React.FC = () => {
   const s = useThemeStyles(baseStyles);
   const { isNight, colors } = useAppearance();
@@ -34,7 +33,6 @@ export const WordWritingScreen: React.FC = () => {
   const { currentProfile, setRoute, recordPracticeResult, finishLearningGame, registerBackHandler } = useAppStore();
   const { width, height } = useWindowDimensions();
   const side = Math.max(170, Math.min(width - 40, height - 320, 380));
-  const [tab, setTab] = useState<Tab>('word');
   const [session, setSession] = useState<WritingSession | null>(null);
   const [strokes, setStrokes] = useState<StrokePoint[][]>([]);
   const [drawing, setDrawing] = useState(false);
@@ -73,7 +71,7 @@ export const WordWritingScreen: React.FC = () => {
     return () => registerBackHandler(null);
   }, [session, registerBackHandler]);
 
-  const tasks = tab === 'word' ? availableWordWritingTasks(currentProfile, 12) : availableSentenceWritingTasks(currentProfile);
+  const tasks = availableWordWritingTasks(currentProfile, 12);
   const begin = (task: WritingTask) => {
     stopDemo();
     helped.current = false;
@@ -114,14 +112,17 @@ export const WordWritingScreen: React.FC = () => {
   };
 
   const check = () => {
-    if (!session || sessionDone(session) || !strokes.length || demo !== null) return;
+    if (!session || sessionDone(session) || !strokes.length || drawing || demo !== null) return;
     const slot = slotOf(session);
     const step = submitSlot(session, strokes, helped.current);
     recordPracticeResult([slot.letter.id], step.passed, undefined, 'writing', helped.current);
     setSubmitted(helped.current ? strokes : normalizeIndependentWriting(slot.guide, strokes));
-    setAssessment(step.assessment);
+    setAssessment(step.passed && !sessionDone(step.session) ? null : step.assessment);
     setSession(step.session);
     if (step.passed) {
+      setStrokes([]);
+      setShowGuide(true);
+      helped.current = false;
       soundService.playCorrect();
       void soundService.speakWord(`ئافەرم!`);
     } else {
@@ -135,7 +136,7 @@ export const WordWritingScreen: React.FC = () => {
       void soundService.speakWord(task.title);
     }
   };
-  const nextOrRetry = () => {
+  const retryLetter = () => {
     stopDemo();
     helped.current = false;
     setShowGuide(true);
@@ -162,7 +163,7 @@ export const WordWritingScreen: React.FC = () => {
           </TouchableOpacity>
           {!!reward && <Text style={s.rewardBadge}>+{reward} ئەستێرە ⭐</Text>}
         </View>
-        <BigButton onPress={() => setSession(null)} size="md" variant="success" style={s.full}>وشە و ڕستەی دیکە 📝</BigButton>
+        <BigButton onPress={() => setSession(null)} size="md" variant="success" style={s.full}>وشەی دیکە بنووسم 📝</BigButton>
         <BackButton onPress={() => setRoute('writing')} fullWidth style={s.full}>گەڕانەوە بۆ نووسینی پیت</BackButton>
       </ScrollView>
     );
@@ -170,10 +171,9 @@ export const WordWritingScreen: React.FC = () => {
 
   if (session) {
     const slot = slotOf(session);
-    const failed = !!assessment && !assessment.mastered;
-    const passedNow = !!assessment && assessment.mastered;
     return (
       <ScrollView contentContainerStyle={s.container} scrollEnabled={!drawing}>
+        <HelpHint text={sectionIntroductions.writing} />
         <View style={s.sessionHeader}>
           <TouchableOpacity
             accessibilityRole="button"
@@ -192,7 +192,7 @@ export const WordWritingScreen: React.FC = () => {
                 style={[
                   s.chip,
                   i < session.index && s.chipDone,
-                  i === Math.min(session.index, session.task.slots.length - 1) && !passedNow && s.chipNow,
+                  i === Math.min(session.index, session.task.slots.length - 1) && s.chipNow,
                 ]}
               >
                 <Text style={s.chipText}>{i < session.index ? '✓' : item.letter.glyph}</Text>
@@ -247,21 +247,17 @@ export const WordWritingScreen: React.FC = () => {
                 <Eraser size={20} color={colors.ink} />
               </TouchableOpacity>
             </View>
-            <BigButton onPress={check} disabled={!strokes.length || demo !== null} variant="success" size="md" style={s.full}>
+            <BigButton onPress={check} disabled={!strokes.length || drawing || demo !== null} variant="success" size="md" style={s.full}>
               پشکنینی پیتەکەم ✓
             </BigButton>
           </>
         )}
         {assessment?.rubric && (
           <View style={s.evalBox}>
-            <Text style={s.title}>{passedNow ? 'ئافەرم! 🌟' : 'با جارێکی تر بنووسین'}</Text>
+            <Text style={s.title}>با جارێکی تر بنووسین</Text>
             <StarRating stars={assessment.stars} maxStars={3} size="md" />
             <WritingResultDetails guide={slot.guide} strokes={strokes} aligned={submitted} rubric={assessment.rubric} stars={assessment.stars} />
-            {failed ? (
-              <BigButton onPress={nextOrRetry} size="md" style={s.full}>دووبارە بنووسم ✍️</BigButton>
-            ) : (
-              <BigButton onPress={nextOrRetry} variant="success" size="md" style={s.full}>پیتی دواتر ←</BigButton>
-            )}
+            <BigButton onPress={retryLetter} size="md" style={s.full}>دووبارە بنووسم ✍️</BigButton>
           </View>
         )}
         <BackButton onPress={leave} fullWidth style={s.full}>گەڕانەوە بۆ لیست</BackButton>
@@ -271,24 +267,7 @@ export const WordWritingScreen: React.FC = () => {
 
   return (
     <ScrollView contentContainerStyle={s.container}>
-      <View style={s.tabBar}>
-        {(['word', 'sentence'] as const).map(value => {
-          const active = tab === value;
-          return (
-            <TouchableOpacity
-              key={value}
-              accessibilityRole="button"
-              accessibilityState={{ selected: active }}
-              style={[s.tabBtn, active && s.tabBtnActive]}
-              onPress={() => setTab(value)}
-            >
-              <Text style={[s.tabBtnText, active && s.tabBtnTextActive]}>
-                {value === 'word' ? '📝 نووسینی وشە' : '📖 نووسینی ڕستە'}
-              </Text>
-            </TouchableOpacity>
-          );
-        })}
-      </View>
+      <Text style={s.title}>نووسینی وشە</Text>
       <View style={s.grid}>
         {tasks.map((task, idx) => {
           const candy = tiles[idx % tiles.length];
@@ -331,11 +310,6 @@ const baseStyles = StyleSheet.create({
   hint: { fontFamily: 'IBMPlexSansArabic_700Bold', fontSize: 15, color: '#047857', textAlign: 'center' },
   big: { fontSize: 48, textAlign: 'center' },
   full: { width: '100%', maxWidth: 480, alignSelf: 'center' },
-  tabBar: { width: '100%', flexDirection: 'row', gap: 8, backgroundColor: '#ede5ff', padding: 4, borderRadius: 24 },
-  tabBtn: { flex: 1, minHeight: 44, borderRadius: 20, alignItems: 'center', justifyContent: 'center' },
-  tabBtnActive: { backgroundColor: '#6d4ae8', borderBottomWidth: 3, borderBottomColor: '#4f33b8' },
-  tabBtnText: { fontFamily: 'IBMPlexSansArabic_700Bold', fontSize: 15, color: '#3b2f63' },
-  tabBtnTextActive: { color: '#ffffff' },
   grid: { width: '100%', gap: 10 },
   taskCard: { width: '100%', minHeight: 74, borderRadius: 24, borderBottomWidth: 4, paddingVertical: 10, paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 12 },
   taskEmojiBox: { width: 48, height: 48, borderRadius: 16, alignItems: 'center', justifyContent: 'center' },

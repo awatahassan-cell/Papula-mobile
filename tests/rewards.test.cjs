@@ -9,7 +9,11 @@ const engine = R('services/learningEngine.ts'), letters = R('data/mockLetters.ts
 
 const child = () => ({ id: 'x', name: 't', stars: 5, streakDays: 1, masteredLetterIds: [], inProgressLetterIds: [], readStoryIds: [], savedWords: [], unlockedStickerIds: [], lastActiveDate: new Date().toISOString() });
 function playJourneys(profile, count) {
-  for (const letter of letters.slice(0, count)) for (const step of ['sound', 'picture', 'missing']) profile = pilot.finishPlayPilotRound(profile, step, letter.id);
+  const {getLetterStory}=R('data/letterStories.ts');
+  for (const letter of letters.slice(0, count)) {
+    for (const step of pilot.PLAY_PILOT_STEPS) profile = pilot.finishPlayPilotRound(profile, step, letter.id);
+    profile = pilot.finishPlayPilotStory({...profile,readStoryIds:[...new Set([...profile.readStoryIds,getLetterStory(letter.id).id])]},letter.id,getLetterStory(letter.id).id);
+  }
   return profile;
 }
 

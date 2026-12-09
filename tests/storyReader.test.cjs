@@ -57,6 +57,14 @@ assert.equal(content(nodes(tree).find(n=>n.props.testID==='story-paragraph')),st
 const countBefore=completed.length;const finish=button(tree,'تەواو بکەم');finish.props.onPress();finish.props.onPress();tree=render();
 assert.equal(completed.length,countBefore+1,'source lesson completes once without a fabricated quiz');
 assert.ok(texts(tree).includes('پیرۆزە! چیرۆکەکەت تەواو کرد!'));
+story.journeyLetterId='dal';
+const completionActions=[];
+store.plantQuestFlower=(spot,id)=>completionActions.push(['plant',spot,id]);
+store.setRoute=route=>completionActions.push(['route',route]);
+tree=render();
+nodes(tree).find(n=>n.props.accessibilityLabel==='گەڕانەوە بۆ باخ و ڕوواندنی گوڵ').props.onPress();
+assert.deepEqual(completionActions,[['plant',0,'dal'],['route','garden']]);
+delete story.journeyLetterId;
 values=[];refs=[];effects=[];jobs.clear();tree=render();
 speech.at(-1).opts.onEnd();speech.at(-1).opts.onEnd();speech.at(-1).opts.onEnd();runTimers();tree=render();
 assert.equal(completed.length,countBefore+2,'source lesson also completes after actual narration ends');

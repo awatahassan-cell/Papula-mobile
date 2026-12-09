@@ -20,6 +20,7 @@ function setup() {
     if (name === 'react-native') return { ScrollView: 'ScrollView', View: 'View', StyleSheet: { create: x => x } };
     if (name === 'expo-router') return { useFocusEffect: fn => { focus = fn; } };
     if (name === 'lucide-react-native') return { Volume2: 'Speaker' };
+    if (name.endsWith('/HelpButton')) return { HelpHint: 'Hint' };
     if (name.endsWith('/RTLText')) return { Text: 'Text' };
     if (name.endsWith('/TactileButton')) return { TactileButton: 'Button' };
     if (name.endsWith('/BackButton')) return { BackButton: 'Back' };

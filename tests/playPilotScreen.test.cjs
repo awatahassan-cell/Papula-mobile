@@ -7,7 +7,7 @@ for(const [letterIndex,letter] of allLetters.entries())test(`journey ${letter.id
  const states=[],refs=[],memo=[];let si=0,ri=0,ci=0,focus,lastFocus,cleanup;
  const speech=[],pending=[],timers=new Map(),records=[];let timerId=0;
  const react={useState(v){const i=si++;if(!(i in states))states[i]=typeof v==='function'?v():v;return[states[i],v=>states[i]=typeof v==='function'?v(states[i]):v];},useRef(v){return refs[ri++]??={current:v};},useCallback(fn,deps){const i=ci++,old=memo[i];if(old&&deps.every((x,j)=>Object.is(x,old.deps[j]))&&deps.length===old.deps.length)return old.fn;memo[i]={fn,deps};return fn;},useEffect(){},createElement:(type,props,...children)=>({type,props:{...props,children}})};react.default=react;
- const store={currentProfile:{id:'one',ageGroup:'3-4',stars:0,masteredLetterIds:allLetters.slice(0,letterIndex).map(item=>item.id)},recordPracticeResult(...args){records.push(args);store.currentProfile={...store.currentProfile,practiceSeconds:records.length};},completePlayPilotRound(step,id){store.currentProfile=service.finishPlayPilotRound(store.currentProfile,step,id);},plantQuestFlower(spot,id){store.currentProfile=garden.plantGardenFlower(store.currentProfile,spot,id);},setRoute(route){store.route=route;},setSelectedLetter(){},setSelectedStory(){}};
+ const store={currentProfile:{id:'one',ageGroup:'3-4',stars:0,masteredLetterIds:allLetters.slice(0,letterIndex).map(item=>item.id)},recordPracticeResult(...args){records.push(args);store.currentProfile={...store.currentProfile,practiceSeconds:records.length};},completePlayPilotRound(step,id){store.currentProfile=service.finishPlayPilotRound(store.currentProfile,step,id);},plantQuestFlower(spot,id){store.currentProfile=garden.plantGardenFlower(store.currentProfile,spot,id);},setRoute(route){store.route=route;},setSelectedLetter(){},setSelectedStory(story){store.story=story;}};
  const module={exports:{}};
  new Function('exports','require','setTimeout','clearTimeout',ts.transpileModule(fs.readFileSync('src/features/adventure/PlayPilotJourney.tsx','utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.React}}).outputText)(module.exports,name=>{
   if(name==='react')return react;
@@ -24,7 +24,7 @@ for(const [letterIndex,letter] of allLetters.entries())test(`journey ${letter.id
   if(name.endsWith('/appearance'))return{accentFill:()=> '#7341bd'};
   if(name.endsWith('/useAppStore'))return{useAppStore:()=>store};
   if(name.endsWith('/soundService'))return{soundService:{speakWord:(text,opts)=>{speech.push(text);if(opts?.onEnd)pending.push(opts.onEnd);return Promise.resolve();},stopSpeaking:async()=>{},playCorrect(){},playEncouragingTryAgain(){}}};
-  if(name.endsWith('/letterStories'))return{getLetterStory:()=>({id:'story-dal'})};
+  if(name.endsWith('/letterStories'))return load(path.resolve('src/data/letterStories.ts'));
   if(name.endsWith('/LetterIntro'))return{LetterIntro:'LetterIntro'};
   if(name.endsWith('/LetterListeningCheck'))return{LetterListeningCheck:'ListeningCheck'};
   if(name.endsWith('/JourneyPractice'))return{JourneyPractice:'JourneyPractice'};
@@ -44,11 +44,15 @@ for(const [letterIndex,letter] of allLetters.entries())test(`journey ${letter.id
  nodes(tree).find(n=>n.props.testID?.startsWith('pilot-option-')&&n.props.testID!==`pilot-option-${letter.id}`).props.onPress();await Promise.resolve();tree=render();assert.deepEqual(service.playPilotProgress(store.currentProfile,letter.id),[]);
  option(tree,letter.id).props.onPress();option(tree,letter.id).props.onPress();tree=render();assert.deepEqual(service.playPilotProgress(store.currentProfile,letter.id),['sound']);assert.equal(focus,originalFocus,'a saved answer must not restart the sample');
  for(const [round,answer] of [[1,content.rounds[1].answer],[2,letter.id]]){button(tree,'بڕۆین بۆ هەنگاوی دواتر').props.onPress();tree=render();focusNow();finishSpeech();tree=render();option(tree,answer).props.onPress();tree=render();}
- assert.equal(store.currentProfile.stars,2);assert.equal(records.length,4);
+ assert.equal(store.currentProfile.stars,0);assert.equal(records.length,4);
  button(tree,'بڕۆین بۆ هەنگاوی دواتر').props.onPress();tree=render();focusNow();finishSpeech();tree=render();
- assert.equal(tree.type,'ListeningCheck','a fresh unassisted check follows the guided journey');
- assert.equal(tree.props.letterId,letter.id);
- tree.props.onExit();tree=render();focusNow();finishSpeech();tree=render();
+ assert.equal(button(tree,'گوڵەکەم بچێنم'),undefined);
+ button(tree,'چیرۆکی پیتەکە ببیستین').props.onPress();
+ assert.equal(store.route,'story-reader');
+ assert.equal(store.story.journeyLetterId,letter.id);
+ store.currentProfile=service.finishPlayPilotStory({...store.currentProfile,readStoryIds:[store.story.id]},letter.id,store.story.id);
+ assert.equal(store.currentProfile.stars,2);
+ tree=render();focusNow();finishSpeech();tree=render();
  assert.ok(button(tree,'مەشقی نووسین'));assert.ok(button(tree,'چیرۆکی پیتەکە'));
  button(tree,'گوڵەکەم بچێنم').props.onPress();tree=render();assert.equal(garden.gardenProgress(store.currentProfile,letter.id).flowerSpot,0);
  button(tree,'باخچەکەم ببینم').props.onPress();assert.equal(store.route,'garden');cleanup();

@@ -101,8 +101,9 @@ export const GardenContents: React.FC<{ section?: 'all'|'companion'|'collection'
       </View>
       <Text style={[s.small, { color: isNight ? '#d7d3f5' : '#5b5380' }]}>{greeted || fedNow ? '💗' : mood === 'sleepy' ? '💤' : ''}</Text>
       {section!=='companion'&&<View style={[s.nectar, { backgroundColor: GOLD.soft, borderColor: GOLD.border }]}><Text accessibilityLabel={T.nectar(nectar)} style={s.nectarText}>🍯 {kurdishDigits(nectar)}</Text></View>}
-      <GoldButton label="🍯" accessibilityLabel={T.feed} disabled={nectar < 1} onPress={feedIt} />
-      {nectar < 1 && (section==='companion'?<BigButton variant="secondary" onPress={()=>setRoute('home')} style={s.wide}>🦋</BigButton>:null)}
+      <GoldButton label={T.feed} disabled={nectar < 1} onPress={feedIt} />
+      {nectar < 1 && <Text style={[s.small,{color:isNight?'#d7d3f5':'#5b5380'}]}>بۆ بەدەستهێنانی شەربەت، گەشتێکی فێربوون تەواو بکە.</Text>}
+      <BigButton variant="secondary" onPress={()=>setRoute('home')} style={s.wide}>گەڕانەوە بۆ سەرەتا</BigButton>
     </LinearGradient>}
 
     {section!=='companion'&&<>

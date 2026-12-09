@@ -34,7 +34,7 @@ export function GardenQuestScreen() {
   if(nextLetterWaits(currentProfile)&&letterId===nextLessonLetter(currentProfile)?.id) return <View style={{padding:24,gap:20}}><DayDone/></View>;
   if(!isLessonUnlocked(currentProfile,letterId)) return <View style={{padding:24,gap:20}}><HelpHint text={QUEST_TEXT.locked}/><Text style={{color:c.ink}}>{QUEST_TEXT.locked}</Text><BackButton onPress={()=>{setSelectedLetter(nextLessonLetter(currentProfile)||mockLetters[0]);setRoute('garden-quest');}}>گەشتی ئێستام بکەمەوە</BackButton></View>;
   // A finished letter reopens from its start (the letter and its words), so the child can go through it all again.
-  return <PlayPilotJourney key={`${currentProfile.id}:${letterId}`} letterId={letterId} startAtBeginning={isLessonComplete(currentProfile,letterId)}/>;
+  return <PlayPilotJourney key={`${currentProfile.id}:${letterId}`} letterId={letterId} startAtBeginning={isLessonComplete(currentProfile,letterId)&&gardenProgress(currentProfile,letterId).flowerSpot!==undefined}/>;
 }
 export function LegacyGardenQuest({letterId}:{letterId:string}) {
   const {colors:c,isNight}=useAppearance();

@@ -2,10 +2,11 @@ const test = require('node:test'), assert = require('node:assert/strict'), path 
 const load = require('../scripts/story-narration-catalog.cjs').createLoader();
 const checks = load(path.resolve('src/services/letterChecks.ts'));
 const { mockLetters } = load(path.resolve('src/data/mockLetters.ts'));
-const { finishPlayPilotRound, PLAY_PILOT_STEPS } = load(path.resolve('src/services/playPilot.ts'));
+const { finishPlayPilotRound, finishPlayPilotStory, PLAY_PILOT_STEPS } = load(path.resolve('src/services/playPilot.ts'));
 const kid = () => ({ masteredLetterIds: [], stars: 0, letterReviews: {}, skillProgress: {} });
 const day = n => new Date(2026, 9, n, 12);
-const complete = () => PLAY_PILOT_STEPS.reduce((p, step) => finishPlayPilotRound(p, step, 'dal'), kid());
+const {getLetterStory}=load(path.resolve('src/data/letterStories.ts'));
+const complete = () => finishPlayPilotStory(PLAY_PILOT_STEPS.reduce((p, step) => finishPlayPilotRound(p, step, 'dal'), {...kid(),readStoryIds:[getLetterStory('dal').id]}),'dal',getLetterStory('dal').id);
 
 test('finishing a guided journey opens practice, but never invents independent recognition', () => {
   const child = complete();

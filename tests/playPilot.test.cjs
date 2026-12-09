@@ -1,15 +1,19 @@
 const test=require('node:test'),assert=require('node:assert/strict'),path=require('node:path');
 const load=require('../scripts/story-narration-catalog.cjs').createLoader();
-const {finishPlayPilotRound,playPilotProgress,PLAY_PILOT_STEPS}=load(path.resolve('src/services/playPilot.ts'));
+const {finishPlayPilotRound,finishPlayPilotStory,playPilotProgress,PLAY_PILOT_STEPS}=load(path.resolve('src/services/playPilot.ts'));
 const {isLessonUnlocked}=load(path.resolve('src/services/lessonPath.ts'));
 const {plantGardenFlower,gardenProgress}=load(path.resolve('src/services/gardenQuest.ts'));
+const {getLetterStory}=load(path.resolve('src/data/letterStories.ts'));
+const read=(child,id)=>finishPlayPilotStory({...child,readStoryIds:[...child.readStoryIds,getLetterStory(id).id]},id,getLetterStory(id).id);
 const base=()=>({id:'a',stars:4,masteredLetterIds:[],readStoryIds:[],writingProgress:{},gardenQuests:{ba:{steps:['listen']}}});
-test('pilot has three ordered rounds, persists per child and completes without inventing writing or reading mastery',()=>{
+test('pilot has three ordered rounds, persists per child and requires the story before opening the next letter',()=>{
  let child=base();assert.equal(finishPlayPilotRound(child,'missing'),child);
  assert.equal(isLessonUnlocked(child,'ra'),false);
  for(const step of PLAY_PILOT_STEPS){child=finishPlayPilotRound(child,step);assert.equal(finishPlayPilotRound(child,step),child);child=JSON.parse(JSON.stringify(child));}
- assert.deepEqual(playPilotProgress(child),PLAY_PILOT_STEPS);assert.equal(child.stars,6);assert.equal(isLessonUnlocked(child,'ra'),true);
- assert.deepEqual(child.masteredLetterIds,[]);assert.deepEqual(child.writingProgress,{});assert.deepEqual(child.readStoryIds,[]);
+ assert.deepEqual(playPilotProgress(child),PLAY_PILOT_STEPS);assert.equal(child.stars,4);assert.equal(isLessonUnlocked(child,'ra'),false);
+ assert.equal(plantGardenFlower(child,0,'dal'),child);
+ child=read(child,'dal');assert.equal(finishPlayPilotStory(child,'dal',getLetterStory('dal').id),child);assert.equal(child.stars,6);assert.equal(isLessonUnlocked(child,'ra'),true);
+ assert.deepEqual(child.masteredLetterIds,[]);assert.deepEqual(child.writingProgress,{});assert.deepEqual(child.readStoryIds,[getLetterStory('dal').id]);
  assert.deepEqual(child.gardenQuests.ba,base().gardenQuests.ba);
  assert.equal(gardenProgress(child,'dal').flowerSpot,undefined);child=plantGardenFlower(child,0,'dal');assert.equal(gardenProgress(child,'dal').flowerSpot,0);assert.equal(plantGardenFlower(child,1,'dal'),child);
  assert.deepEqual(playPilotProgress(base()),[]);
@@ -35,6 +39,7 @@ test('all 34 journeys have valid choices, joined masked words, independent saves
   }
   for(const step of PLAY_PILOT_STEPS)child=finishPlayPilotRound(JSON.parse(JSON.stringify(child)),step,letter.id);
   assert.deepEqual(playPilotProgress(child,letter.id),PLAY_PILOT_STEPS);
+  child=read(child,letter.id);
   const earned=child.stars;
   assert.equal(finishPlayPilotRound(child,'missing',letter.id),child);
   child=plantGardenFlower(child,0,letter.id);
@@ -44,6 +49,6 @@ test('all 34 journeys have valid choices, joined masked words, independent saves
  assert.equal(Object.keys(child.playJourneys).length,34);
  assert.equal(child.stars,base().stars+68);
  assert.deepEqual(child.writingProgress,{});
- assert.deepEqual(child.readStoryIds,[]);
+ assert.equal(child.readStoryIds.length,34);
  const locked=base();assert.equal(finishPlayPilotRound(locked,'sound','ra'),locked);
 });

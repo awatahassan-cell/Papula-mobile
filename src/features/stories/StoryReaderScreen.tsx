@@ -30,7 +30,7 @@ import { useResponsive } from '../../theme/responsive';
 
 export const StoryReaderScreen: React.FC = () => {
   const styles = useThemeStyles(baseStyles);
-  const { selectedStory, setSelectedLetter, setRoute, completeStory, saveWord, triggerConfetti, currentProfile, recordSkillResult, saveCheckpoint, clearCheckpoint, learningPaused } = useAppStore();
+  const { selectedStory, setSelectedLetter, setRoute, completeStory, plantQuestFlower, saveWord, triggerConfetti, currentProfile, recordSkillResult, saveCheckpoint, clearCheckpoint, learningPaused } = useAppStore();
   const bookmark = currentProfile.checkpoint?.kind === 'story' && currentProfile.checkpoint.contentId === selectedStory?.id ? currentProfile.checkpoint : undefined;
   const { isNight, tone } = useAppearance();
   // The word being read glows: warm cream by day, gold at night.
@@ -53,9 +53,9 @@ export const StoryReaderScreen: React.FC = () => {
   const [familyRecording, setFamilyRecording] = useState(false);
   useEffect(() => {
     if (storyFinished) clearCheckpoint?.();
-    else if (selectedStory) saveCheckpoint?.({ kind: 'story', contentId: selectedStory.id, pageIndex, readMode });
+    else if (selectedStory) saveCheckpoint?.({ kind: 'story', contentId: selectedStory.id, journeyLetterId: selectedStory.journeyLetterId, pageIndex, readMode });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedStory?.id, pageIndex, readMode, storyFinished]);
+  }, [selectedStory?.id, selectedStory?.journeyLetterId, pageIndex, readMode, storyFinished]);
 
   const playbackTimerRef = useRef<any>(null);
   const narrationRef = useRef(0);
@@ -177,9 +177,18 @@ export const StoryReaderScreen: React.FC = () => {
 
   if(sequencing)return <StorySequence story={story} onComplete={()=>{setSequencing(false);setStoryFinished(true);completeStory(story.id);}} />;
   if (storyFinished) {
-    const continueLesson = () => { if(targetLetter){setSelectedLetter(targetLetter);setRoute(story.journeyLetterId ? 'garden-quest' : 'letter-detail');} };
+    const continueLesson = () => {
+      if (story.journeyLetterId) {
+        plantQuestFlower(0, story.journeyLetterId);
+        setRoute('garden');
+      } else if (targetLetter) {
+        setSelectedLetter(targetLetter);
+        setRoute('letter-detail');
+      }
+    };
     return (
       <ScrollView contentContainerStyle={styles.completionPage}>
+        <HelpHint text="با بگەڕێینەوە." />
         <View testID="story-completion" style={styles.completionSheet}>
           <View style={styles.celebrationArt} accessible={false}>
             <View style={styles.trophyHalo}><View style={styles.trophyMedal}><Trophy size={48} color={tone('#a36b17')} fill="#f9d67a" strokeWidth={1.6}/></View></View>
@@ -209,6 +218,7 @@ export const StoryReaderScreen: React.FC = () => {
   if (showQuiz && story.quiz) {
     return (
       <ScrollView contentContainerStyle={styles.container}>
+        <HelpHint text={story.quiz.questionKu} />
         <View style={styles.quizCard}>
           <Text style={styles.quizHeader}>تاقیکردنەوەی تێگەیشتن</Text>
           <Text style={styles.quizQuestion}>{story.quiz.questionKu}</Text>
@@ -247,7 +257,7 @@ export const StoryReaderScreen: React.FC = () => {
 
   return (
     <View style={styles.readerScreen}><ScrollView contentContainerStyle={[styles.container, tablet && { maxWidth: pageMax, width: '100%', alignSelf: 'center' }]}>
-      {targetLetter && <BackButton accessibilityLabel={`گەڕانەوە بۆ وانەی پیتی ${targetLetter.glyph}`} onPress={()=>{stopNarration();setSelectedLetter(targetLetter);setRoute('letter-detail');}} style={{ marginBottom: 12 }}>{`وانەی پیتی «${targetLetter.glyph}»`}</BackButton>}
+      {targetLetter && <BackButton accessibilityLabel={`گەڕانەوە بۆ وانەی پیتی ${targetLetter.glyph}`} onPress={()=>{stopNarration();setSelectedLetter(targetLetter);setRoute(story.journeyLetterId?'garden-quest':'letter-detail');}} style={{ marginBottom: 12 }}>{`وانەی پیتی «${targetLetter.glyph}»`}</BackButton>}
       {/* Mode Selector & Header */}
       <HelpHint text={exerciseHelp.story} disabled={familyRecording} />
       <Text style={styles.storyTitle}>{story.titleKu}</Text>

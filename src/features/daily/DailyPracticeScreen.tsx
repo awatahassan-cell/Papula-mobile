@@ -16,6 +16,7 @@ import { dueWordCount } from '../../data/vocabulary';
 import { learningStyles as baseLearningStyles } from '../learning/learningStyles';
 import { nextLetterCheck } from '../../services/letterChecks';
 import { LetterListeningCheck } from '../learning/LetterListeningCheck';
+import { JourneyPractice } from '../adventure/JourneyPractice';
 
 export const DailyPracticeScreen: React.FC = () => {
   const s = useThemeStyles(baseLearningStyles);
@@ -25,27 +26,34 @@ export const DailyPracticeScreen: React.FC = () => {
   const [practicing,setPracticing]=useState(false);
   const [reviewingWords,setReviewingWords]=useState(false);
   const [checkingLetter,setCheckingLetter]=useState<string|null>(null);
+  const [practiceLetter,setPracticeLetter]=useState<string|null>(null);
 
   useEffect(() => {
-    if (!assessing && !practicing && !reviewingWords && !checkingLetter) return;
+    if (!assessing && !practicing && !reviewingWords && !checkingLetter && !practiceLetter) return;
     return registerBackHandler(() => {
       if (checkingLetter) setCheckingLetter(null);
+      else if (practiceLetter) setPracticeLetter(null);
       else if (assessing) setAssessing(false);
       else if (practicing) setPracticing(false);
       else setReviewingWords(false);
       return true;
     });
-  }, [assessing, practicing, reviewingWords, checkingLetter, registerBackHandler]);
+  }, [assessing, practicing, reviewingWords, checkingLetter, practiceLetter, registerBackHandler]);
 
   const plan=personalPractice(currentProfile);
   const openTask=(task:typeof plan[number])=>{
+    if (task.kind === 'lesson') {
+      setPracticeLetter(task.letter.id);
+      return;
+    }
     setSelectedLetter(task.letter);
-    saveCheckpoint({kind:task.kind,contentId:task.letter.id,step:task.step});
-    setRoute(task.kind==='writing'?'writing':'letter-detail');
+    saveCheckpoint({kind:'writing',contentId:task.letter.id});
+    setRoute('writing');
   };
   const dueWordsNow=dueWordCount(currentProfile);
   const dueCheck=nextLetterCheck(currentProfile);
   if(checkingLetter)return <LetterListeningCheck key={checkingLetter} letterId={checkingLetter} onExit={()=>setCheckingLetter(null)}/>;
+  if(practiceLetter)return <JourneyPractice key={practiceLetter} letterId={practiceLetter} exitLabel="گەڕانەوە بۆ لیستی مەشقەکان" onExit={()=>setPracticeLetter(null)}/>;
   if(reviewingWords)return <VocabularyGame start="review" onExit={()=>setReviewingWords(false)} />;
   if(assessing)return <StartingAssessment onExit={()=>setAssessing(false)} />;
   if(practicing)return <LetterPractice mode="review" onComplete={()=>{completeDailyPractice();}} onExit={()=>setPracticing(false)} />;
