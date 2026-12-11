@@ -41,7 +41,7 @@ export const SyllableBuilder: React.FC<{ onExit: () => void }> = ({ onExit }) =>
     setCorrect(passed);
     recordPracticeResult(round.word.letterIds, passed, round.word.id, 'syllables', helped.current);
     if (passed) {
-      setFeedback(`ئافەرم! «${round.word.word}» ${round.syllables.length} بڕگەیە`);
+      setFeedback(`ئافەرین! «${round.word.word}» ${round.syllables.length} بڕگەیە`);
       soundService.playCorrect();
       void soundService.speakWord(round.word.word);
     } else {
@@ -72,7 +72,7 @@ export const SyllableBuilder: React.FC<{ onExit: () => void }> = ({ onExit }) =>
   if (finished) {
     return <ScrollView contentContainerStyle={s.container}>
       <View style={[s.card,{backgroundColor:'#ecfdf5',borderColor:'#34d399',borderBottomColor:'#059669',paddingVertical:24}]}>
-        <Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرم! بڕگەکانت پێکەوە بەست</Text>
+        <Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرین! بڕگەکانت پێکەوە بەست</Text>
         <Text style={s.text}>{rounds.map(item => item.syllables.join(' - ')).join(' ، ')}</Text>
       </View>
       <BackButton fullWidth onPress={onExit}>گەڕانەوە بۆ یارییەکان</BackButton>

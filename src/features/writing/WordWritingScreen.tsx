@@ -124,7 +124,7 @@ export const WordWritingScreen: React.FC = () => {
       setShowGuide(true);
       helped.current = false;
       soundService.playCorrect();
-      void soundService.speakWord(`ئافەرم!`);
+      void soundService.speakWord(`ئافەرین!`);
     } else {
       soundService.playEncouragingTryAgain();
     }
@@ -150,7 +150,7 @@ export const WordWritingScreen: React.FC = () => {
       <ScrollView contentContainerStyle={s.container}>
         <View style={s.doneCard}>
           <Text style={s.big}>{session.task.emoji}</Text>
-          <Text style={s.title}>ئافەرم! «{session.task.title}»ت نووسی 🌟</Text>
+          <Text style={s.title}>ئافەرین! «{session.task.title}»ت نووسی 🌟</Text>
           <StarRating stars={3} maxStars={3} size="lg" />
           <TouchableOpacity
             accessibilityRole="button"

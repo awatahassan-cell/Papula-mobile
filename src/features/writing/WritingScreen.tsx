@@ -194,7 +194,7 @@ export const WritingScreen: React.FC = () => {
       setResult(evaluated);
       if (evaluated.mastered) {
         soundService.playCorrect();
-        void soundService.speakWord(confirmed?`ئافەرم! تەواو فێری نووسینی پیتی ${letter.name} بوویت.`:'ئافەرم! ئەم مەشقەت بە باشی تەواو کرد.', {
+        void soundService.speakWord(confirmed?`ئافەرین! تەواو فێری نووسینی پیتی ${letter.name} بوویت.`:'ئافەرین! ئەم مەشقەت بە باشی تەواو کرد.', {
           onEnd: () => { void soundService.speakWord('با بگەڕێینەوە.'); },
         });
       } else soundService.playEncouragingTryAgain();
@@ -290,7 +290,7 @@ export const WritingScreen: React.FC = () => {
     </View>
     </>
   );
-  void `ئافەرم! پیتی «${letter.glyph}» بە جوانی نووسیت.`;
+  void `ئافەرین! پیتی «${letter.glyph}» بە جوانی نووسیت.`;
   const lessonDone = isLessonComplete(currentProfile, letter.id);
   return <ScrollView ref={scrollRef} scrollEnabled={!drawing} contentContainerStyle={[styles.container, split && styles.containerSplit]}>
     <View style={styles.header}>
@@ -321,7 +321,7 @@ export const WritingScreen: React.FC = () => {
     {result && <Modal transparent animationType="fade" visible onRequestClose={() => setResult(null)}>
       <View {...rtlProps} style={[styles.backdrop, rtlLayout]}><ScrollView contentContainerStyle={styles.modalScroll}><View style={styles.modalCard}>
         {result.mastered ? <LetterWordReveal glyph={letter.glyph} word={letter.exampleWords[0].word} /> : <Text style={styles.celebration}></Text>}
-        <Text style={styles.resultTitle}>{confirmedMastery ? 'تەواو فێر بوویت!' : result.mastered ? 'ئافەرم! ئەم مەشقەت تەواو کرد' : 'با جارێکی تر ڕاهێنان بکەین'}</Text>
+        <Text style={styles.resultTitle}>{confirmedMastery ? 'تەواو فێر بوویت!' : result.mastered ? 'ئافەرین! ئەم مەشقەت تەواو کرد' : 'با جارێکی تر ڕاهێنان بکەین'}</Text>
         <StarRating stars={result.stars} maxStars={3} size="lg" />
         {!!result.feedbackKu && <Text style={styles.resultText}>{result.feedbackKu}</Text>}
         {result.mastered && mode !== 'independent' && !showDetails && <Text style={styles.advanceHint}>{STEP_ADVANCE}</Text>}

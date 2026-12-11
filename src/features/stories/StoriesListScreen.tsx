@@ -4,25 +4,27 @@ import React,{useEffect,useState} from 'react';
 import {FlatList,Image,View,StyleSheet,ScrollView} from 'react-native';
 import {LinearGradient} from 'expo-linear-gradient';
 import {Text} from '../../components/RTLText';
-import {BookOpen,Check} from 'lucide-react-native';
+import {BookOpen,Check,Lock} from 'lucide-react-native';
 import {useAppearance,useThemeStyles} from '../../theme/useAppearance';
 import {soundService} from '../../services/soundService';
 import {StoryItem} from '../../services/types';
 import {mockStories} from '../../data/mockStories';
 import {useAppStore} from '../../store/useAppStore';
+import {storyClosed} from '../../services/storyQuota';
 import {STORY_THEMES,storyTheme,StoryThemeId} from '../../data/storyThemes';
 
 type ShelfItem={id:string;story?:StoryItem;hero?:StoryItem;chips?:boolean};
 export const StoriesListScreen:React.FC=()=>{
  const s=useThemeStyles(baseStyles),{colors:c}=useAppearance();
- const {currentProfile,parentSettings,setSelectedStory,setRoute,setPaywallOpen}=useAppStore();
+ const {currentProfile,parentSettings,setSelectedStory,setRoute,setPaywallOpen,startStory}=useAppStore();
  const {wide,pageMax}=useResponsive();
  const columns=wide?3:2;
  const [theme,setTheme]=useState<StoryThemeId|null>(null);
  useEffect(()=>()=>{void soundService.stopSpeaking();},[]);
- const open=(story:StoryItem)=>{void soundService.stopSpeaking();if(story.isPremium&&!parentSettings.isSubscribed){setPaywallOpen(true);return;}setSelectedStory(story);setRoute('story-reader');};
+ const closed=(story:StoryItem)=>storyClosed(currentProfile,story.id);
+ const open=(story:StoryItem)=>{void soundService.stopSpeaking();if(closed(story))return;startStory?.(story.id);if(story.isPremium&&!parentSettings.isSubscribed){setPaywallOpen(true);return;}setSelectedStory(story);setRoute('story-reader');};
  const listening=mockStories;
- const today=listening.find(story=>!currentProfile.readStoryIds.includes(story.id))||listening[0];
+ const today=listening.find(story=>!currentProfile.readStoryIds.includes(story.id)&&!closed(story))||listening.find(story=>!closed(story))||listening[0];
  const shown=theme?listening.filter(story=>storyTheme(story.id)===theme):listening;
  const data:ShelfItem[]=[{id:'edu-hero',hero:today},{id:'edu-chips',chips:true},...shown.map(story=>({id:story.id,story}))];
  const renderItem=({item}:{item:ShelfItem})=>{
@@ -36,10 +38,10 @@ export const StoriesListScreen:React.FC=()=>{
   if(item.chips)return <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={s.themeRail} accessibilityRole="tablist">
    {([{id:null,ku:'هەموو'},...STORY_THEMES] as {id:StoryThemeId|null;ku:string}[]).map(entry=><TouchableOpacity key={entry.id||'all'} accessibilityRole="tab" accessibilityLabel={entry.ku} accessibilityState={{selected:theme===entry.id}} onPress={()=>setTheme(entry.id)} style={[s.themeChip,theme===entry.id&&s.themeChipOn]}><Text style={[s.themeText,theme===entry.id&&s.themeTextOn]}>{entry.ku}</Text></TouchableOpacity>)}
   </ScrollView>;
-  if(item.story){const story=item.story,done=currentProfile.readStoryIds.includes(story.id);
-   return <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${story.titleKu}${done?'، خوێندراوە':''}`} onPress={()=>open(story)} activeOpacity={.88} style={s.mini}>
+  if(item.story){const story=item.story,done=currentProfile.readStoryIds.includes(story.id),shut=closed(story);
+   return <TouchableOpacity accessibilityRole="button" accessibilityLabel={`${story.titleKu}${done?'، خوێندراوە':''}${shut?'، سبەی دەکرێتەوە':''}`} accessibilityState={{disabled:shut}} onPress={()=>open(story)} activeOpacity={.88} style={[s.mini,shut&&{opacity:.55}]}>
     <View style={s.miniCover}>{story.coverImage!==undefined?<Image source={story.coverImage} accessible={false} resizeMode="cover" style={s.heroImage}/>:<View style={s.heroEmojiBox}><Text style={s.coverEmoji}>{story.coverEmoji}</Text></View>}
-     {done&&<View style={s.miniDone}><Check size={15} color="#ffffff"/></View>}</View>
+     {done&&<View style={s.miniDone}><Check size={15} color="#ffffff"/></View>}{shut&&<View style={s.miniDone}><Lock size={15} color="#ffffff"/></View>}</View>
     <Text numberOfLines={2} style={s.miniTitle}>{story.titleKu}</Text>
     <View style={s.miniMeta}><BookOpen size={13} color={c.mint}/><Text style={s.miniMetaText}>{`${story.durationMinutes} خولەک`}</Text></View>
    </TouchableOpacity>;}

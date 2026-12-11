@@ -1,4 +1,5 @@
 import { finishPlayPilotRound, finishPlayPilotStory, PlayPilotStep } from '../services/playPilot';
+import { withStoryStarted } from '../services/storyQuota';
 import { finishGardenStep, plantGardenFlower, GardenStep } from '../services/gardenQuest';
 import { advanceWriting, writingMastered, skillAttempt, readingPracticeStories } from '../services/foundationalLearning';
 import { applyLetterCheck } from '../services/letterChecks';
@@ -71,6 +72,7 @@ export interface AppContextType {
   recordLetterCheck: (letterId: string, correct: boolean) => void;
   completeGardenTask: (step: GardenStep, letterId?: string) => void;
   plantQuestFlower: (spot: number, letterId?: string) => void;
+  startStory: (storyId: string) => void;
   updateCurrentProfile: (updates: Partial<ChildProfile>) => void;
 
   parentSettings: ParentSettings;
@@ -606,7 +608,6 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
       dailyMissions:base.dailyMissions?.map(m=>m.targetType==='save_word' && first && !m.claimed
         ? {...m,currentCount:Math.min(m.targetCount,m.currentCount+1),completed:m.currentCount+1>=m.targetCount}:m),
     }));
-    if(first) soundService.playCorrect();
   };
 
   const recordPracticeResult = (letterIds: string[], correct: boolean, wordId?: string, skill?: LearningSkill, helped=false) => {
@@ -621,6 +622,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
     if (next !== before) updateCurrentProfile(evaluateStreak(learningActivity(next)));
   };
   const completeGardenTask = (step: GardenStep, letterId = 'ba') => { const next = finishGardenStep(profileRef.current, step, letterId); if (next !== profileRef.current) updateCurrentProfile(next); };
+  const startStory = (storyId: string) => { const next = withStoryStarted(profileRef.current, storyId); if (next !== profileRef.current) updateCurrentProfile(next); };
   const plantQuestFlower = (spot: number, letterId = 'ba') => { const next = plantGardenFlower(profileRef.current, spot, letterId); if (next !== profileRef.current) updateCurrentProfile(next); };
   const feedPet = () => {
     const before = profileRef.current, after = feed(before);
@@ -799,6 +801,7 @@ export const AppProvider: React.FC<{ children: ReactNode }> = ({ children }) => 
         recordLetterCheck,
         completeGardenTask,
         plantQuestFlower,
+        startStory,
         parentSettings,
         updateParentSettings,
         parentGateOpen,

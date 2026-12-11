@@ -59,7 +59,7 @@ export const LetterPractice: React.FC<{ mode:'sound'|'similar'|'review'; onExit:
     if(index+1===rounds.length){if(mode==='review')onComplete?.();else finishLearningGame(mode);setFinished(true);}
     else {setIndex(index+1);setSelected(null);locked.current=false;}
   };
-  if(finished)return <View style={s.container}><View style={[s.card,{backgroundColor:'#ecfdf5',borderColor:'#34d399',borderBottomColor:'#059669',paddingVertical:24}]}><Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرم! مەشقەکەت تەواو کرد</Text><Text style={s.text}>پیتەکانت بە دروستی ناسینەوە</Text></View><BackButton fullWidth onPress={onExit}>گەڕانەوە</BackButton></View>;
+  if(finished)return <View style={s.container}><View style={[s.card,{backgroundColor:'#ecfdf5',borderColor:'#34d399',borderBottomColor:'#059669',paddingVertical:24}]}><Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرین! مەشقەکەت تەواو کرد</Text><Text style={s.text}>پیتەکانت بە دروستی ناسینەوە</Text></View><BackButton fullWidth onPress={onExit}>گەڕانەوە</BackButton></View>;
   if(!round)return <View style={s.container}><Text style={s.text}>مەشقێک ئامادە نییە</Text></View>;
   return <ScrollView ref={scroll} contentContainerStyle={s.container}><HelpHint text={exerciseHelp.letter} />
     <View style={{flexDirection:'row',alignItems:'center',justifyContent:'space-between',backgroundColor:'#ffffff',borderRadius:24,borderWidth:3,borderBottomWidth:6,borderColor:'#a78bfa',borderBottomColor:'#6d28d9',paddingHorizontal:14,paddingVertical:10}}>
@@ -72,7 +72,7 @@ export const LetterPractice: React.FC<{ mode:'sound'|'similar'|'review'; onExit:
       <Text style={s.text}>{mode==='similar'?'کامەیان هەمان پیتە؟':'کام پیتت بیست؟'}</Text>
       <View style={s.row}>{round.options.map(letter=><TouchableOpacity key={letter.id} accessibilityRole="button" accessibilityLabel={`پیتی ${letter.glyph}`}
         disabled={selected!==null} style={[s.tile,{minWidth:92,minHeight:104,paddingBottom:16},selected===letter.id&&(correct?s.correct:s.retry)]} onPress={()=>choose(letter.id)}><Text style={[s.glyph,{fontSize:44,lineHeight:78}]}>{letter.glyph}</Text></TouchableOpacity>)}</View>
-      {selected && <Text accessibilityLiveRegion="polite" style={[s.text,{fontFamily:'IBMPlexSansArabic_700Bold',color:correct?'#047857':'#be123c'}]}>{correct?'ئافەرم! پیتی دروستت دۆزییەوە':'باشە، جارێکی تر گوێ بگرە و هەوڵ بدە'}</Text>}
+      {selected && <Text accessibilityLiveRegion="polite" style={[s.text,{fontFamily:'IBMPlexSansArabic_700Bold',color:correct?'#047857':'#be123c'}]}>{correct?'ئافەرین! پیتی دروستت دۆزییەوە':'باشە، جارێکی تر گوێ بگرە و هەوڵ بدە'}</Text>}
     </View>
     {correct?<TouchableOpacity accessibilityRole="button" style={[s.button,{backgroundColor:'#34d399',borderColor:'#a7f3d0',borderBottomColor:'#047857'}]} onPress={next}><Text style={[s.buttonText,{color:'#064e3b'}]}>{index+1===rounds.length?'تەواو بکەم ✓':'پیتی دواتر ←'}</Text></TouchableOpacity>
       :selected?<TouchableOpacity accessibilityRole="button" style={s.secondary} onPress={()=>{setSelected(null);locked.current=false;}}><Text style={s.text}>جارێکی تر هەوڵ بدەم</Text></TouchableOpacity>:null}

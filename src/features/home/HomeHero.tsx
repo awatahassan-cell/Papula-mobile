@@ -49,7 +49,7 @@ export function HomeHero() {
     {waits ? <DayDone /> : <Breathe style={s.full}>
       <TactileButton accessibilityRole="button" accessibilityLabel={current ? T.playLabel(next.name) : T.allDone} onPress={go} style={s.play}>
         <View style={s.letterTile}><Text style={s.letter}>{current ? next.glyph : '🌸'}</Text></View>
-        <View style={s.flex}><Text style={s.playText}>{current ? T.play : T.allDone}</Text></View>
+        <View style={s.flex}><Text style={s.playText} numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6} allowFontScaling={false}>{current ? T.play : T.allDone}</Text></View>
         <View style={s.round}><Play size={34} color="#ffffff" fill="#ffffff" /></View>
       </TactileButton>
     </Breathe>}
@@ -70,7 +70,7 @@ const s = StyleSheet.create({
   play: { minHeight: 104, borderRadius: 30, backgroundColor: GOLD.face, borderBottomWidth: 6, borderBottomColor: GOLD.lip, paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 12 },
   letterTile: { width: 76, height: 80, borderRadius: 24, backgroundColor: '#ffffff', alignItems: 'center', justifyContent: 'center' },
   letter: { fontSize: 52, lineHeight: 74, color: '#3b2f63', fontFamily: 'IBMPlexSansArabic_700Bold' },
-  playText: { fontSize: 22, color: GOLD.ink, fontFamily: 'IBMPlexSansArabic_700Bold', textAlign: 'center' },
+  playText: { fontSize: 21, color: GOLD.ink, fontFamily: 'IBMPlexSansArabic_700Bold', textAlign: 'center' },
   round: { width: 64, height: 64, borderRadius: 32, backgroundColor: '#6d4ae8', alignItems: 'center', justifyContent: 'center' },
   say: { alignSelf: 'stretch', borderRadius: 20, borderWidth: 2, paddingVertical: 8, paddingHorizontal: 14 },
   sayText: { fontSize: 17, textAlign: 'center', fontFamily: 'IBMPlexSansArabic_600SemiBold' },

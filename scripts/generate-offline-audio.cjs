@@ -99,7 +99,8 @@ function writeModule(records) {
 async function main() {
   // A focused UI update need not buy unrelated optional syllables/feedback.
   const category = process.argv.find(arg => arg.startsWith('--category='))?.slice('--category='.length);
-  const entries = catalog().filter(entry => (!process.argv.includes('--required-only') || !entry.optional) && (!category || entry.category === category));
+  const match = process.argv.find(arg => arg.startsWith('--match='))?.slice('--match='.length);
+  const entries = catalog().filter(entry => (!process.argv.includes('--required-only') || !entry.optional) && (!category || entry.category === category) && (!match || entry.text.includes(match)));
   if (!entries.length) throw Error('No audio entries match the requested category.');
   // `--only-missing` records just the entries that have no clip yet, each as its own request, so batches that mix
   // new and already-approved items never re-buy (or change) the approved recordings.

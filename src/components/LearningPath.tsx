@@ -130,7 +130,8 @@ export function LearningPath({ onFocusY }: { preview?: boolean; onFocusY?: (y: n
     {nodes.map((node, i) => {
       const p = plan.spots[i], current = node.status === 'current', done = node.status === 'completed', locked = node.status === 'locked';
       const size = current ? N + 14 : N;
-      const faceColor = done ? DONE.face : current ? GOLD.face : LOCKED.face, lip = done ? DONE.lip : current ? GOLD.lip : LOCKED.lip;
+      const open = node.status === 'open';
+      const faceColor = done ? DONE.face : current || open ? GOLD.face : LOCKED.face, lip = done ? DONE.lip : current || open ? GOLD.lip : LOCKED.lip;
       const dx = p.x - W / 2;
       const butterflyCenterX = p.x < W / 2 ? p.x + size / 2 + 34 : p.x - size / 2 - 34;
       return <React.Fragment key={node.letter.id}>

@@ -81,7 +81,7 @@ for(let listen=0;listen<5;listen++){
   assert.ok(text(tree).includes((listen+1)+'/5'),'visible listening counter');
   if(listen<4)assert.equal(speechEndCallbacks.length,0,'another repetition needs another tap');
 }
-assert.deepEqual(spoken.slice(speechBeforeFive),[...Array(5).fill(`پیتی ${lessonLetter.name}`),'ئافەرم! ئامادەیت بۆ هەنگاوی دواتر.']);
+assert.deepEqual(spoken.slice(speechBeforeFive),[...Array(5).fill(`پیتی ${lessonLetter.name}`),'ئافەرین! ئامادەیت بۆ هەنگاوی دواتر.']);
 speechEndCallbacks=null;tree=render(GuidedLetterLesson,lessonProps);
 assert.equal(button(tree,'هەنگاوی دواتر ←').props.disabled,false,'next unlocks after five complete letter plays');
 button(tree,'هەنگاوی دواتر ←').props.onPress();tree=render(GuidedLetterLesson,lessonProps);

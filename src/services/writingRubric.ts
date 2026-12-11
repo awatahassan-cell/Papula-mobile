@@ -30,7 +30,7 @@ const MARK_NEAR = 12;
  * own recorded narration (see src/data/narratedExtras.ts and docs/offline-audio.md).
  */
 export const RUBRIC_SENTENCES = {
-  praise: 'ئافەرم! پیتەکەت جوانە.',
+  praise: 'ئافەرین! پیتەکەت جوانە.',
   fine: 'باشە!',
   retry: 'جارێکی تر هەوڵ بدە.',
   shape: 'نموونەکە ببینە و دووبارە بینووسە.',

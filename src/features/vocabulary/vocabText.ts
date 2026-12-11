@@ -12,7 +12,7 @@ export const VOCAB_TEXT = {
   finish: 'تەواو ✓',
   right: 'ئافەرین! دروستە',
   wrong: 'نزیک بوویت! دووبارە هەوڵ بدە',
-  done: 'ئافەرم! یارییەکەت تەواو کرد',
+  done: 'ئافەرین! یارییەکەت تەواو کرد',
   score: (right: number, total: number) => `${right} لە ${total} بە یەکەم هەوڵ`,
   again: 'دووبارە یاری بکەمەوە',
   back: 'گەڕانەوە',

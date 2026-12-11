@@ -8,5 +8,5 @@ test('sentences with a changing word are split into the word and a fixed recordi
   assert.deepEqual(dynamicParts('ئاگر. کام پیت وون بووە؟').map(p => p.text), ['ئاگر', 'کام پیت وون بووە؟']);
   assert.deepEqual(dynamicParts('دار بدۆزەوە و دەستی لێ بدە.').map(p => p.text), ['دار', 'بدۆزەوە و دەستی لێ بدە.']);
   assert.deepEqual(dynamicParts('گوێ بگرە. پیتی د بدۆزەوە و دەستی لێ بدە.').map(p => p.text), ['گوێ بگرە.', 'پیتی', 'د', 'بدۆزەوە و دەستی لێ بدە.']);
-  assert.equal(dynamicParts('ئافەرم! تەواوت کرد.'), null);
+  assert.equal(dynamicParts('ئافەرین! تەواوت کرد.'), null);
 });

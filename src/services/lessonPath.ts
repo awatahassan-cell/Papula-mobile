@@ -43,7 +43,7 @@ export function lessonPath(profile: ChildProfile, now = new Date()) {
   return mockLetters.map((letter, index) => ({
     letter, index,
     status: isLessonComplete(profile, letter.id) ? 'completed' as const
-      : index === first ? 'current' as const : 'locked' as const,
+      : index === first ? 'current' as const : index < startIndex ? 'open' as const : 'locked' as const,
     waiting: index === first && waiting,
   }));
 }

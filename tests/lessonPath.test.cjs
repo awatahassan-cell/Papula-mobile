@@ -96,6 +96,6 @@ test('a parent can raise the daily letter quota and choose the first letter',()=
   assert.equal(learningPlan({learningPlan:{lettersPerDay:99}}).lettersPerDay,5,'quota is capped');assert.equal(learningPlan({learningPlan:{lettersPerDay:0}}).lettersPerDay,1);
   const start=mockLetters[3];const skipped={...fresh(),learningPlan:{startLetterId:start.id}};
   assert.equal(nextLessonLetter(skipped).id,start.id,'lessons begin at the chosen letter');
-  assert.equal(isLessonUnlocked(skipped,a.id),false,'letters before the start stay closed');
+  assert.equal(isLessonUnlocked(skipped,a.id),true,'letters before the start stay open to learn later');assert.equal(lessonPath(skipped)[0].status,'open');assert.equal(isLessonUnlocked(skipped,mockLetters[4].id),false,'letters after the current one stay closed');
   assert.equal(nextLessonLetter({...fresh(),learningPlan:{startLetterId:'nope'}}).id,a.id,'unknown start falls back to the first letter');
 });

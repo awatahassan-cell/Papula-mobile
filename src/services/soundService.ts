@@ -217,6 +217,15 @@ class MobileSoundService {
     catch { if (generation === this.speechGeneration) { this.isSpeaking = false; this.notify(); options.onError?.(); } }
   }
 
+  /** Replays just one word from the recorded reading of a story page; false when the page has no recording. */
+  public speakStoryWord(storyId: string, pageNumber: number, pageText: string, offset: number): boolean {
+    const recorded = storyPageTrack(storyId, pageNumber, pageText);
+    const word = recorded?.timings.find(item => offset >= item.start && offset < item.end);
+    if (!recorded || !word) return false;
+    void this.speakRecordedPage({ ...recorded, start: Math.max(0, word.from - 0.06), end: Math.min(recorded.end, word.to + 0.12), timings: [] }, {});
+    return true;
+  }
+
   /** True when a recording for exactly this text ships in the app (syllables and handwriting tips are optional). */
   public canSpeak(text: string): boolean {
     const dynamic = dynamicParts(text);
@@ -280,9 +289,9 @@ class MobileSoundService {
   // Speak Kurdish words or letters via ElevenLabs v4.
   public async speakWord(text: string, options?: SpeechOptions | (() => void)) {
     const opts = typeof options === 'function' ? { onEnd: options } : options || {};
-    const mastery = mockLetters.find(item => text === `ئافەرم! تەواو فێری نووسینی پیتی ${item.name} بوویت.`);
+    const mastery = mockLetters.find(item => text === `ئافەرین! تەواو فێری نووسینی پیتی ${item.name} بوویت.`);
     if (mastery) return this.speakSequence([
-      { text: 'ئافەرم! تەواو فێری نووسینی پیتی', narrationText: 'ئافەرم! تەواو فێری نووسینی پیتی' },
+      { text: 'ئافەرین! تەواو فێری نووسینی پیتی', narrationText: 'ئافەرین! تەواو فێری نووسینی پیتی' },
       { text: mastery.name, narrationText: mastery.name }, { text: 'بوویت.', narrationText: 'بوویت.' },
     ], opts, 100, CHILD_NARRATION_RATE);
     const lesson = mockLetters.find(item => item.exampleWords.some(word => text === `وشەی ${word.word}. پیتی ${item.name} بدۆزەوە.`));

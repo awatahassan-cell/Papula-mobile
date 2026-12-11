@@ -52,7 +52,7 @@ export const WordBuilder: React.FC<{ onExit:()=>void; initialWords?:LearningWord
     const ids=passed?word.letterIds:word.letterIds.filter((_,index)=>word.units[index]!==Array.from(selected.map(id=>bank.find(tile=>tile.id===id)!.glyph))[index]);
     recordPracticeResult(ids,passed,word.id,'word',helped.current);
     const mismatches=word.units.map((unit,index)=>unit!==selected.map(id=>bank.find(tile=>tile.id===id)!.glyph)[index]?index+1:0).filter(Boolean);
-    setFeedback(passed?`ئافەرم! وشەی «${word.word}»ت دروست کرد`:`نزیک بوویت! شوێنی ${mismatches.join('، ')} بپشکنە؛ پیتەکانی بە ڕیزێکی تر دابنێ`);
+    setFeedback(passed?`ئافەرین! وشەی «${word.word}»ت دروست کرد`:`نزیک بوویت! شوێنی ${mismatches.join('، ')} بپشکنە؛ پیتەکانی بە ڕیزێکی تر دابنێ`);
     if(passed){soundService.playCorrect();void soundService.speakWord(word.word);}
     else {helped.current=true;soundService.playEncouragingTryAgain();}
   };
@@ -73,7 +73,7 @@ export const WordBuilder: React.FC<{ onExit:()=>void; initialWords?:LearningWord
   if(!word)return <View style={s.container}><Text style={s.text}>وشەکان ئامادە نین</Text><BackButton fullWidth onPress={onExit}>گەڕانەوە</BackButton></View>;
   if(finished)return <ScrollView contentContainerStyle={s.container}>
     <View style={[s.card,{backgroundColor:'#ecfdf5',borderColor:'#34d399',borderBottomColor:'#059669',paddingVertical:24}]}>
-      <Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرم! وشەکانت دروست کرد</Text>
+      <Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرین! وشەکانت دروست کرد</Text>
       <Text style={[s.glyph,{fontSize:28}]}>{queue.map(item=>item.word).join(' ، ')}</Text>
     </View>
     {onComplete ? <TouchableOpacity accessibilityRole="button" style={s.button} onPress={onComplete}><Text style={s.buttonText}>چیرۆکەکەم ببینم</Text></TouchableOpacity> : <BackButton fullWidth onPress={onExit}>گەڕانەوە بۆ یارییەکان</BackButton>}

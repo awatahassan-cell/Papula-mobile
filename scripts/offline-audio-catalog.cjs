@@ -57,11 +57,11 @@ function catalog() {
     }
     visit(ast);
   }
-  addWord('ئافەرم! تەواو فێری نووسینی پیتی', 'writing');
+  addWord('ئافەرین! تەواو فێری نووسینی پیتی', 'writing');
   addWord('بوویت.', 'writing');
   addWord('وشەی', 'lesson');
   addWord('بدۆزەوە.', 'lesson');
-  for (const text of ['ئێستا با چیرۆکێک ببیستین. لە وشەکاندا پیتەکە بدۆزەوە.', 'با دەنگی خۆت تۆمار بکەیت، پاشان گوێی لێ بگرە.', 'ئافەرم! ئەم مەشقەت بە باشی تەواو کرد.']) addWord(text);
+  for (const text of ['ئێستا با چیرۆکێک ببیستین. لە وشەکاندا پیتەکە بدۆزەوە.', 'با دەنگی خۆت تۆمار بکەیت، پاشان گوێی لێ بگرە.', 'ئافەرین! ئەم مەشقەت بە باشی تەواو کرد.']) addWord(text);
   const welcome = 'سڵاو هاوڕێی شیرینم، بەخێربێیت بۆ پەپوولە.';
   add(welcome, welcome, 'preview');
   // Optional narration is appended last and flagged, so existing recordings and batches are never reshuffled.

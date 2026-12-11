@@ -152,7 +152,7 @@ export const GuidedLetterLesson: React.FC<{ letter: LetterItem }> = ({ letter })
         if (completedListens.current === REQUIRED_LISTENS) {
           setListened(true);
           recordLessonStep(letter.id, 'listening');
-          void soundService.speakWord('ئافەرم! ئامادەیت بۆ هەنگاوی دواتر.');
+          void soundService.speakWord('ئافەرین! ئامادەیت بۆ هەنگاوی دواتر.');
         }
       }});
       return;
@@ -238,7 +238,7 @@ export const GuidedLetterLesson: React.FC<{ letter: LetterItem }> = ({ letter })
         {step === 0 && <>
           <Text testID="letter-listening-count" accessibilityLiveRegion="polite" style={styles.listenedText}>{`${listenCount}/${REQUIRED_LISTENS}`} — پێنج جار گوێ لە پیتەکە بگرە</Text>
           <View style={styles.letterScene}><View accessible={false}><Sparkles size={24} color={styles.sceneSpark.color} strokeWidth={1.8} /></View><View style={styles.glyphCircle}><Text style={styles.glyph}>{letter.glyph}</Text></View><View accessible={false} style={{alignSelf:'flex-end',marginBottom:12}}><Sprout size={28} color={styles.journeyLabelCurrent.color} strokeWidth={1.8} /></View></View>
-          {listened&&<View style={styles.listenedBadge}><Text style={styles.listenedText}>✓ ئافەرم! ئامادەیت بۆ هەنگاوی دواتر</Text></View>}
+          {listened&&<View style={styles.listenedBadge}><Text style={styles.listenedText}>✓ ئافەرین! ئامادەیت بۆ هەنگاوی دواتر</Text></View>}
           {letter.phonemeAudioUri&&<TouchableOpacity accessibilityRole="button" style={styles.secondary} onPress={()=>void soundService.playReviewedSound(letter.phonemeAudioUri!)}><Text style={styles.secondaryText}>دەنگی پیتەکە ببیستە</Text></TouchableOpacity>}
         </>}
         {step === 1 && <LetterFormsLesson key={letter.id} letter={letter} onPass={()=>{setFormsPassed(true);recordLessonStep(letter.id,'forms');}} />}
@@ -284,7 +284,7 @@ export const GuidedLetterLesson: React.FC<{ letter: LetterItem }> = ({ letter })
             </TouchableOpacity>)}
           </View>
           <Text accessibilityLiveRegion="polite" style={styles.feedback}>
-            {answer === null ? `سەیری شێوەی «${letter.glyph}» بکە` : correct ? `ئافەرم! پیتی «${letter.glyph}» دۆزییەوە` : `باشە، جارێکی تر! پیتی «${letter.glyph}» بدۆزەوە`}
+            {answer === null ? `سەیری شێوەی «${letter.glyph}» بکە` : correct ? `ئافەرین! پیتی «${letter.glyph}» دۆزییەوە` : `باشە، جارێکی تر! پیتی «${letter.glyph}» بدۆزەوە`}
           </Text>
           {answer!==null && !correct && <TouchableOpacity accessibilityRole="button" style={styles.retryBtn} onPress={()=>{answerLocked.current=false;setAnswer(null);}}><Text style={styles.retryBtnText}>جارێکی تر هەوڵ بدەم</Text></TouchableOpacity>}
         </>}

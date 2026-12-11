@@ -63,7 +63,7 @@ export const WordGrow: React.FC<{ onExit: () => void }> = ({ onExit }) => {
   if (!word) return <View style={s.container}><Text style={s.text}>وشەکان ئامادە نین</Text><BackButton fullWidth onPress={onExit}>گەڕانەوە</BackButton></View>;
   if (finished) return <ScrollView contentContainerStyle={s.container}>
     <View style={[s.card, { backgroundColor: '#ecfdf5', borderColor: '#34d399', borderBottomColor: '#059669', paddingVertical: 24 }]}>
-      <Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرم! وشەکانت بنیاد نا</Text>
+      <Text style={s.emoji}>🦋 🌟</Text><Text style={s.title}>ئافەرین! وشەکانت بنیاد نا</Text>
       <Text style={[s.glyph, { fontSize: 28 }]}>{queue.map(item => item.word).join(' ، ')}</Text>
     </View>
     <BackButton fullWidth onPress={onExit}>گەڕانەوە بۆ یارییەکان</BackButton>
@@ -86,7 +86,7 @@ export const WordGrow: React.FC<{ onExit: () => void }> = ({ onExit }) => {
       {!whole && <View style={s.row}>{choices.map(glyph => <TouchableOpacity key={glyph} accessibilityRole="button" accessibilityLabel={`پیتی ${glyph}`}
         style={[s.tile, { minWidth: 92, minHeight: 92 }, wrong === glyph && s.retry, misses >= 2 && glyph === word.units[step] && s.correct]} onPress={() => pick(glyph)}>
         <Text style={[s.glyph, { fontSize: 44 }]}>{glyph}</Text></TouchableOpacity>)}</View>}
-      {whole && <Text style={[s.text, { fontFamily: 'IBMPlexSansArabic_700Bold', color: '#047857' }]}>{`ئافەرم! وشەی «${word.word}»ت بنیاد نا`}</Text>}
+      {whole && <Text style={[s.text, { fontFamily: 'IBMPlexSansArabic_700Bold', color: '#047857' }]}>{`ئافەرین! وشەی «${word.word}»ت بنیاد نا`}</Text>}
     </View>
     {whole && <TouchableOpacity accessibilityRole="button" style={[s.button, { backgroundColor: '#34d399', borderColor: '#a7f3d0', borderBottomColor: '#047857' }]} onPress={advance}><Text style={[s.buttonText, { color: '#064e3b' }]}>{round + 1 === queue.length ? 'تەواو بکە' : 'وشەی دواتر'}</Text></TouchableOpacity>}
     <BackButton fullWidth onPress={onExit}>گەڕانەوە</BackButton>

@@ -42,7 +42,12 @@ export function finishGardenStep(profile: ChildProfile, step: GardenStep, letter
 export function plantGardenFlower(profile: ChildProfile, spot: number, letterId = 'ba'): ChildProfile {
   if (!mockLetters.some(letter => letter.id === letterId)) return profile;
   const progress = gardenProgress(profile, letterId);
-  if (progress.steps.length !== GARDEN_STEPS.length || progress.flowerSpot !== undefined || !Number.isInteger(spot) || spot < 0 || spot > 2) return profile;
+  // The flower is the reward for the letter's story: it must have been heard through to the end first.
+  const stored = profile.gardenQuests?.[letterId] ?? (letterId === 'ba' ? profile.gardenQuest : undefined);
+  const journey = profile.playJourneys?.[letterId];
+  // A journey in progress needs its story finished; a letter learned the old way (no journey recorded) keeps its flower.
+  const storyHeard = !!stored?.steps?.includes('story') || !!journey?.completedAt || (!stored && !journey && isLessonComplete(profile, letterId));
+  if (!storyHeard || progress.steps.length !== GARDEN_STEPS.length || progress.flowerSpot !== undefined || !Number.isInteger(spot) || spot < 0 || spot > 2) return profile;
   return {...profile, gardenQuests: {...profile.gardenQuests, [letterId]: {...progress, flowerSpot: spot}}};
 }
 

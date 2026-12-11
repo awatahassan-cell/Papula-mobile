@@ -7507,6 +7507,61 @@
       "file": "fddbcc0c264afe195b24a3c0776bb6a261fbd5f18f1eac0f65678df6c22b148b.mp3",
       "bytes": 1283595,
       "characters": 964
+    },
+    "267d705e1344a32edb4be533acf60eafd3d16b54da75f65367304c9f7b072ed7": {
+      "file": "a49a0af22504c739dd5edb584a4f653bb831d5b03df03cddcfe37b88f678f733.mp3",
+      "bytes": 182691,
+      "characters": 132
+    },
+    "103bbdf644e2556cda42ef5672c70eb6df3ff83aa8d51c2f2ba0cddbda5f460e": {
+      "file": "1435d43a164a781b3906292b5306c7e09aaedf288f367cd34f9abfe06a85e611.mp3",
+      "bytes": 52287,
+      "characters": 35
+    },
+    "d0a187e27d0a5b3e053b46ab55b221c79bd04068fcf633d7a46295303d92440b": {
+      "file": "638878dcf0823e5a1d4b803720b26f0704b4264350bbd8b904cd97bacc9e5dad.mp3",
+      "bytes": 44764,
+      "characters": 29
+    },
+    "b7cfc2cbbdad7db3a06203953c628a331ba09e6645e02828220a5feaa8d63aec": {
+      "file": "f2d9e72f00a761d7737b7bc460d7ca4211f07d56dbcacfa80d56bd2dc74ec91f.mp3",
+      "bytes": 56049,
+      "characters": 32
+    },
+    "dc405e39cd93cb1443f3f489186ff679ae7f43bfac85d5969ec8798dd4316f9c": {
+      "file": "7ba95075030db28789ddadfd3adbc54e13291496622cf67d69bd4414119d499c.mp3",
+      "bytes": 56049,
+      "characters": 38
+    },
+    "645874aa47938acb9e0d5849f7b2ee43eec56d3562fdeb58ea9a6489d7eab95a": {
+      "file": "403093054c42c9634d63724f9e010b6f15b1f34b34c38187cdcc298f86b20627.mp3",
+      "bytes": 40585,
+      "characters": 23
+    },
+    "5039c55dd99dce0486fd188b5c5516d7b0d7562c902a7088a58445079d12873f": {
+      "file": "88ab772c31cfafae3fe5339ae75c8531ae1ba456b1b980a56ee6f364b6b3a424.mp3",
+      "bytes": 53541,
+      "characters": 35
+    },
+    "e7c9407d6035ea9c04e93935edf8851e4f0ddeb252db77170d288c1020495a63": {
+      "file": "aaaaf83eba853963642d01206a72e21bfbc603cf2ddf352559dd293c26a76561.mp3",
+      "bytes": 54795,
+      "characters": 35
+    },
+    "6d94847b4e39ec25f13eed427c03580a8c163b3ed5a49af5e4dbc8cd1e2a54f9": {
+      "file": "cc9dad2a694811ba7b1ad425cb23a580408c3bf3914b274e3c655fbf071c275a.mp3",
+      "bytes": 69006,
+      "characters": 45
+    },
+    "7e5b1eea32690ff71970f4f7387115d0936785701ecc2d2d7e066f1f1383d1e7": {
+      "file": "7c9a8bc6a74e6e158063f6f9ceb900a7ff808c806d33dd46bcf02afd5a3b96c3.mp3",
+      "bytes": 54795,
+      "characters": 34
+    },
+    "791d13b7431ac6742a3835978cb4091ae4524e8d7b81c5d02f419a447f451ecf": {
+      "file": "1e6de268461bd396ca8d06098d615dbc94d203558c1c511b32a4b02894813617.mp3",
+      "bytes": 40585,
+      "characters": 27
     }
   },
   "records": {
@@ -85327,7 +85382,2096 @@
         }
       ],
       "category": "story-opening"
+    },
+    "[1,\"دارا بە هێمنی لای داپیرەی گوتی: «داپیرە، دەکرێت کەمێک لە شیرەکەم بدەم بەم پشیلە بچووکە؟» داپیرە زۆر دڵخۆش بوو و گوتی: «ئافەرین کوڕم!\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a49a0af22504c739dd5edb584a4f653bb831d5b03df03cddcfe37b88f678f733.mp3",
+      "start": 0,
+      "end": 11.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.4
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "from": 0.48,
+          "to": 0.6
+        },
+        {
+          "start": 8,
+          "end": 13,
+          "from": 0.64,
+          "to": 1.04
+        },
+        {
+          "start": 14,
+          "end": 17,
+          "from": 1.12,
+          "to": 1.28
+        },
+        {
+          "start": 18,
+          "end": 25,
+          "from": 1.36,
+          "to": 1.92
+        },
+        {
+          "start": 26,
+          "end": 31,
+          "from": 1.96,
+          "to": 2.32
+        },
+        {
+          "start": 32,
+          "end": 40,
+          "from": 3.08,
+          "to": 3.52
+        },
+        {
+          "start": 41,
+          "end": 47,
+          "from": 4,
+          "to": 4.4
+        },
+        {
+          "start": 48,
+          "end": 53,
+          "from": 4.44,
+          "to": 4.747
+        },
+        {
+          "start": 54,
+          "end": 56,
+          "from": 4.773,
+          "to": 4.88
+        },
+        {
+          "start": 57,
+          "end": 64,
+          "from": 4.92,
+          "to": 5.4
+        },
+        {
+          "start": 65,
+          "end": 69,
+          "from": 5.44,
+          "to": 5.72
+        },
+        {
+          "start": 70,
+          "end": 73,
+          "from": 5.76,
+          "to": 5.92
+        },
+        {
+          "start": 74,
+          "end": 79,
+          "from": 5.96,
+          "to": 6.28
+        },
+        {
+          "start": 80,
+          "end": 88,
+          "from": 6.32,
+          "to": 6.8
+        },
+        {
+          "start": 89,
+          "end": 95,
+          "from": 7.44,
+          "to": 8
+        },
+        {
+          "start": 96,
+          "end": 99,
+          "from": 8.08,
+          "to": 8.32
+        },
+        {
+          "start": 100,
+          "end": 105,
+          "from": 8.36,
+          "to": 8.8
+        },
+        {
+          "start": 106,
+          "end": 109,
+          "from": 8.88,
+          "to": 9.08
+        },
+        {
+          "start": 110,
+          "end": 111,
+          "from": 9.12,
+          "to": 9.147
+        },
+        {
+          "start": 112,
+          "end": 117,
+          "from": 9.173,
+          "to": 9.52
+        },
+        {
+          "start": 118,
+          "end": 126,
+          "from": 10.04,
+          "to": 10.64
+        },
+        {
+          "start": 127,
+          "end": 132,
+          "from": 10.72,
+          "to": 11.12
+        }
+      ],
+      "category": "story",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! ئامادەیت بۆ هەنگاوی دواتر.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1435d43a164a781b3906292b5306c7e09aaedf288f367cd34f9abfe06a85e611.mp3",
+      "start": 0,
+      "end": 3.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "start": 9,
+          "end": 17,
+          "from": 1.2,
+          "to": 1.84
+        },
+        {
+          "start": 18,
+          "end": 20,
+          "from": 1.88,
+          "to": 2
+        },
+        {
+          "start": 21,
+          "end": 28,
+          "from": 2.04,
+          "to": 2.48
+        },
+        {
+          "start": 29,
+          "end": 35,
+          "from": 2.52,
+          "to": 3.04
+        }
+      ],
+      "category": "prompt",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! ئەم مەشقەت تەواو کرد\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "638878dcf0823e5a1d4b803720b26f0704b4264350bbd8b904cd97bacc9e5dad.mp3",
+      "start": 0,
+      "end": 2.9499999999999997,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.72
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "from": 1.12,
+          "to": 1.28
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "from": 1.32,
+          "to": 1.76
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "from": 1.84,
+          "to": 2.16
+        },
+        {
+          "start": 26,
+          "end": 29,
+          "from": 2.24,
+          "to": 2.8
+        }
+      ],
+      "category": "prompt",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! تەواو فێری نووسینی پیتی\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "f2d9e72f00a761d7737b7bc460d7ca4211f07d56dbcacfa80d56bd2dc74ec91f.mp3",
+      "start": 0,
+      "end": 3.67,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "from": 1.2,
+          "to": 1.68
+        },
+        {
+          "start": 15,
+          "end": 19,
+          "from": 2,
+          "to": 2.32
+        },
+        {
+          "start": 20,
+          "end": 27,
+          "from": 2.4,
+          "to": 2.8
+        },
+        {
+          "start": 28,
+          "end": 32,
+          "from": 2.88,
+          "to": 3.52
+        }
+      ],
+      "category": "writing",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! ئەم مەشقەت بە باشی تەواو کرد.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "7ba95075030db28789ddadfd3adbc54e13291496622cf67d69bd4414119d499c.mp3",
+      "start": 0,
+      "end": 3.4299999999999997,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "start": 9,
+          "end": 12,
+          "from": 1.2,
+          "to": 1.36
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "from": 1.4,
+          "to": 1.84
+        },
+        {
+          "start": 20,
+          "end": 22,
+          "from": 1.92,
+          "to": 2.04
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "from": 2.08,
+          "to": 2.48
+        },
+        {
+          "start": 28,
+          "end": 33,
+          "from": 2.56,
+          "to": 2.88
+        },
+        {
+          "start": 34,
+          "end": 38,
+          "from": 2.96,
+          "to": 3.28
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! پیتەکەت جوانە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "403093054c42c9634d63724f9e010b6f15b1f34b34c38187cdcc298f86b20627.mp3",
+      "start": 0,
+      "end": 2.63,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.8
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "from": 1.12,
+          "to": 1.68
+        },
+        {
+          "start": 17,
+          "end": 23,
+          "from": 1.76,
+          "to": 2.48
+        }
+      ],
+      "category": "tip",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! تەواوت کرد. با بگەڕێینەوە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "88ab772c31cfafae3fe5339ae75c8531ae1ba456b1b980a56ee6f364b6b3a424.mp3",
+      "start": 0,
+      "end": 3.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.72
+        },
+        {
+          "start": 9,
+          "end": 15,
+          "from": 0.96,
+          "to": 1.44
+        },
+        {
+          "start": 16,
+          "end": 20,
+          "from": 1.52,
+          "to": 1.84
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "from": 2.24,
+          "to": 2.4
+        },
+        {
+          "start": 24,
+          "end": 35,
+          "from": 2.48,
+          "to": 3.12
+        }
+      ],
+      "category": "adventure",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! دروستە. دوگمە گەورەکە بدە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "aaaaf83eba853963642d01206a72e21bfbc603cf2ddf352559dd293c26a76561.mp3",
+      "start": 0,
+      "end": 3.35,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.72
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "from": 0.96,
+          "to": 1.52
+        },
+        {
+          "start": 17,
+          "end": 22,
+          "from": 2.08,
+          "to": 2.4
+        },
+        {
+          "start": 23,
+          "end": 30,
+          "from": 2.44,
+          "to": 2.88
+        },
+        {
+          "start": 31,
+          "end": 35,
+          "from": 2.96,
+          "to": 3.2
+        }
+      ],
+      "category": "adventure",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! ئێستا چیرۆکێک دەبیستین. کتێبەکە بدە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "cc9dad2a694811ba7b1ad425cb23a580408c3bf3914b274e3c655fbf071c275a.mp3",
+      "start": 0,
+      "end": 4.23,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.72
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "from": 1.12,
+          "to": 1.6
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "from": 1.76,
+          "to": 2.267
+        },
+        {
+          "start": 23,
+          "end": 32,
+          "from": 2.293,
+          "to": 2.88
+        },
+        {
+          "start": 33,
+          "end": 40,
+          "from": 3.28,
+          "to": 3.76
+        },
+        {
+          "start": 41,
+          "end": 45,
+          "from": 3.84,
+          "to": 4.08
+        }
+      ],
+      "category": "adventure",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! گوڵەکەت ئامادەیە. بیچێنە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "7c9a8bc6a74e6e158063f6f9ceb900a7ff808c806d33dd46bcf02afd5a3b96c3.mp3",
+      "start": 0,
+      "end": 3.35,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.72
+        },
+        {
+          "start": 9,
+          "end": 16,
+          "from": 1.12,
+          "to": 1.6
+        },
+        {
+          "start": 17,
+          "end": 26,
+          "from": 1.64,
+          "to": 2.24
+        },
+        {
+          "start": 27,
+          "end": 34,
+          "from": 2.64,
+          "to": 3.2
+        }
+      ],
+      "category": "adventure",
+      "standalone": true
+    },
+    "[1,\"ئافەرین! دوگمە گەورەکە بدە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1e6de268461bd396ca8d06098d615dbc94d203558c1c511b32a4b02894813617.mp3",
+      "start": 0,
+      "end": 2.4699999999999998,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.72
+        },
+        {
+          "start": 9,
+          "end": 14,
+          "from": 1.2,
+          "to": 1.52
+        },
+        {
+          "start": 15,
+          "end": 22,
+          "from": 1.56,
+          "to": 2
+        },
+        {
+          "start": 23,
+          "end": 27,
+          "from": 2.08,
+          "to": 2.32
+        }
+      ],
+      "category": "adventure",
+      "standalone": true
+    },
+    "[1,\"بەیانی.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "37f2dc6b686423e57f8b18e727e9129f4ab2df847cd88bfcbacfe1a8905c4bc0.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"خواردن.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "535f8fd74d41566c283628fb6a10b33b088ff0908cd1fac076ee694dad555412.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"هات:\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "057d59534b779bc33d6c0db4392e955568dc88ea0b77f4f16aa31da7c901a99f.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«میاو...\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "dead1a0b4c62a0ce18dbb17c5839e67d82d03001c606b1d4bf51a58cac6cb191.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"میاو!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "dead1a0b4c62a0ce18dbb17c5839e67d82d03001c606b1d4bf51a58cac6cb191.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بوو،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1813bf59baf84261e20566418585328b9aa163aff2de599ca0cc147e4d4e9382.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«ئافەرین\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "2bae9f5f922ce06b905dec0f1264ccd49aa4a9ace78ce28f1a4323edc463996b.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«سوپاس\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "f1b77929d3d8a411c7ff160b199bdb5fc8bcf5a6e329cbcc5683845aff7ae1b3.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"خوا!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "08d47850ded32e0783b70b28919a096d19ef58675c7abc9cfcab15e2349b437e.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکرد،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "e4d6963a676e5cd884231e2a60fc20e70e3a5082a7eadb21675a6878951c95a1.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«با\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "95643ff85db1cbe6d626c81c0fa0fdd8fd070069e38c35bccffa0ec76c7cbe58.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 3,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ئارام،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "d6f6e4f24bf6f69c3a3a005c4596d5d13de3e83c8e76d6c7ba64d42fcdb99624.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"خۆشە.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "3d94f48a7356dc87df68eabea0b9d5e374b72801d28032e64389da49b3ee7b90.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گوت.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "50a630b6d126d3b24b4c1c8915bda883e4b34f80e1f1c06d67e62c2693b23dc3.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکەم!\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "44acfbbac1f4de6bc3684075f8e6fcb212f453b88573276076d104b686165195.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کرد:\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "72f3bd333af1fceda906c86997d5915f7896bcb0dd0fce1f23446670d747d116.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بچووکەکە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "17c22a826cb3935f7d4e5e55160469e176312c23ec48ddf76a766be34f2e8cea.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 9,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«زۆر\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "5e4b120ccb8096a19da9f29539edf4c1b4f43d5a649393edbefd3027f7523543.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بکات.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "652bb817e66e9e086721ac750fb1dadf4158a285f7d8fd96a088adadbda46176.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بوو:\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1813bf59baf84261e20566418585328b9aa163aff2de599ca0cc147e4d4e9382.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بەهێز،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "c8e3ad106e7dc5a2feb84cb453f6eb529128b0abf8008ccee281eff553a59171.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«دایە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "8ba327a8bd24034af61c4ccfb666cd8dd0cf3b5148ded4c68be701fd2b128c3d.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کە!\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "9a1e7fa770a3f37adddc202b94d640f6f91103378aa30f2a91e5f978a539b539.mp3",
+      "start": 0,
+      "end": 0.79,
+      "timings": [
+        {
+          "start": 0,
+          "end": 3,
+          "from": 0,
+          "to": 0.64
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بووە.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "f6d5fc2520cc65728b5733de6a04b2b083839ff6b148dbeaa119af31777b7849.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەرکەوت،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "4b37500f99c2d31e63de039703e7953bfd2935e8cd02b8b6bb5c07d67f7bbb78.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"فڕی.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "9371a3b19f02714c1017b8fd070afe13a08c71892274109c34db99e097fb793b.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«وەرە\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "ab0eb91dea9642a65ccac73c546710932304f530d4a8cc069696b363d452e706.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکەین.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "4c297d3c1246c51e46ae76ec03c1cb5c96f53958edb1bfe48b2080398dd77495.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گەورە؟»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "bd2a493a55ef68ce3cec7d55e9df1b2b66ecbc430302bf6f2c6aad74844d82a2.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«بەڵێ،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "5a5f8bfa08fe02a4144ec0e0c26df0b2cd8c9a55feee8d6389f7e901759145aa.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دانیشتبوو،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "eae903b8c4d7dc1ec94b154ce2a6633cedfd5470b26a4e2f68863a9861b05f7c.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 10,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گەورە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "bd2a493a55ef68ce3cec7d55e9df1b2b66ecbc430302bf6f2c6aad74844d82a2.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ماڵەوە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "3d1cac2b0f6a6268f79c1a0ad247693ae60b38f07182d5fe344dbe3019422b21.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"نەبین.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "9196ed51db6bf27442caf4f96c617f79e16f5be887f3cb16496f1651c4b6bd4c.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بینی،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fb1cc1a0f225f03f784f40923ca16710c64bd764590c6aee395ada8a858ab583.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«خوا\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "08d47850ded32e0783b70b28919a096d19ef58675c7abc9cfcab15e2349b437e.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"مێزەکە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "2edaed2bd38a96e17039069fc1d714a9714d1ae647d5cd3e24d57f535888d29f.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دۆزییەوە!\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "5bef40827fd80e3a1dffe07e9215ee5233514a52f019a52da226c255b02b7d52.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 9,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ماڵەوە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "3d1cac2b0f6a6268f79c1a0ad247693ae60b38f07182d5fe344dbe3019422b21.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گیان.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "46cb959b34f2f23363d5ecbc0f6d59c379237481caf7303d0563eb59168b1cbe.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«چ\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "301405c7911bd96e1e7611fbcfca0b6f4bae3e95f7a1b9a5d752c2269b685960.mp3",
+      "start": 0,
+      "end": 0.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 2,
+          "from": 0,
+          "to": 0.72
+        }
+      ],
+      "category": "letter"
+    },
+    "[1,\"هەیە!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "56d3e36ea839f02e6a6319af6a65ba69dac204b948e62a5e1cec543a85c67c24.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بێت،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "96ecc43c35c5d7fde45bcee925654675f0bb25fa79232c1cabaca6f2ab0b3c2e.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بگرین.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "71fd71dbcf442e93210117329cde18fd094cfc631c1ac071b222a5e42ce928de.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"وێنە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "222e16df84ff2defe480ed2170ff37726221ea4a2d5291748d1b7eadaa0ac6d3.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بکەین.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fc64e44d413204b952d92668e07a7c1cc180ef768d2ee8af71d11a37e5670208.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گەورە.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "bd2a493a55ef68ce3cec7d55e9df1b2b66ecbc430302bf6f2c6aad74844d82a2.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«بەڵام\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "b414fd29fa9d613d261060a39e2b8f6ae181259b58a8d1af54d5692ba4aac0f4.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"زۆرە!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "88ab052a50510398a0db005af8f809da267832b95ac27c5ccef2d2f4791e1ff9.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بدەین،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "9c9fc6cf838cd5f385e710088503bfeac35a4d442b1991169b7dd43a0bc0e0c1.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ئاو».\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1e0789292e8acf9e1723971aaa06185b76c37e68484685e096bd5e3e13a2992d.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکەن؟»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "9a4109273e28cabb24953404df94fb05047fc1255edb3c40e4c2d15503802975.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بێت!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "96ecc43c35c5d7fde45bcee925654675f0bb25fa79232c1cabaca6f2ab0b3c2e.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«دایە\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "8ba327a8bd24034af61c4ccfb666cd8dd0cf3b5148ded4c68be701fd2b128c3d.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"سوپاس!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "f1b77929d3d8a411c7ff160b199bdb5fc8bcf5a6e329cbcc5683845aff7ae1b3.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گیان!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "46cb959b34f2f23363d5ecbc0f6d59c379237481caf7303d0563eb59168b1cbe.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"قەڵەم،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "c40a1b6ddd1002ded2ab7e9af53db691b6ef1fbd4a2f641377b0ca880ec62d48.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکاتەوە؟»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "dab2dc25f4e38e26a23b3d591ebd44043d1300a594eee08d606798e02c6176a0.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 10,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ژوور.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "5037f29646265c89a3acbd604bb94ca4c5180934e7fe6c79fdd2822c22bcc62f.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«سارا\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "5a08f3055df4297cd749bd1f88eb749f38f04c87ded54e6c17ffed18771eae3e.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"چ\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "301405c7911bd96e1e7611fbcfca0b6f4bae3e95f7a1b9a5d752c2269b685960.mp3",
+      "start": 0,
+      "end": 0.72,
+      "timings": [
+        {
+          "start": 0,
+          "end": 1,
+          "from": 0,
+          "to": 0.72
+        }
+      ],
+      "category": "letter"
+    },
+    "[1,\"بیت.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "32dab97d95c3091225d2cce525df462e5810bc60c365d7228cf9958de44075ef.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کەوت.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1716b160fa69392e4f8254d0524b7f3c4d07c782fa9b31831d15ba6c42a4d78d.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کوردستان.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "6f600f32ede106b4eb0949e554f0e2a736ed1aff30a44deb2a7e5d72902f78d5.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 9,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەگەڕا،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "c35970a99a7c47cba7521d7b323a262c77b21bb5d9b131aa7fe78cbc4c919b9d.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«مامۆستا\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "0a9865f0e1fa9ff750cdb47ec1c10c59da87ccacccbcde5313848b78646a2744.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دۆزییەوە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "5bef40827fd80e3a1dffe07e9215ee5233514a52f019a52da226c255b02b7d52.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 9,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"نابێت.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "2dedcb6dcc7255981a229ed165762bf7d3a4fdbdfc73897307fc3c6238aa03af.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بدە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1f3ecb240bdf0f065f48b67f93ec1cb183b5542a4ceb7258fd5e4a677a685266.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«فێر\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "bafa764327543156f0880fc469ed4cb1bb9b532194a7fbb5f45027a17ad4a33a.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"هاوڕێکەی،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "310e3b7bd76b462f0ba38f746440ea9a8626964d8e3bba665b1b19e31a8b6078.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 9,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بکەین!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fc64e44d413204b952d92668e07a7c1cc180ef768d2ee8af71d11a37e5670208.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کرد!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "72f3bd333af1fceda906c86997d5915f7896bcb0dd0fce1f23446670d747d116.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«هیچ\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a3545fc575b20f810f1ccaf663ba08ef6c9d4268deb1a1e0f639f906ef95ef6a.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"هانا.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a7b6a70f90663c0cd39ec880ff6acb39eeff361cfdafa8ad05571f728e0980fa.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کردەوە:\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "463bf6719230f7482ac1a81b23ed0c2f09a5492c3798097b6dce5bd1bb07960d.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"هانا،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "a7b6a70f90663c0cd39ec880ff6acb39eeff361cfdafa8ad05571f728e0980fa.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکەم!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "44acfbbac1f4de6bc3684075f8e6fcb212f453b88573276076d104b686165195.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"پێ.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "7483b3e4fc24b43560a46adbd118498585c7c3970f3ab465d6444ab90398605c.mp3",
+      "start": 0,
+      "end": 0.87,
+      "timings": [
+        {
+          "start": 0,
+          "end": 3,
+          "from": 0,
+          "to": 0.72
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«من\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "962c66ae82688f486fbc290d97861c0dae3f66340bbfed52d4b51f9f5f0dad4a.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 3,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"یاری.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "806bd0ae739611f2e2b296c238bc6333193a02acbd0fcf1093b86f079cce5ed0.mp3",
+      "start": 0,
+      "end": 0.96,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "prompt",
+      "standalone": true
+    },
+    "[1,\"«تۆ\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "d432b6462a1a73e401bc41a358336be301d579ec1b05b363effe7963c8c69e64.mp3",
+      "start": 0,
+      "end": 0.79,
+      "timings": [
+        {
+          "start": 0,
+          "end": 3,
+          "from": 0,
+          "to": 0.64
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بیت،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "32dab97d95c3091225d2cce525df462e5810bc60c365d7228cf9958de44075ef.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ڕۆژ،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "ed1b1d21422d6fcb3a3482752c0b201b780d50f6539bc7588bd1cd6c280d0b07.mp3",
+      "start": 0,
+      "end": 1.03,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.88
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گەرمی،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "610f5230eb6f9872daf5f9f97ed5af142f41c58d0a7cc75b1a9176dcde5fe551.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"ئارامی.\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "3f62d60a171036113695820627698ab0da24c74ca5499129f1c5e0259750eb52.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 7,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بازاڕ،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fcedf1d029f9025aec9001053fa47bb4d0b4481b50cf069af99af10c8e339fc8.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکرد:\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "e4d6963a676e5cd884231e2a60fc20e70e3a5082a7eadb21675a6878951c95a1.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«بۆچی\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "7c28c22b392b31c84075ec34a6a5ee91585b09d16820ba86f52c6e3a1d498166.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکات؟\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "17bacc60c425145d388aafa672e4c250254a093f1d3658faeb33109b6b62462c.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بوون؟»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "4b13302471dca3da66d9dcf3071ed7506a57f9db2a6d9e3dd10693c73fac6d2f.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بوو؟\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "1813bf59baf84261e20566418585328b9aa163aff2de599ca0cc147e4d4e9382.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەکاتەوە.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "dab2dc25f4e38e26a23b3d591ebd44043d1300a594eee08d606798e02c6176a0.mp3",
+      "start": 0,
+      "end": 1.27,
+      "timings": [
+        {
+          "start": 0,
+          "end": 10,
+          "from": 0,
+          "to": 1.12
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«ئەی\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "c9d3fc2dc16423d174d2ca946ff724aaa9cad84aeb7cdd042aec60d8d4f5bd76.mp3",
+      "start": 0,
+      "end": 0.87,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.72
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کردووە!»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "98774be42702993bdd896f046106f52b3a30aef419aa236679e44c20aa2a031d.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"گوڵێک،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "819854f638859a7a081ca0a5442b1dbd3e00927226e0c9b7fd69b07fdb69b6d2.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«منیش\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "ae22d2ff85b0f41bcf40c0c876ba329c3e372b09fa0515704ecb990e0c24d624.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"هەیە،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "56d3e36ea839f02e6a6319af6a65ba69dac204b948e62a5e1cec543a85c67c24.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"خوا،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "08d47850ded32e0783b70b28919a096d19ef58675c7abc9cfcab15e2349b437e.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"هەیە.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "56d3e36ea839f02e6a6319af6a65ba69dac204b948e62a5e1cec543a85c67c24.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 6,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"بینی:\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "fb1cc1a0f225f03f784f40923ca16710c64bd764590c6aee395ada8a858ab583.mp3",
+      "start": 0,
+      "end": 1.1099999999999999,
+      "timings": [
+        {
+          "start": 0,
+          "end": 5,
+          "from": 0,
+          "to": 0.96
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"«هەر\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "16fb3c7160f98fab6700fab7452f9e8ae0ae31e36724b6b1ccf4b27f28cc7723.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"دەدرێن.»\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "bb39b4e17c94254aa178d575a30ee860e3315fd9aaeaafa9cfc972ce72ce9bf8.mp3",
+      "start": 0,
+      "end": 1.19,
+      "timings": [
+        {
+          "start": 0,
+          "end": 8,
+          "from": 0,
+          "to": 1.04
+        }
+      ],
+      "category": "word",
+      "standalone": true
+    },
+    "[1,\"کرد،\",\"tkI70vi7ETrk5NakcLUP\",\"eleven_v4\"]": {
+      "file": "72f3bd333af1fceda906c86997d5915f7896bcb0dd0fce1f23446670d747d116.mp3",
+      "start": 0,
+      "end": 0.9500000000000001,
+      "timings": [
+        {
+          "start": 0,
+          "end": 4,
+          "from": 0,
+          "to": 0.8
+        }
+      ],
+      "category": "word",
+      "standalone": true
     }
   },
-  "completedAt": "2026-12-09T15:24:04.277Z"
+  "completedAt": "2026-12-11T08:48:26.672Z"
 }

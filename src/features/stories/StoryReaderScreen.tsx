@@ -166,11 +166,12 @@ export const StoryReaderScreen: React.FC = () => {
     }
   };
 
-  const handleWordTap = (word: string) => {
+  const handleWordTap = (word: string, offset?: number) => {
     if (familyRecording) return;
     readingHelp.current=true;stopNarration();
     soundService.playPop();
-    soundService.speakWord(word);
+    // The word is replayed from the recorded page; pages without a recording fall back to the single-word voice.
+    if (offset === undefined || !soundService.speakStoryWord(story.id, currentPage.pageNumber, currentPage.textKu, offset)) void soundService.speakWord(word);
     saveWord(word);
   };
 
@@ -284,7 +285,7 @@ export const StoryReaderScreen: React.FC = () => {
         const offset = section.offset + match.index;
         if (/^\s/u.test(word)) return word;
         return (
-          <InlineText key={offset} style={[activeWord && offset >= activeWord.start && offset < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(word)}>
+          <InlineText key={offset} style={[activeWord && offset >= activeWord.start && offset < activeWord.end ? highlight : undefined]} onPress={() => handleWordTap(word, offset)}>
             {androidLetterHighlightRuns(word, targetLetter?.glyph).map((run, index) => run.target
               ? <InlineText key={index} style={[styles.targetGlyph, isNight && { color: LETTER_HIGHLIGHT_NIGHT_COLOR }]}>{Platform.OS === 'android' ? run.displayText : run.text}</InlineText>
               : Platform.OS === 'android' ? run.displayText : run.text)}
