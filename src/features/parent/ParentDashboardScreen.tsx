@@ -5,7 +5,7 @@ import {View,ScrollView,StyleSheet,Switch} from 'react-native';
 import {Text,TextInput} from '../../components/RTLText';
 import { BRAND } from '../../theme/tokens';
 import { PapulaMascot } from '../../components/PapulaMascot';
-import {ShieldCheck,TrendingUp,Palette,SlidersHorizontal,Check,Plus,Clock,Volume2,Moon,BookOpen,Star,Users,Sun,Clock3,Download} from 'lucide-react-native';
+import {ShieldCheck,TrendingUp,Palette,SlidersHorizontal,Check,Plus,Clock,Volume2,Moon,BookOpen,Star,Users,Sun,Clock3,Download,Shapes} from 'lucide-react-native';
 import {useAppStore} from '../../store/useAppStore';
 import {useAppearance,useThemeStyles} from '../../theme/useAppearance';
 import {appearanceThemes,accentFill,normalizeAppearanceMode,normalizeAppearanceTheme} from '../../theme/appearance';
@@ -14,7 +14,8 @@ import {progressRepo} from '../../services/repositories';
 import {WeeklyStats} from '../../services/types';
 import {soundService} from '../../services/soundService';
 
-import {lessonPath} from '../../services/lessonPath';
+import {lessonPath,learningPlan,MAX_LETTERS_PER_DAY} from '../../services/lessonPath';
+import {mockLetters} from '../../data/mockLetters';
 import { BedtimeSettings } from '../../components/BedtimeSettings';
 import { ChimanovaApps } from './ChimanovaApps';
 import { updateService, CURRENT_VERSION_NAME, CURRENT_VERSION_CODE } from '../../services/updateService';
@@ -26,7 +27,7 @@ const PAID_PLANS_ENABLED = false;
 export const ParentDashboardScreen:React.FC=()=>{
   const s=useThemeStyles(baseStyles);
   const {colors:c,isNight}=useAppearance();
-  const {currentProfile,profiles,switchProfile,createProfile,parentSettings,updateParentSettings,setPaywallOpen,setRoute,setUpdateConfig,setUpdateModalOpen}=useAppStore();
+  const {currentProfile,updateCurrentProfile,profiles,switchProfile,createProfile,parentSettings,updateParentSettings,setPaywallOpen,setRoute,setUpdateConfig,setUpdateModalOpen}=useAppStore();
   const [tab,setTab]=useState<'progress'|'colors'|'settings'>('progress');
   const [weekly,setWeekly]=useState<WeeklyStats|null>(null);
   const [adding,setAdding]=useState(false),[name,setName]=useState(''),[avatar,setAvatar]=useState('🦋');
@@ -36,6 +37,7 @@ export const ParentDashboardScreen:React.FC=()=>{
   const [updateFeedback,setUpdateFeedback]=useState<string|null>(null);
   useEffect(()=>{let active=true;void progressRepo.getWeeklyStats(currentProfile.id).then(value=>{if(active)setWeekly(value);}).catch(()=>{});return()=>{active=false;};},[currentProfile.id,currentProfile.screenTimeLog]);
   useEffect(()=>()=>{void soundService.stopSpeaking();},[]);
+  const plan=learningPlan(currentProfile);
   const finished=lessonPath(currentProfile).filter(item=>item.status==='completed').length;
   const selected=normalizeAppearanceTheme(parentSettings.appearanceTheme);
   const selectedMode=normalizeAppearanceMode(parentSettings.appearanceMode);
@@ -67,6 +69,13 @@ export const ParentDashboardScreen:React.FC=()=>{
       <View style={s.sheet}>{heading(TrendingUp,'گەشتی فێربوون','بەردەوامی و هەوڵە بچووکەکان گرنگن.')}<LearningReport profile={currentProfile}/></View>
     </>}
     {tab==='settings'&&<>
+      <View style={s.sheet}>{heading(Shapes,'پلانی پیتەکان',`چەند پیت و لە کامەوە دەست پێ بکات، بۆ ${currentProfile.name}.`)}
+        <Text style={s.settingTitle}>چەند پیتی نوێ لە ڕۆژێکدا</Text>
+        <View style={s.pills}>{Array.from({length:MAX_LETTERS_PER_DAY},(_,i)=>i+1).map(count=>{const on=plan.lettersPerDay===count;return <TouchableOpacity key={count} testID={`letters-per-day-${count}`} accessibilityRole="radio" accessibilityLabel={`${count} پیت لە ڕۆژێکدا`} accessibilityState={{checked:on}} aria-checked={on} onPress={()=>updateCurrentProfile({learningPlan:{...currentProfile.learningPlan,lettersPerDay:count}})} style={[s.pill,on&&s.pillActive]}><Text style={[s.pillText,on&&s.pillTextActive]}>{count}</Text></TouchableOpacity>;})}</View>
+        <Text style={s.settingTitle}>دەستپێکردن لە پیتی</Text>
+        <View style={s.letterGrid}>{mockLetters.map((letter,index)=>{const on=plan.startIndex===index;return <TouchableOpacity key={letter.id} testID={`start-letter-${letter.id}`} accessibilityRole="radio" accessibilityLabel={`دەستپێکردن لە پیتی ${letter.glyph}`} accessibilityState={{checked:on}} aria-checked={on} onPress={()=>updateCurrentProfile({learningPlan:{...currentProfile.learningPlan,startLetterId:letter.id}})} style={[s.pill,s.letterCell,on&&s.pillActive]}><Text style={[s.pillText,s.letterCellText,on&&s.pillTextActive]}>{letter.glyph}</Text></TouchableOpacity>;})}</View>
+        <Text style={s.hint}>گۆڕینەکە لە پیتی ئەمڕۆوە کار دەکات؛ پیتە تەواوکراوەکان وەک خۆیان دەمێننەوە.</Text>
+      </View>
       <View style={s.sheet}>{heading(Clock,'کاتی فێربوون','کاتێکی گونجاو بۆ فێربوون و پشوو.')}<Text style={s.settingTitle}>کاتی ڕۆژانە بە خولەک</Text><View style={s.pills}>{[15,30,45,60,90].map(minutes=><TouchableOpacity key={minutes} accessibilityRole="radio" accessibilityLabel={`${minutes} خولەک`} accessibilityState={{checked:parentSettings.dailyLimitMinutes===minutes}} aria-checked={parentSettings.dailyLimitMinutes===minutes} onPress={()=>updateParentSettings({dailyLimitMinutes:minutes})} style={[s.pill,parentSettings.dailyLimitMinutes===minutes&&s.pillActive]}><Text style={[s.pillText,parentSettings.dailyLimitMinutes===minutes&&s.pillTextActive]}>{minutes}</Text></TouchableOpacity>)}</View>
         <View style={s.toggle}><Moon size={21} color={c.mint}/><View style={s.copy}><Text style={s.settingTitle}>قفڵی کاتی خەوتن</Text><Text style={s.hint}>شەوانە کات بۆ پشووی منداڵەکەت</Text></View><Switch accessibilityLabel="قفڵی کاتی خەوتن" value={parentSettings.bedtimeLockEnabled} onValueChange={value=>updateParentSettings({bedtimeLockEnabled:value})} trackColor={{false:c.edge,true:c.mint}}/></View><BedtimeSettings />
       </View>
@@ -79,6 +88,7 @@ export const ParentDashboardScreen:React.FC=()=>{
   </ScrollView>;
 };
 const baseStyles=StyleSheet.create({
+  letterGrid:{flexDirection:'row',flexWrap:'wrap',gap:8},letterCell:{flex:0,flexGrow:0,width:48,minWidth:48,paddingHorizontal:0},letterCellText:{fontSize:22,lineHeight:34},
   modeRow:{flexDirection:'row',gap:10},modeOption:{flex:1,minHeight:52,borderRadius:20,borderWidth:1.5,borderColor:'#dce9e1',backgroundColor:'#fff',flexDirection:'row',alignItems:'center',justifyContent:'center',gap:8},modeLabel:{fontFamily:'IBMPlexSansArabic_700Bold',fontSize:15,color:'#243b3a'},nightStrip:{flexDirection:'row',gap:6,padding:6,borderRadius:12,marginTop:6,justifyContent:'center'},
 
   page:{width:'100%',maxWidth:840,alignSelf:'center',padding:16,paddingBottom:32,gap:16},

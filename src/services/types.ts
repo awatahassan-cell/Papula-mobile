@@ -146,6 +146,8 @@ export interface LessonProgress {
 
 export interface DayLog { seconds: number; lessons: number; stars: number; }
 export interface ChildProfile {
+  /** Chosen by a parent: how many new letters a day, and the letter the lessons begin with (default: 1 a day, from the first letter). */
+  learningPlan?: { lettersPerDay?: number; startLetterId?: string };
   /** First unassisted listening answer per local day; separate from finishing a guided lesson. */
   letterChecks?: Record<string, { passDates: string[]; lastAttemptDate: string }>;
   playJourneys?: Record<string,{rounds:('sound'|'picture'|'missing')[];completedAt?:string}>;

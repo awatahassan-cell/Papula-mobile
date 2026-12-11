@@ -18,17 +18,27 @@ export function completedDay(profile: ChildProfile, id: string): string | undefi
   const stamps = [profile.playJourneys?.[id]?.completedAt, profile.lessonProgress?.[id]?.completedAt].filter((stamp): stamp is string => !!stamp && !Number.isNaN(new Date(stamp).getTime()));
   return stamps.length ? dayOf(new Date(stamps.sort()[0])) : undefined;
 }
-/** The letter the child finished today, if any. A child learns at most one new letter a day. */
-export const todaysLetter = (profile: ChildProfile, now = new Date()) => {
+export const MAX_LETTERS_PER_DAY = 5;
+/** The parent's plan, clamped to something usable. */
+export function learningPlan(profile: ChildProfile) {
+  const perDay = Math.round(profile.learningPlan?.lettersPerDay ?? 1);
+  const start = mockLetters.findIndex(letter => letter.id === profile.learningPlan?.startLetterId);
+  return { lettersPerDay: Math.min(MAX_LETTERS_PER_DAY, Math.max(1, Number.isFinite(perDay) ? perDay : 1)), startIndex: Math.max(0, start) };
+}
+/** The letters the child finished today. */
+export const todaysLetters = (profile: ChildProfile, now = new Date()) => {
   const today = dayOf(now);
-  return mockLetters.find(letter => isLessonComplete(profile, letter.id) && completedDay(profile, letter.id) === today);
+  return mockLetters.filter(letter => isLessonComplete(profile, letter.id) && completedDay(profile, letter.id) === today);
 };
-/** True while the next new letter waits for tomorrow because today's letter is already done. */
+/** The first letter the child finished today, if any. */
+export const todaysLetter = (profile: ChildProfile, now = new Date()) => todaysLetters(profile, now)[0];
+/** True while the next new letter waits for tomorrow because today's quota of letters is already done. */
 export const nextLetterWaits = (profile: ChildProfile, now = new Date()) =>
-  !!todaysLetter(profile, now) && mockLetters.some(letter => !isLessonComplete(profile, letter.id));
+  todaysLetters(profile, now).length >= learningPlan(profile).lettersPerDay && mockLetters.some((letter, index) => index >= learningPlan(profile).startIndex && !isLessonComplete(profile, letter.id));
 
 export function lessonPath(profile: ChildProfile, now = new Date()) {
-  const first = mockLetters.findIndex(letter => !isLessonComplete(profile, letter.id));
+  const { startIndex } = learningPlan(profile);
+  const first = mockLetters.findIndex((letter, index) => index >= startIndex && !isLessonComplete(profile, letter.id));
   const waiting = nextLetterWaits(profile, now);
   return mockLetters.map((letter, index) => ({
     letter, index,

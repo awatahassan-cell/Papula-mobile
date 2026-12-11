@@ -83,3 +83,19 @@ test('first-time home welcome applies only at the very first step before firstWe
   assert.ok(sectionIntroductions.home.includes('دەست لە دوگمەی بەردەوام بین بدە'));
   assert.equal(introductionFor('home',true,true),sectionIntroductions.homeDone);
 });
+
+test('a parent can raise the daily letter quota and choose the first letter',()=>{
+  const {nextLetterWaits,learningPlan,todaysLetters}=load(path.join(__dirname,'../src/services/lessonPath.ts'));
+  const now=new Date(),done=(profile,letter)=>({...profile,lessonProgress:{...profile.lessonProgress,[letter.id]:{completedAt:now.toISOString(),seenExampleIds:[],recognizedExampleIds:[]}}});
+  const [a,b,c]=mockLetters;
+  let profile=done(fresh(),a);
+  assert.equal(nextLetterWaits(profile,now),true,'default: one letter a day');
+  profile={...profile,learningPlan:{lettersPerDay:2}};
+  assert.equal(nextLetterWaits(profile,now),false,'two a day: the second letter opens');assert.equal(nextLessonLetter(profile).id,b.id);
+  profile=done(profile,b);assert.equal(todaysLetters(profile,now).length,2);assert.equal(nextLetterWaits(profile,now),true,'quota reached');
+  assert.equal(learningPlan({learningPlan:{lettersPerDay:99}}).lettersPerDay,5,'quota is capped');assert.equal(learningPlan({learningPlan:{lettersPerDay:0}}).lettersPerDay,1);
+  const start=mockLetters[3];const skipped={...fresh(),learningPlan:{startLetterId:start.id}};
+  assert.equal(nextLessonLetter(skipped).id,start.id,'lessons begin at the chosen letter');
+  assert.equal(isLessonUnlocked(skipped,a.id),false,'letters before the start stay closed');
+  assert.equal(nextLessonLetter({...fresh(),learningPlan:{startLetterId:'nope'}}).id,a.id,'unknown start falls back to the first letter');
+});
