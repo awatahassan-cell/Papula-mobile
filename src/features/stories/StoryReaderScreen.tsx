@@ -294,7 +294,7 @@ export const StoryReaderScreen: React.FC = () => {
     </Text>
   );
   const extraArt = currentPage.additionalImages ?? [];
-  const portraitArtSize = Math.min(340, Math.max(130, info.height * 0.27), (info.width - 40) / (extraArt.length + 1));
+  const portraitArtSize = Math.min(420, Math.max(130, info.height * 0.42), (info.width - 40) / (extraArt.length + 1));
 
   return (
     <View style={styles.readerScreen}><ScrollView contentContainerStyle={[styles.container, tablet && { maxWidth: pageMax, width: '100%', alignSelf: 'center' }]}>
@@ -469,7 +469,7 @@ const baseStyles = StyleSheet.create({
   dots:{flexDirection:'row',gap:6,alignItems:'center',justifyContent:'center',paddingVertical:2},dot:{width:9,height:9,borderRadius:5,backgroundColor:'#e2e8f0'},dotDone:{backgroundColor:'#b9aaf5'},dotOn:{width:26,backgroundColor:'#6d4fe0'},
   stage:{width:'100%',maxWidth:620,alignSelf:'center',borderRadius:30,overflow:'hidden',backgroundColor:'#c9bfe8',paddingBottom:12,shadowColor:'#4a35b3',shadowOffset:{width:0,height:8},shadowOpacity:0.2,shadowRadius:18,elevation:5},
   stageBlur:{position:'absolute',top:0,left:0,right:0,bottom:0,width:'100%',height:'100%',transform:[{scale:1.3}]},
-  stageText:{fontSize:21,lineHeight:33},
+  stageText:{fontSize:23,lineHeight:36},
   stageArtStrip:{flexDirection:'row',justifyContent:'center',gap:4},
   stagePic:{borderRadius:26,overflow:'hidden'},
   stagePicImg:{position:'absolute',top:0,left:0,width:'100%',height:'100%'},
