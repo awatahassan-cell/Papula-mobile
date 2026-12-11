@@ -48,7 +48,7 @@ export function HelpPill({ fallbackText, disabled = false }: { fallbackText?: st
   const unavailable = disabled || !!hint?.disabled || (!text && !hint?.onPlay);
   return <TactileButton testID="voice-help-button" accessibilityRole="button" accessibilityLabel="ڕێنمایی دەنگی ببیستە"
     accessibilityState={{ disabled: unavailable }} disabled={unavailable}
-    onPress={() => { if (hint?.onPlay) hint.onPlay(); else if (text) void soundService.speakWord(text); }} style={[styles.button, { backgroundColor: accentFill(colors, isNight), borderBottomColor: colors.mintDark }, unavailable && styles.disabled]}>
+    onPress={() => { if (unavailable) return; if (hint?.onPlay) hint.onPlay(); else if (text) void soundService.speakWord(text); }} style={[styles.button, { backgroundColor: accentFill(colors, isNight), borderBottomColor: colors.mintDark }, unavailable && styles.disabled]}>
     <CircleHelp size={24} color="#ffffff" strokeWidth={2.4} />
   </TactileButton>;
 }

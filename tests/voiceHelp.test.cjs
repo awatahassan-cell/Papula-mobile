@@ -31,7 +31,7 @@ test('one voice-help button sits in the page header, follows the focused exercis
   isFirstHomeWelcome=true;button=pill();button.props.onPress();assert.equal(spoken.at(-1),'home-first-intro','uses first-time welcome on initial home visit');
   isFirstHomeWelcome=false;
   route='stories';button=pill();button.props.onPress();assert.equal(spoken.at(-1),'stories-intro');
-  route='letter-detail';button=pill();button.props.onPress();assert.equal(spoken.at(-1),'letter-help');
+  route='letter-detail';button=pill();const quiet=spoken.length;button.props.onPress();assert.equal(button.props.disabled,true,'a route with no registered or section guidance has no voice help');assert.equal(spoken.length,quiet);
   assert.equal(HelpHint({text:'story',disabled:true}),null,'screens register instructions without rendering a second button');
   const leaveStory=focus();provide();button=pill();assert.equal(button.props.disabled,true);const before=spoken.length;button.props.onPress();assert.equal(spoken.length,before);
   HelpHint({text:'letters'});const leaveLetters=focus();provide();leaveStory();provide();button=pill();button.props.onPress();assert.equal(spoken.at(-1),'letters','old screen cleanup cannot erase the current hint');
