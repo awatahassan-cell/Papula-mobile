@@ -148,7 +148,7 @@ export interface DayLog { seconds: number; lessons: number; stars: number; }
 export interface ChildProfile {
   /** Chosen by a parent: how many new letters a day, and the letter the lessons begin with (default: 1 a day, from the first letter). */
   learningPlan?: { lettersPerDay?: number; startLetterId?: string; storiesPerDay?: number };
-  /** Day each educational story was first opened; limits how many new stories open per day (re-reading is always free). */
+  /** Day each educational story was last opened; limits how many different stories open per day (new or read before). */
   storyFirstDays?: Record<string, string>;
   /** First unassisted listening answer per local day; separate from finishing a guided lesson. */
   letterChecks?: Record<string, { passDates: string[]; lastAttemptDate: string }>;

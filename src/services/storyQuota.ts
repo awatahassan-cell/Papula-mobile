@@ -8,16 +8,16 @@ export function storiesPerDay(profile: ChildProfile) {
   const value = Math.round(profile.learningPlan?.storiesPerDay ?? DEFAULT_STORIES_PER_DAY);
   return Math.min(MAX_STORIES_PER_DAY, Math.max(1, Number.isFinite(value) ? value : DEFAULT_STORIES_PER_DAY));
 }
-/** How many stories the child started for the first time today. */
+/** How many different stories the child opened today (new or read before). */
 export const newStoriesToday = (profile: ChildProfile, now = new Date()) =>
   Object.values(profile.storyFirstDays ?? {}).filter(day => day === dayOf(now)).length;
-/** A story the child has not met yet stays closed once today's new stories are used; stories already started can always be opened again. */
+/** Once today's stories are used, any other story waits for tomorrow; a story already opened today can be reopened freely. */
 export function storyClosed(profile: ChildProfile, storyId: string, now = new Date()) {
-  if (profile.readStoryIds.includes(storyId) || profile.storyFirstDays?.[storyId]) return false;
+  if (profile.storyFirstDays?.[storyId] === dayOf(now)) return false;
   return newStoriesToday(profile, now) >= storiesPerDay(profile);
 }
-/** The profile with this story recorded as started today (first time only). */
+/** The profile with this story recorded as opened today. */
 export function withStoryStarted(profile: ChildProfile, storyId: string, now = new Date()): ChildProfile {
-  if (profile.readStoryIds.includes(storyId) || profile.storyFirstDays?.[storyId]) return profile;
+  if (profile.storyFirstDays?.[storyId] === dayOf(now)) return profile;
   return { ...profile, storyFirstDays: { ...profile.storyFirstDays, [storyId]: dayOf(now) } };
 }
